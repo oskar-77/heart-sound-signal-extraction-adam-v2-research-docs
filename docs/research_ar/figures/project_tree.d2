@@ -1,0 +1,12 @@
+direction: down
+project: "heart-sound-signal-extraction-adam-v2"
+project.README: "README.md + requirements.txt"
+project.data: "data/\narchives + provenance"
+project.docs: "docs/\nreports + research_ar"
+project.notebooks: "notebooks/\noriginal + executed experiments"
+project.results: "results/\nCSV / JSON / PNG"
+project.scripts: "scripts/\nextraction + v6.1/v6.2/v6.3"
+project.data -> project.docs: "evidence"
+project.notebooks -> project.scripts: "calls"
+project.scripts -> project.results: "produces"
+project.results -> project.docs: "reported in"
