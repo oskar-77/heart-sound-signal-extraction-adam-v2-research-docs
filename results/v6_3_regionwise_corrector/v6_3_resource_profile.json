@@ -1,0 +1,52 @@
+{
+  "measurement_date": "2026-12-08",
+  "dataset": {
+    "files": 1000,
+    "train_files": 700,
+    "test_files": 300,
+    "wav_extracted_size_mb": 40
+  },
+  "hardware": {
+    "os": "Ubuntu 24.04.5 LTS",
+    "kernel": "Linux 6.18.38+",
+    "architecture": "aarch64",
+    "cpu_model": "ARM Neoverse-N1",
+    "cpu_count": 6,
+    "memory_total_gib": 6.3,
+    "memory_available_gib": 5.1,
+    "swap": "0 B",
+    "gpu": "none detected; nvidia-smi unavailable",
+    "execution": "CPU only"
+  },
+  "software": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "phase_seconds": {
+    "cycle_extraction": 78.082,
+    "cross_validation_training_and_scoring": 281.304,
+    "final_feature_preparation": 22.757,
+    "final_model_fitting_all_three": 3.018,
+    "final_prediction_all_three": 0.15,
+    "total": 386.064
+  },
+  "resource_usage": {
+    "max_rss_mb": 590.22,
+    "user_cpu_seconds": 933.037,
+    "system_cpu_seconds": 4.755
+  },
+  "minimum_practical_requirements": {
+    "cpu_cores": 2,
+    "ram_gb": 2,
+    "storage_mb": 500,
+    "gpu": "not required"
+  },
+  "notes": [
+    "resource_usage.max_rss_mb is the Python process peak, not total system memory",
+    "Extra Trees uses n_jobs=-1 and can use all available CPU cores",
+    "full CV timing includes rebuilding prototypes and calibration in each fold"
+  ]
+}

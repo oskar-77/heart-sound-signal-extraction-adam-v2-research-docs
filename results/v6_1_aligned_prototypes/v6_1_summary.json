@@ -1,0 +1,131 @@
+{
+  "version": "v6.1",
+  "method": "Alignment-Aware Multi-Prototype Signature Filter",
+  "train_fraction": 0.7,
+  "test_fraction": 0.30000000000000004,
+  "n_files": 1000,
+  "n_train": 700,
+  "n_test": 300,
+  "classes": [
+    "AS",
+    "MR",
+    "MS",
+    "MVP",
+    "N"
+  ],
+  "files_with_valid_cycles": 1000,
+  "files_without_valid_cycles": 0,
+  "cycle_success_rate": 1.0,
+  "mean_cycles": 2.157,
+  "mean_cycle_quality": 0.7805268670637341,
+  "prototype_cap": 3,
+  "points_per_cycle": 512,
+  "adam_epochs": 250,
+  "baseline_metrics": {
+    "accuracy": 0.74,
+    "balanced_accuracy": 0.74,
+    "macro_f1": 0.7316672085970706
+  },
+  "metrics": {
+    "accuracy": 0.71,
+    "balanced_accuracy": 0.71,
+    "macro_f1": 0.6985070029976013,
+    "confusion_matrix": [
+      [
+        58,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        7,
+        43,
+        7,
+        3,
+        0
+      ],
+      [
+        5,
+        13,
+        35,
+        3,
+        4
+      ],
+      [
+        10,
+        5,
+        18,
+        24,
+        3
+      ],
+      [
+        1,
+        0,
+        6,
+        0,
+        53
+      ]
+    ],
+    "report": {
+      "AS": {
+        "precision": 0.7160493827160493,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.8226950354609929,
+        "support": 60.0
+      },
+      "MR": {
+        "precision": 0.6935483870967742,
+        "recall": 0.7166666666666667,
+        "f1-score": 0.7049180327868853,
+        "support": 60.0
+      },
+      "MS": {
+        "precision": 0.5303030303030303,
+        "recall": 0.5833333333333334,
+        "f1-score": 0.5555555555555556,
+        "support": 60.0
+      },
+      "MVP": {
+        "precision": 0.8,
+        "recall": 0.4,
+        "f1-score": 0.5333333333333333,
+        "support": 60.0
+      },
+      "N": {
+        "precision": 0.8688524590163934,
+        "recall": 0.8833333333333333,
+        "f1-score": 0.8760330578512396,
+        "support": 60.0
+      },
+      "accuracy": 0.71,
+      "macro avg": {
+        "precision": 0.7217506518264495,
+        "recall": 0.71,
+        "f1-score": 0.6985070029976013,
+        "support": 300.0
+      },
+      "weighted avg": {
+        "precision": 0.7217506518264495,
+        "recall": 0.71,
+        "f1-score": 0.6985070029976013,
+        "support": 300.0
+      }
+    }
+  },
+  "cv": {
+    "mean_accuracy": 0.734,
+    "std_accuracy": 0.023822258499143212,
+    "mean_balanced_accuracy": 0.734,
+    "mean_macro_f1": 0.7287716915252572,
+    "runtime_seconds": 69.722
+  },
+  "training_seconds": 25.502,
+  "testing_seconds": 0.013,
+  "runtime_seconds": 175.422,
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+  "processor": "aarch64",
+  "cpu_count": 6,
+  "numpy": "2.5.4"
+}

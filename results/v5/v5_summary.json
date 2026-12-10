@@ -1,0 +1,13 @@
+{
+  "test_accuracy_baseline": 0.3616666666666667,
+  "test_accuracy_adam_fusion": 0.43666666666666665,
+  "cv_mean": 0.45499999999999996,
+  "cv_std": 0.08319780646146867,
+  "error_count": 338,
+  "scales": [
+    "small",
+    "medium",
+    "large",
+    "global"
+  ]
+}

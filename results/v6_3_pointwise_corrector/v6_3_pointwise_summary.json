@@ -1,0 +1,194 @@
+{
+  "version": "v6.3-pointwise-corrector-dev",
+  "adam_used": false,
+  "correction_type": "training-derived point-wise adaptive tightening plus supervised region-wise corrector",
+  "pointwise_rule": "alpha decreases with prototype interval overlap and small nearest-class center separation; alpha is clipped to [0.45,0.98]",
+  "strengths": [
+    "conservative",
+    "full",
+    "strong"
+  ],
+  "regions": [
+    "S1",
+    "systole",
+    "S2",
+    "diastole"
+  ],
+  "n_train": 700,
+  "n_test": 300,
+  "selected_setting": "pointwise_strong_cont150",
+  "selected_algorithm": "extra_trees",
+  "selected_strength": "strong",
+  "selected_cv_metrics": {
+    "setting": "pointwise_strong_cont150",
+    "algorithm": "extra_trees",
+    "accuracy_mean": 0.96,
+    "accuracy_std": 0.008144110179279603,
+    "balanced_accuracy_mean": 0.96,
+    "balanced_accuracy_std": 0.008144110179279592,
+    "macro_f1_mean": 0.9598528722564877,
+    "macro_f1_std": 0.008328968793595081
+  },
+  "cv_summary": [
+    {
+      "setting": "pointwise_strong_cont150",
+      "algorithm": "extra_trees",
+      "accuracy_mean": 0.96,
+      "accuracy_std": 0.008144110179279603,
+      "balanced_accuracy_mean": 0.96,
+      "balanced_accuracy_std": 0.008144110179279592,
+      "macro_f1_mean": 0.9598528722564877,
+      "macro_f1_std": 0.008328968793595081
+    },
+    {
+      "setting": "pointwise_conservative_cont150",
+      "algorithm": "extra_trees",
+      "accuracy_mean": 0.9557142857142857,
+      "accuracy_std": 0.009313146293146689,
+      "balanced_accuracy_mean": 0.9557142857142857,
+      "balanced_accuracy_std": 0.009313146293146609,
+      "macro_f1_mean": 0.9554751821194472,
+      "macro_f1_std": 0.009646487859596086
+    },
+    {
+      "setting": "pointwise_full_cont150",
+      "algorithm": "extra_trees",
+      "accuracy_mean": 0.9557142857142857,
+      "accuracy_std": 0.009313146293146687,
+      "balanced_accuracy_mean": 0.9557142857142857,
+      "balanced_accuracy_std": 0.009313146293146606,
+      "macro_f1_mean": 0.9554291028089796,
+      "macro_f1_std": 0.009945536795362914
+    },
+    {
+      "setting": "pointwise_conservative_cont150",
+      "algorithm": "rbf_svm",
+      "accuracy_mean": 0.9471428571428572,
+      "accuracy_std": 0.011952286093343919,
+      "balanced_accuracy_mean": 0.9471428571428572,
+      "balanced_accuracy_std": 0.011952286093343931,
+      "macro_f1_mean": 0.9467443731405838,
+      "macro_f1_std": 0.011952405119989783
+    },
+    {
+      "setting": "pointwise_full_cont150",
+      "algorithm": "rbf_svm",
+      "accuracy_mean": 0.9457142857142857,
+      "accuracy_std": 0.010832679205787924,
+      "balanced_accuracy_mean": 0.9457142857142857,
+      "balanced_accuracy_std": 0.010832679205787924,
+      "macro_f1_mean": 0.9453289353170872,
+      "macro_f1_std": 0.01078177061208605
+    },
+    {
+      "setting": "pointwise_strong_cont150",
+      "algorithm": "rbf_svm",
+      "accuracy_mean": 0.9457142857142857,
+      "accuracy_std": 0.010832679205787924,
+      "balanced_accuracy_mean": 0.9457142857142857,
+      "balanced_accuracy_std": 0.010832679205787924,
+      "macro_f1_mean": 0.9453289353170872,
+      "macro_f1_std": 0.01078177061208605
+    },
+    {
+      "setting": "pointwise_full_cont150",
+      "algorithm": "hist_gradient_boosting",
+      "accuracy_mean": 0.9357142857142857,
+      "accuracy_std": 0.014285714285714252,
+      "balanced_accuracy_mean": 0.9357142857142857,
+      "balanced_accuracy_std": 0.01428571428571425,
+      "macro_f1_mean": 0.934932046957423,
+      "macro_f1_std": 0.015204413905312297
+    },
+    {
+      "setting": "pointwise_strong_cont150",
+      "algorithm": "hist_gradient_boosting",
+      "accuracy_mean": 0.9328571428571429,
+      "accuracy_std": 0.014811743823805538,
+      "balanced_accuracy_mean": 0.9328571428571429,
+      "balanced_accuracy_std": 0.014811743823805571,
+      "macro_f1_mean": 0.9322916403071948,
+      "macro_f1_std": 0.014866945065526407
+    },
+    {
+      "setting": "pointwise_conservative_cont150",
+      "algorithm": "hist_gradient_boosting",
+      "accuracy_mean": 0.93,
+      "accuracy_std": 0.016288220358559133,
+      "balanced_accuracy_mean": 0.93,
+      "balanced_accuracy_std": 0.016288220358559057,
+      "macro_f1_mean": 0.9294891990061528,
+      "macro_f1_std": 0.01695222896255573
+    }
+  ],
+  "selected_test_metrics": {
+    "setting": "pointwise_strong_cont150",
+    "algorithm": "extra_trees",
+    "split": "test",
+    "accuracy": 0.9666666666666667,
+    "balanced_accuracy": 0.9666666666666666,
+    "macro_f1": 0.9666066966422235,
+    "confusion_matrix": "[[60, 0, 0, 0, 0], [1, 56, 0, 3, 0], [0, 2, 57, 1, 0], [1, 1, 1, 57, 0], [0, 0, 0, 0, 60]]"
+  },
+  "all_test_results": [
+    {
+      "setting": "pointwise_strong_cont150",
+      "algorithm": "hist_gradient_boosting",
+      "split": "test",
+      "accuracy": 0.94,
+      "balanced_accuracy": 0.9399999999999998,
+      "macro_f1": 0.9400057422297138,
+      "confusion_matrix": "[[57, 2, 0, 1, 0], [1, 57, 0, 2, 0], [0, 3, 53, 4, 0], [2, 1, 1, 55, 1], [0, 0, 0, 0, 60]]"
+    },
+    {
+      "setting": "pointwise_strong_cont150",
+      "algorithm": "extra_trees",
+      "split": "test",
+      "accuracy": 0.9666666666666667,
+      "balanced_accuracy": 0.9666666666666666,
+      "macro_f1": 0.9666066966422235,
+      "confusion_matrix": "[[60, 0, 0, 0, 0], [1, 56, 0, 3, 0], [0, 2, 57, 1, 0], [1, 1, 1, 57, 0], [0, 0, 0, 0, 60]]"
+    },
+    {
+      "setting": "pointwise_strong_cont150",
+      "algorithm": "rbf_svm",
+      "split": "test",
+      "accuracy": 0.9466666666666667,
+      "balanced_accuracy": 0.9466666666666667,
+      "macro_f1": 0.9467595114641381,
+      "confusion_matrix": "[[58, 1, 0, 1, 0], [1, 58, 0, 1, 0], [0, 3, 55, 2, 0], [3, 0, 2, 55, 0], [0, 1, 0, 1, 58]]"
+    }
+  ],
+  "fixed_v63_reference": {
+    "setting": "tight070_cont150",
+    "algorithm": "extra_trees",
+    "split": "test",
+    "accuracy": 0.97,
+    "balanced_accuracy": 0.97,
+    "macro_f1": 0.969939555209379,
+    "confusion_matrix": "[[60, 0, 0, 0, 0], [1, 56, 0, 3, 0], [0, 1, 58, 1, 0], [1, 1, 1, 57, 0], [0, 0, 0, 0, 60]]"
+  },
+  "phase_seconds": {
+    "cycle_extraction": 77.456,
+    "cross_validation_training_and_scoring": 285.444,
+    "final_feature_preparation": 22.938,
+    "final_model_fitting_all_three": 2.963,
+    "final_prediction_all_three": 0.14,
+    "total": 391.345
+  },
+  "resource_usage": {
+    "max_rss_mb": 595.48,
+    "user_cpu_seconds": 936.581,
+    "system_cpu_seconds": 5.017
+  },
+  "software": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+  "processor": "aarch64",
+  "cpu_count": 6
+}

@@ -1,0 +1,76 @@
+{
+  "version": "v6.3-noise-robustness",
+  "protocol": "Train once on clean 700-record Yaseen training split; evaluate fixed 300-record Yaseen hold-out clean and with deterministic additive white Gaussian noise.",
+  "n_train": 700,
+  "n_test": 300,
+  "seed": 42,
+  "snr_levels_db": [
+    "clean",
+    20,
+    10,
+    5,
+    0
+  ],
+  "noise_type": "additive white Gaussian noise",
+  "model_setting": {
+    "tightening_factor": 0.7,
+    "continuity_boost": 1.5,
+    "classifier": "ExtraTrees-500"
+  },
+  "noisy_test_used_for_training": false,
+  "metrics": [
+    {
+      "snr_db": "clean",
+      "n_test": 300,
+      "accuracy": 0.97,
+      "balanced_accuracy": 0.97,
+      "macro_f1": 0.969939555209379
+    },
+    {
+      "snr_db": "20",
+      "n_test": 300,
+      "accuracy": 0.9533333333333334,
+      "balanced_accuracy": 0.9533333333333331,
+      "macro_f1": 0.9532678166535131
+    },
+    {
+      "snr_db": "10",
+      "n_test": 300,
+      "accuracy": 0.9666666666666667,
+      "balanced_accuracy": 0.9666666666666666,
+      "macro_f1": 0.9666363169444834
+    },
+    {
+      "snr_db": "5",
+      "n_test": 300,
+      "accuracy": 0.7533333333333333,
+      "balanced_accuracy": 0.7533333333333333,
+      "macro_f1": 0.6975422675957436
+    },
+    {
+      "snr_db": "0",
+      "n_test": 300,
+      "accuracy": 0.41,
+      "balanced_accuracy": 0.41,
+      "macro_f1": 0.34485634590693254
+    }
+  ],
+  "phase_seconds": {
+    "total": 235.108
+  },
+  "resource_usage": {
+    "max_rss_mb": 545.51,
+    "user_cpu_seconds": 1147.98,
+    "system_cpu_seconds": 1.228
+  },
+  "software": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "sklearn": "1.9.1"
+  },
+  "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+  "processor": "aarch64",
+  "cpu_count": 6,
+  "interpretation": "SNR is defined relative to each clean recording RMS. SNR decreases as synthetic noise increases. Results measure robustness to white noise only and do not represent robustness to real environmental noise."
+}

@@ -1,0 +1,358 @@
+{
+  "version": "v6.3-external-physionet",
+  "protocol": "Train v6.3 five-class prototypes/corrector on 700 Yaseen recordings; no fitting on PhysioNet; project five-class prediction projected to Normal vs Abnormal.",
+  "source_dataset": "Yaseen 2018",
+  "target_dataset": "PhysioNet/CinC Challenge 2016 training set",
+  "yaseen_train_total": 700,
+  "yaseen_train_valid": 700,
+  "yaseen_holdout_unused": 300,
+  "physionet_target_total_labeled": 300,
+  "physionet_target_valid": 300,
+  "physionet_selection": {
+    "n_total_requested": 300,
+    "per_class_requested": 150,
+    "seed": 42,
+    "sampling": "stratified balanced subset from labeled training records"
+  },
+  "physionet_reference_files": [
+    "/home/ubuntu/heart-sound-signal-extraction-adam/data/external/physionet_challenge_2016/training-a/REFERENCE.csv",
+    "/home/ubuntu/heart-sound-signal-extraction-adam/data/external/physionet_challenge_2016/training-b/REFERENCE.csv",
+    "/home/ubuntu/heart-sound-signal-extraction-adam/data/external/physionet_challenge_2016/training-c/REFERENCE.csv",
+    "/home/ubuntu/heart-sound-signal-extraction-adam/data/external/physionet_challenge_2016/training-d/REFERENCE.csv",
+    "/home/ubuntu/heart-sound-signal-extraction-adam/data/external/physionet_challenge_2016/training-e/REFERENCE.csv",
+    "/home/ubuntu/heart-sound-signal-extraction-adam/data/external/physionet_challenge_2016/training-f/REFERENCE.csv"
+  ],
+  "selected_setting": {
+    "tightening_factor": 0.7,
+    "continuity_boost": 1.5
+  },
+  "five_class_projection": "N -> Normal; AS/MR/MS/MVP -> Abnormal",
+  "binary_metrics": {
+    "accuracy": 0.43,
+    "balanced_accuracy": 0.43,
+    "macro_f1": 0.3538310387827336,
+    "confusion_matrix_order_Normal_Abnormal": [
+      [
+        13,
+        137
+      ],
+      [
+        34,
+        116
+      ]
+    ],
+    "classification_report": {
+      "Normal": {
+        "precision": 0.2765957446808511,
+        "recall": 0.08666666666666667,
+        "f1-score": 0.1319796954314721,
+        "support": 150.0
+      },
+      "Abnormal": {
+        "precision": 0.45849802371541504,
+        "recall": 0.7733333333333333,
+        "f1-score": 0.575682382133995,
+        "support": 150.0
+      },
+      "accuracy": 0.43,
+      "macro avg": {
+        "precision": 0.3675468841981331,
+        "recall": 0.43,
+        "f1-score": 0.3538310387827336,
+        "support": 300.0
+      },
+      "weighted avg": {
+        "precision": 0.3675468841981331,
+        "recall": 0.43,
+        "f1-score": 0.35383103878273353,
+        "support": 300.0
+      }
+    }
+  },
+  "metrics_by_physionet_source_folder": {
+    "training-a": {
+      "n": 79,
+      "accuracy": 0.16455696202531644,
+      "balanced_accuracy": 0.547945205479452,
+      "macro_f1": 0.16442307692307692,
+      "confusion_matrix_order_Normal_Abnormal": [
+        [
+          7,
+          66
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "classification_report": {
+        "Normal": {
+          "precision": 1.0,
+          "recall": 0.0958904109589041,
+          "f1-score": 0.175,
+          "support": 73.0
+        },
+        "Abnormal": {
+          "precision": 0.08333333333333333,
+          "recall": 1.0,
+          "f1-score": 0.15384615384615385,
+          "support": 6.0
+        },
+        "accuracy": 0.16455696202531644,
+        "macro avg": {
+          "precision": 0.5416666666666666,
+          "recall": 0.547945205479452,
+          "f1-score": 0.16442307692307692,
+          "support": 79.0
+        },
+        "weighted avg": {
+          "precision": 0.930379746835443,
+          "recall": 0.16455696202531644,
+          "f1-score": 0.1733933787731256,
+          "support": 79.0
+        }
+      }
+    },
+    "training-b": {
+      "n": 46,
+      "accuracy": 0.5217391304347826,
+      "balanced_accuracy": 0.5217391304347826,
+      "macro_f1": 0.41025641025641024,
+      "confusion_matrix_order_Normal_Abnormal": [
+        [
+          2,
+          21
+        ],
+        [
+          1,
+          22
+        ]
+      ],
+      "classification_report": {
+        "Normal": {
+          "precision": 0.6666666666666666,
+          "recall": 0.08695652173913043,
+          "f1-score": 0.15384615384615385,
+          "support": 23.0
+        },
+        "Abnormal": {
+          "precision": 0.5116279069767442,
+          "recall": 0.9565217391304348,
+          "f1-score": 0.6666666666666666,
+          "support": 23.0
+        },
+        "accuracy": 0.5217391304347826,
+        "macro avg": {
+          "precision": 0.5891472868217054,
+          "recall": 0.5217391304347826,
+          "f1-score": 0.41025641025641024,
+          "support": 46.0
+        },
+        "weighted avg": {
+          "precision": 0.5891472868217054,
+          "recall": 0.5217391304347826,
+          "f1-score": 0.41025641025641024,
+          "support": 46.0
+        }
+      }
+    },
+    "training-c": {
+      "n": 2,
+      "accuracy": 0.0,
+      "balanced_accuracy": 0.0,
+      "macro_f1": 0.0,
+      "confusion_matrix_order_Normal_Abnormal": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "classification_report": {
+        "Normal": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "Abnormal": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "accuracy": 0.0,
+        "macro avg": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "weighted avg": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        }
+      }
+    },
+    "training-d": {
+      "n": 12,
+      "accuracy": 0.25,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.2,
+      "confusion_matrix_order_Normal_Abnormal": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "classification_report": {
+        "Normal": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 9.0
+        },
+        "Abnormal": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1-score": 0.4,
+          "support": 3.0
+        },
+        "accuracy": 0.25,
+        "macro avg": {
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1-score": 0.2,
+          "support": 12.0
+        },
+        "weighted avg": {
+          "precision": 0.0625,
+          "recall": 0.25,
+          "f1-score": 0.10000000000000002,
+          "support": 12.0
+        }
+      }
+    },
+    "training-e": {
+      "n": 146,
+      "accuracy": 0.5684931506849316,
+      "balanced_accuracy": 0.41150210084033617,
+      "macro_f1": 0.41380409151743036,
+      "confusion_matrix_order_Normal_Abnormal": [
+        [
+          4,
+          30
+        ],
+        [
+          33,
+          79
+        ]
+      ],
+      "classification_report": {
+        "Normal": {
+          "precision": 0.10810810810810811,
+          "recall": 0.11764705882352941,
+          "f1-score": 0.11267605633802817,
+          "support": 34.0
+        },
+        "Abnormal": {
+          "precision": 0.7247706422018348,
+          "recall": 0.7053571428571429,
+          "f1-score": 0.7149321266968326,
+          "support": 112.0
+        },
+        "accuracy": 0.5684931506849316,
+        "macro avg": {
+          "precision": 0.4164393751549715,
+          "recall": 0.41150210084033617,
+          "f1-score": 0.41380409151743036,
+          "support": 146.0
+        },
+        "weighted avg": {
+          "precision": 0.5811642986457615,
+          "recall": 0.5684931506849316,
+          "f1-score": 0.5746807130516316,
+          "support": 146.0
+        }
+      }
+    },
+    "training-f": {
+      "n": 15,
+      "accuracy": 0.4,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.2857142857142857,
+      "confusion_matrix_order_Normal_Abnormal": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "classification_report": {
+        "Normal": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 9.0
+        },
+        "Abnormal": {
+          "precision": 0.4,
+          "recall": 1.0,
+          "f1-score": 0.5714285714285714,
+          "support": 6.0
+        },
+        "accuracy": 0.4,
+        "macro avg": {
+          "precision": 0.2,
+          "recall": 0.5,
+          "f1-score": 0.2857142857142857,
+          "support": 15.0
+        },
+        "weighted avg": {
+          "precision": 0.16000000000000003,
+          "recall": 0.4,
+          "f1-score": 0.22857142857142856,
+          "support": 15.0
+        }
+      }
+    }
+  },
+  "raw_five_class_prediction_counts": {
+    "MS": 208,
+    "N": 47,
+    "MR": 38,
+    "MVP": 7
+  },
+  "phase_seconds": {
+    "feature_extraction": 169.633,
+    "model_and_scoring": 27.028,
+    "total": 197.038
+  },
+  "resource_usage": {
+    "max_rss_mb": 559.09,
+    "user_cpu_seconds": 1005.501,
+    "system_cpu_seconds": 0.859
+  },
+  "software": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "sklearn": "1.9.1"
+  },
+  "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+  "processor": "aarch64",
+  "cpu_count": 6,
+  "interpretation": "This is an external binary domain-generalization result. PhysioNet does not provide the five Yaseen disease labels, so raw five-class predictions are diagnostic only and must not be reported as five-class ground-truth accuracy."
+}

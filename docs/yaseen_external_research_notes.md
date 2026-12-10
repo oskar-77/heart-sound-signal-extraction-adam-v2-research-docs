@@ -1,0 +1,33 @@
+# External research notes for Yaseen comparison
+
+- Springer official repository: https://github.com/davidspringer/Springer-Segmentation-Code
+  - MATLAB code for heart sound segmentation based on duration-dependent HMM.
+  - Files include feature extraction, training, and extended Viterbi decoding.
+- PhysioNet HSS package: https://physionet.org/content/hss/1.0/
+  - Logistic-regression HSMM.
+  - Features: homomorphic envelope, Hilbert envelope, PSD envelope, DWT envelope.
+  - Training requires audio plus R-peak and end-T-wave annotations.
+  - Running requires trained B matrix, pi vector, observation distribution, and heart-rate estimation.
+- Springer run API: https://physionet.org/content/hss/1.0/runSpringerSegmentationAlgorithm.m
+  - Returns assigned four-state sequence at original sampling rate.
+- Springer training API: https://physionet.org/content/hss/1.0/trainSpringerSegmentationAlgorithm.m
+  - Requires annotated R-peak and end-T-wave locations; trains logistic regression-HSMM parameters.
+- Yang et al. 2022: https://doi.org/10.1186/s12911-022-01976-6
+  - 1000 recordings, five classes, 8 kHz mono, 3 cycles; fuzzy matching with Gaussian wavelets; RF best 96.5% under 10-fold CV; integrated fuzzy features + MFCC with SVM reported 99.0% accuracy on same dataset.
+- Yaseen et al. 2018: https://doi.org/10.3390/app8122344
+  - 1000 recordings, five classes; MFCC and DWT with SVM/DNN/KNN; comparison is same-source internal benchmark.
+- Almosained et al. 2026: https://doi.org/10.3390/electronics15030601
+  - Uses 1000-recording five-class PCG dataset; recurrence-plot-derived features and ML; details need exact paper verification before quoting numerical results.
+- Chen & Gu 2025: https://doi.org/10.1038/s41598-025-12303-0
+  - Uses Yaseen among three PCG datasets; dual-branch feature extraction; exact Yaseen result must be separated from aggregate results.
+- Hua et al. 2026: https://doi.org/10.3389/fmedt.2026.1883548
+  - Uses Yaseen and PhysioNet/CinC; dual-branch CNN-BiLSTM with hybrid cepstral fusion; exact Yaseen task/result must be verified.
+- Noor Ali et al. 2026: https://doi.org/10.35882/jeeemi.v8i4.1724
+  - Yaseen five-class setup; STFT with BiLSTM/CNN-BiLSTM; exact metrics and split need separate verification.
+- Bukhari et al. 2025 preprint: https://ssrn.com/abstract=6192392
+  - Yaseen binary and five-class experiments; Time-Series Transformer plus hand-engineered multidomain features; reported 100% binary and 99% five-class in the attached review; preprint and protocol limitations must be stated.
+- Polat & Zengin 2026: https://doi.org/10.3390/app16178688
+  - Yaseen used for binary Normal/Abnormal evaluation; attached review reports 100% with four-fold CV, but this is not comparable to five-class v6.3.
+- v6.3 local result from results/v6_3_regionwise_corrector/v6_3_summary.json:
+  - 700/300 stratified record-level split, five classes; Extra Trees; Accuracy and Balanced Accuracy 97.00%, Macro-F1 96.9939555%; 5-fold training CV Macro-F1 95.6779% ± 0.9398%; runtime 386.064 s, max RSS 590.22 MB, 6 CPU cores, Python 3.12.3, numpy 2.5.4, pandas 3.1.0, sklearn 1.9.1, scipy 1.18.1.
+- v6.3 ablation runtime: 852.169 s, max RSS 594.97 MB, CPU user 1258.588 s; full test remains 97.00%.

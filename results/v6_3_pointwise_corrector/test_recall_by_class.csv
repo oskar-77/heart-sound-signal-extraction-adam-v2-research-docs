@@ -1,0 +1,16 @@
+setting,algorithm,class,recall
+pointwise_strong_cont150,hist_gradient_boosting,AS,0.95
+pointwise_strong_cont150,hist_gradient_boosting,MR,0.95
+pointwise_strong_cont150,hist_gradient_boosting,MS,0.8833333333333333
+pointwise_strong_cont150,hist_gradient_boosting,MVP,0.9166666666666666
+pointwise_strong_cont150,hist_gradient_boosting,N,1.0
+pointwise_strong_cont150,extra_trees,AS,1.0
+pointwise_strong_cont150,extra_trees,MR,0.9333333333333333
+pointwise_strong_cont150,extra_trees,MS,0.95
+pointwise_strong_cont150,extra_trees,MVP,0.95
+pointwise_strong_cont150,extra_trees,N,1.0
+pointwise_strong_cont150,rbf_svm,AS,0.9666666666666667
+pointwise_strong_cont150,rbf_svm,MR,0.9666666666666667
+pointwise_strong_cont150,rbf_svm,MS,0.9166666666666666
+pointwise_strong_cont150,rbf_svm,MVP,0.9166666666666666
+pointwise_strong_cont150,rbf_svm,N,0.9666666666666667

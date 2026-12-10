@@ -1,0 +1,14 @@
+{
+  "n_total": 1000,
+  "n_train": 800,
+  "n_test": 200,
+  "n_points": 512,
+  "target_beats": 3,
+  "interval_baseline_accuracy": 0.41,
+  "adam_test_accuracy": 0.785,
+  "improvement_vs_interval": 0.37500000000000006,
+  "avg_bpm": 146.0170782953278,
+  "avg_three_beats_s": 1.4662165,
+  "avg_dominant_freq_hz": 108.29814363933421,
+  "avg_amplitude": 0.4204105483758138
+}

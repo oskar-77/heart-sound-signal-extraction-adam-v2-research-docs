@@ -1,0 +1,16 @@
+pair,metric,coefficient
+MVP_vs_MS,robust_probability,-4.096937901173213
+MVP_vs_MS,quantile_inside,-4.34437853607824
+MVP_vs_MS,shape,-1.7087729627074304
+MVP_vs_MS,continuity,-1.7731329746010462
+MVP_vs_MS,spectral,0.023751745801693265
+MS_vs_MR,robust_probability,-2.3143327001237397
+MS_vs_MR,quantile_inside,-2.8291876417909325
+MS_vs_MR,shape,-0.8125384675701045
+MS_vs_MR,continuity,-2.1209994434966735
+MS_vs_MR,spectral,0.9198980230245937
+MVP_vs_AS,robust_probability,-1.4349990437120246
+MVP_vs_AS,quantile_inside,-3.907400635255843
+MVP_vs_AS,shape,-1.5301150471771927
+MVP_vs_AS,continuity,-2.260296254346985
+MVP_vs_AS,spectral,0.3367687860498035

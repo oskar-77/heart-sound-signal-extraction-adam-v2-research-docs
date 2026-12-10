@@ -1,0 +1,21 @@
+{
+  "train_fraction": 0.7,
+  "test_fraction": 0.3,
+  "baseline_accuracy": 0.7033333333333334,
+  "adam_accuracy": 0.8033333333333333,
+  "cv_mean": 0.8057142857142857,
+  "cv_std": 0.0031943828249996883,
+  "abnormal_recall": 1.0,
+  "normal_specificity": 0.016666666666666666,
+  "balanced_accuracy": 0.5083333333333333,
+  "confusion_matrix": [
+    [
+      240,
+      0
+    ],
+    [
+      59,
+      1
+    ]
+  ]
+}

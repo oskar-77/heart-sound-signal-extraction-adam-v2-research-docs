@@ -1,0 +1,11 @@
+{
+  "train_fraction": 0.4,
+  "test_fraction": 0.6,
+  "test_accuracy_baseline": 0.4666666666666667,
+  "test_accuracy_adam_minibatch": 0.6033333333333334,
+  "cv_mean": 0.58,
+  "cv_std": 0.07479137650825794,
+  "error_count": 238,
+  "batch_size": 32,
+  "points": 1024
+}

@@ -1,0 +1,36 @@
+ablation,description,fold,n_features,accuracy,balanced_accuracy,macro_f1
+full,all feature blocks retained,1,135,0.9428571428571428,0.9428571428571428,0.941402578063195
+full,all feature blocks retained,2,135,0.9642857142857143,0.9642857142857142,0.964397103870788
+full,all feature blocks retained,3,135,0.9571428571428572,0.9571428571428571,0.9566773950831312
+full,all feature blocks retained,4,135,0.9642857142857143,0.9642857142857142,0.9644444444444445
+full,all feature blocks retained,5,135,0.9571428571428572,0.9571428571428571,0.956974218897994
+drop_robust_probability,remove robust probability,1,115,0.9428571428571428,0.9428571428571428,0.941402578063195
+drop_robust_probability,remove robust probability,2,115,0.95,0.95,0.9503023094459312
+drop_robust_probability,remove robust probability,3,115,0.9571428571428572,0.9571428571428571,0.9567983872186424
+drop_robust_probability,remove robust probability,4,115,0.9642857142857143,0.9642857142857142,0.9644444444444445
+drop_robust_probability,remove robust probability,5,115,0.95,0.95,0.9499731303179579
+drop_quantile_inside,remove outside-distance/quantile,1,115,0.9428571428571428,0.9428571428571428,0.9424664741211393
+drop_quantile_inside,remove outside-distance/quantile,2,115,0.9571428571428572,0.9571428571428571,0.957364082445752
+drop_quantile_inside,remove outside-distance/quantile,3,115,0.9714285714285714,0.9714285714285715,0.9712781780295391
+drop_quantile_inside,remove outside-distance/quantile,4,115,0.9714285714285714,0.9714285714285715,0.9717095483133219
+drop_quantile_inside,remove outside-distance/quantile,5,115,0.95,0.95,0.9498632946001369
+drop_shape,remove shape similarity,1,115,0.95,0.95,0.9491401731394198
+drop_shape,remove shape similarity,2,115,0.95,0.95,0.9502946860420813
+drop_shape,remove shape similarity,3,115,0.9571428571428572,0.9571428571428571,0.9570195075151904
+drop_shape,remove shape similarity,4,115,0.9571428571428572,0.9571428571428571,0.956532507739938
+drop_shape,remove shape similarity,5,115,0.95,0.95,0.9493205060718672
+drop_continuity,"remove continuity, continuity margins and continuity transitions",1,80,0.9571428571428572,0.9571428571428571,0.9568395387633137
+drop_continuity,"remove continuity, continuity margins and continuity transitions",2,80,0.9571428571428572,0.9571428571428571,0.9571002979145978
+drop_continuity,"remove continuity, continuity margins and continuity transitions",3,80,0.9857142857142858,0.9857142857142858,0.9857097288676236
+drop_continuity,"remove continuity, continuity margins and continuity transitions",4,80,0.9571428571428572,0.9571428571428573,0.957037787363137
+drop_continuity,"remove continuity, continuity margins and continuity transitions",5,80,0.9785714285714285,0.9785714285714284,0.9785097537575952
+drop_spectral,remove spectral similarity,1,115,0.9428571428571428,0.9428571428571428,0.9413264490749278
+drop_spectral,remove spectral similarity,2,115,0.9571428571428572,0.9571428571428571,0.9572169689024121
+drop_spectral,remove spectral similarity,3,115,0.9785714285714285,0.9785714285714286,0.9785509053022665
+drop_spectral,remove spectral similarity,4,115,0.95,0.95,0.9502229845626072
+drop_spectral,remove spectral similarity,5,115,0.95,0.95,0.9499731303179579
+drop_transition_differences,remove only temporal continuity differences,1,120,0.95,0.95,0.9491401731394198
+drop_transition_differences,remove only temporal continuity differences,2,120,0.95,0.95,0.9502946860420813
+drop_transition_differences,remove only temporal continuity differences,3,120,0.9714285714285714,0.9714285714285715,0.9713646181914071
+drop_transition_differences,remove only temporal continuity differences,4,120,0.9642857142857143,0.9642857142857142,0.9644444444444445
+drop_transition_differences,remove only temporal continuity differences,5,120,0.9571428571428572,0.9571428571428571,0.956970663483693

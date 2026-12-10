@@ -1,0 +1,12 @@
+{
+  "train_fraction": 0.7,
+  "test_fraction": 0.3,
+  "shuffled": true,
+  "train_accuracy": 0.6214285714285714,
+  "test_accuracy": 0.5766666666666667,
+  "batch_v6_test_accuracy": 0.5766666666666667,
+  "accepted": 1,
+  "blocked": 699,
+  "mean_attempts": 11.984285714285715,
+  "error_count": 127
+}

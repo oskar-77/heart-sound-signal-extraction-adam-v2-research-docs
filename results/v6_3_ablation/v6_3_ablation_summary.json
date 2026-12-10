@@ -1,0 +1,228 @@
+{
+  "version": "v6.3-ablation",
+  "baseline": "v6.3-regionwise-corrector",
+  "fixed_setting": "tight070_cont150",
+  "fixed_algorithm": "extra_trees",
+  "continuity_boost": 1.5,
+  "protocol": "70/30 stratified split, prototypes and calibration built inside each training fold, 5-fold CV on training only, fixed test set",
+  "ablations": [
+    {
+      "name": "full",
+      "description": "all feature blocks retained"
+    },
+    {
+      "name": "drop_robust_probability",
+      "description": "remove robust probability"
+    },
+    {
+      "name": "drop_quantile_inside",
+      "description": "remove outside-distance/quantile"
+    },
+    {
+      "name": "drop_shape",
+      "description": "remove shape similarity"
+    },
+    {
+      "name": "drop_continuity",
+      "description": "remove continuity, continuity margins and continuity transitions"
+    },
+    {
+      "name": "drop_spectral",
+      "description": "remove spectral similarity"
+    },
+    {
+      "name": "drop_transition_differences",
+      "description": "remove only temporal continuity differences"
+    }
+  ],
+  "n_train": 700,
+  "n_test": 300,
+  "cv_summary": [
+    {
+      "ablation": "drop_continuity",
+      "description": "remove continuity, continuity margins and continuity transitions",
+      "n_features": 80,
+      "accuracy_mean": 0.9671428571428571,
+      "accuracy_std": 0.013923991921155655,
+      "balanced_accuracy_mean": 0.9671428571428571,
+      "balanced_accuracy_std": 0.013923991921155647,
+      "macro_f1_mean": 0.9670394213332536,
+      "macro_f1_std": 0.013991116558345904,
+      "delta_macro_f1_vs_full": 0.010260273261343045,
+      "delta_accuracy_vs_full": 0.010000000000000009
+    },
+    {
+      "ablation": "drop_quantile_inside",
+      "description": "remove outside-distance/quantile",
+      "n_features": 115,
+      "accuracy_mean": 0.9585714285714285,
+      "accuracy_std": 0.012777531299998843,
+      "balanced_accuracy_mean": 0.9585714285714285,
+      "balanced_accuracy_std": 0.012777531299998857,
+      "macro_f1_mean": 0.9585363155019777,
+      "macro_f1_std": 0.012949173209903506,
+      "delta_macro_f1_vs_full": 0.0017571674300671525,
+      "delta_accuracy_vs_full": 0.0014285714285714457
+    },
+    {
+      "ablation": "drop_transition_differences",
+      "description": "remove only temporal continuity differences",
+      "n_features": 120,
+      "accuracy_mean": 0.9585714285714285,
+      "accuracy_std": 0.009313146293146675,
+      "balanced_accuracy_mean": 0.9585714285714285,
+      "balanced_accuracy_std": 0.00931314629314667,
+      "macro_f1_mean": 0.9584429170602091,
+      "macro_f1_std": 0.009461645401856065,
+      "delta_macro_f1_vs_full": 0.001663768988298564,
+      "delta_accuracy_vs_full": 0.0014285714285714457
+    },
+    {
+      "ablation": "full",
+      "description": "all feature blocks retained",
+      "n_features": 135,
+      "accuracy_mean": 0.9571428571428571,
+      "accuracy_std": 0.00874817765279712,
+      "balanced_accuracy_mean": 0.9571428571428571,
+      "balanced_accuracy_std": 0.008748177652797033,
+      "macro_f1_mean": 0.9567791480719106,
+      "macro_f1_std": 0.009397836593643205,
+      "delta_macro_f1_vs_full": 0.0,
+      "delta_accuracy_vs_full": 0.0
+    },
+    {
+      "ablation": "drop_spectral",
+      "description": "remove spectral similarity",
+      "n_features": 115,
+      "accuracy_mean": 0.9557142857142857,
+      "accuracy_std": 0.013739560044050981,
+      "balanced_accuracy_mean": 0.9557142857142857,
+      "balanced_accuracy_std": 0.013739560044051009,
+      "macro_f1_mean": 0.9554580876320344,
+      "macro_f1_std": 0.014085153180453341,
+      "delta_macro_f1_vs_full": -0.0013210604398761205,
+      "delta_accuracy_vs_full": -0.0014285714285713347
+    },
+    {
+      "ablation": "drop_robust_probability",
+      "description": "remove robust probability",
+      "n_features": 115,
+      "accuracy_mean": 0.9528571428571428,
+      "accuracy_std": 0.008144110179279603,
+      "balanced_accuracy_mean": 0.9528571428571428,
+      "balanced_accuracy_std": 0.00814411017927953,
+      "macro_f1_mean": 0.9525841698980342,
+      "macro_f1_std": 0.008594738953483134,
+      "delta_macro_f1_vs_full": -0.004194978173876374,
+      "delta_accuracy_vs_full": -0.004285714285714226
+    },
+    {
+      "ablation": "drop_shape",
+      "description": "remove shape similarity",
+      "n_features": 115,
+      "accuracy_mean": 0.9528571428571428,
+      "accuracy_std": 0.003912303982179821,
+      "balanced_accuracy_mean": 0.9528571428571428,
+      "balanced_accuracy_std": 0.003912303982179749,
+      "macro_f1_mean": 0.9524614761016993,
+      "macro_f1_std": 0.003966757940179913,
+      "delta_macro_f1_vs_full": -0.004317671970211268,
+      "delta_accuracy_vs_full": -0.004285714285714226
+    }
+  ],
+  "test_results": [
+    {
+      "ablation": "full",
+      "n_features": 135,
+      "split": "test",
+      "accuracy": 0.97,
+      "balanced_accuracy": 0.97,
+      "macro_f1": 0.969939555209379,
+      "confusion_matrix": "[[60, 0, 0, 0, 0], [1, 56, 0, 3, 0], [0, 1, 58, 1, 0], [1, 1, 1, 57, 0], [0, 0, 0, 0, 60]]"
+    },
+    {
+      "ablation": "drop_robust_probability",
+      "n_features": 115,
+      "split": "test",
+      "accuracy": 0.9733333333333334,
+      "balanced_accuracy": 0.9733333333333334,
+      "macro_f1": 0.9732995335320996,
+      "confusion_matrix": "[[60, 0, 0, 0, 0], [1, 56, 0, 3, 0], [0, 1, 58, 1, 0], [0, 1, 1, 58, 0], [0, 0, 0, 0, 60]]"
+    },
+    {
+      "ablation": "drop_quantile_inside",
+      "n_features": 115,
+      "split": "test",
+      "accuracy": 0.9566666666666667,
+      "balanced_accuracy": 0.9566666666666667,
+      "macro_f1": 0.9564311673275105,
+      "confusion_matrix": "[[60, 0, 0, 0, 0], [1, 56, 0, 3, 0], [0, 2, 57, 1, 0], [3, 1, 2, 54, 0], [0, 0, 0, 0, 60]]"
+    },
+    {
+      "ablation": "drop_shape",
+      "n_features": 115,
+      "split": "test",
+      "accuracy": 0.9433333333333334,
+      "balanced_accuracy": 0.9433333333333331,
+      "macro_f1": 0.9430706691682301,
+      "confusion_matrix": "[[60, 0, 0, 0, 0], [1, 54, 0, 5, 0], [0, 2, 57, 1, 0], [2, 1, 3, 53, 1], [0, 0, 0, 1, 59]]"
+    },
+    {
+      "ablation": "drop_continuity",
+      "n_features": 80,
+      "split": "test",
+      "accuracy": 0.9633333333333334,
+      "balanced_accuracy": 0.9633333333333333,
+      "macro_f1": 0.9630104672602927,
+      "confusion_matrix": "[[60, 0, 0, 0, 0], [1, 56, 0, 3, 0], [0, 1, 59, 0, 0], [2, 1, 3, 54, 0], [0, 0, 0, 0, 60]]"
+    },
+    {
+      "ablation": "drop_spectral",
+      "n_features": 115,
+      "split": "test",
+      "accuracy": 0.9666666666666667,
+      "balanced_accuracy": 0.9666666666666666,
+      "macro_f1": 0.9665771095540325,
+      "confusion_matrix": "[[60, 0, 0, 0, 0], [1, 56, 0, 3, 0], [0, 1, 58, 1, 0], [2, 1, 1, 56, 0], [0, 0, 0, 0, 60]]"
+    },
+    {
+      "ablation": "drop_transition_differences",
+      "n_features": 120,
+      "split": "test",
+      "accuracy": 0.9666666666666667,
+      "balanced_accuracy": 0.9666666666666666,
+      "macro_f1": 0.9665771095540325,
+      "confusion_matrix": "[[60, 0, 0, 0, 0], [1, 56, 0, 3, 0], [0, 1, 58, 1, 0], [2, 1, 1, 56, 0], [0, 0, 0, 0, 60]]"
+    }
+  ],
+  "full_test_result": {
+    "ablation": "full",
+    "n_features": 135,
+    "split": "test",
+    "accuracy": 0.97,
+    "balanced_accuracy": 0.97,
+    "macro_f1": 0.969939555209379,
+    "confusion_matrix": "[[60, 0, 0, 0, 0], [1, 56, 0, 3, 0], [0, 1, 58, 1, 0], [1, 1, 1, 57, 0], [0, 0, 0, 0, 60]]"
+  },
+  "phase_seconds": {
+    "cycle_extraction": 78.171,
+    "cross_validation": 601.934,
+    "final_preparation_and_training": 169.853,
+    "total": 852.169
+  },
+  "resource_usage": {
+    "max_rss_mb": 594.97,
+    "user_cpu_seconds": 1258.588,
+    "system_cpu_seconds": 8.545
+  },
+  "software": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+  "processor": "aarch64",
+  "cpu_count": 6
+}

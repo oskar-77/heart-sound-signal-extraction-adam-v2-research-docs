@@ -1,0 +1,78 @@
+{
+  "version": "reference-methods-comparison",
+  "protocol": "same fixed stratified 70/30 Yaseen split, seed=42; 5-fold CV on training only; fixed test evaluated once",
+  "n_total": 1000,
+  "n_train": 700,
+  "n_test": 300,
+  "classes": [
+    "AS",
+    "MR",
+    "MS",
+    "MVP",
+    "N"
+  ],
+  "methods": {
+    "mfcc_dwt_rbf_svm": "MFCC plus Haar-DWT-style band energies with RBF-SVM, inspired by Yaseen/Son/Kwon 2018",
+    "rqa_knn": "Recurrence/RQA statistics with distance-weighted KNN, inspired by Almosained et al. 2026"
+  },
+  "feature_counts": {
+    "mfcc_dwt_rbf_svm": 88,
+    "rqa_knn": 20
+  },
+  "cv_summary": [
+    {
+      "method": "mfcc_dwt_rbf_svm",
+      "accuracy_mean": 0.9400000000000001,
+      "accuracy_std": 0.019298937265866154,
+      "balanced_accuracy_mean": 0.9400000000000001,
+      "balanced_accuracy_std": 0.01929893726586616,
+      "macro_f1_mean": 0.9399238872970235,
+      "macro_f1_std": 0.019449581627662336
+    },
+    {
+      "method": "rqa_knn",
+      "accuracy_mean": 0.8271428571428572,
+      "accuracy_std": 0.012777531299998814,
+      "balanced_accuracy_mean": 0.8271428571428572,
+      "balanced_accuracy_std": 0.012777531299998757,
+      "macro_f1_mean": 0.8234274389876635,
+      "macro_f1_std": 0.013622118835838932
+    }
+  ],
+  "test_results": [
+    {
+      "accuracy": 0.9466666666666667,
+      "balanced_accuracy": 0.9466666666666667,
+      "macro_f1": 0.9465239650764422,
+      "method": "mfcc_dwt_rbf_svm",
+      "n_test": 300,
+      "confusion_matrix": "[[60, 0, 0, 0, 0], [0, 57, 1, 1, 1], [3, 0, 56, 1, 0], [4, 0, 2, 53, 1], [0, 1, 0, 1, 58]]"
+    },
+    {
+      "accuracy": 0.84,
+      "balanced_accuracy": 0.8400000000000001,
+      "macro_f1": 0.8330825263692972,
+      "method": "rqa_knn",
+      "n_test": 300,
+      "confusion_matrix": "[[55, 3, 1, 1, 0], [4, 55, 1, 0, 0], [4, 0, 53, 2, 1], [2, 10, 10, 33, 5], [0, 1, 0, 3, 56]]"
+    }
+  ],
+  "phase_seconds": {
+    "cycle_extraction": 85.958,
+    "total": 86.071
+  },
+  "resource_usage": {
+    "max_rss_mb": 245.1,
+    "user_cpu_seconds": 478.323
+  },
+  "software": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+  "processor": "aarch64",
+  "cpu_count": 6
+}
