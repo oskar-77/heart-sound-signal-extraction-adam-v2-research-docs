@@ -1,5 +1,13 @@
 # Heart Sound Signal Extraction with Central Filters, Fingerprints, and Adam
 
+[![Repository](https://img.shields.io/badge/repository-public-brightgreen)](https://github.com/oskar-77/heart-sound-signal-extraction-adam-v2-research-docs)
+[![Documentation](https://img.shields.io/badge/documentation-Arabic%20research%20reports-blue)](docs/research_ar/00_index.md)
+[![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](requirements.txt)
+[![Dataset](https://img.shields.io/badge/dataset-1%2C000%20WAV%20recordings-6f42c1)](data/README.md)
+[![Internal evaluation](https://img.shields.io/badge/v6.3%20internal%20accuracy-97.00%25-2ea44f)](docs/research_ar/03_experiments_and_results_ar.md)
+[![External evaluation](https://img.shields.io/badge/PhysioNet%20zero--shot%20balanced%20accuracy-43.00%25-d73a49)](docs/research_ar/03_experiments_and_results_ar.md)
+
+
 مشروع لمعالجة وتصنيف أصوات القلب الحقيقية باستخدام الفلاتر المركزية والبصمات المحلية، مع مقارنة واضحة بين الإصدار الأصلي والإصدارات المحسنة. يعتمد التنفيذ على Python وNumPy وSciPy وpandas وscikit-learn وJupyter، ويطبق Adam يدوياً باستخدام NumPy.
 
 ## البيانات والفئات
