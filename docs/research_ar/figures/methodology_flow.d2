@@ -1,0 +1,11 @@
+direction: right
+WAV: "تسجيل WAV\n8 kHz / mono"
+prep: "mono + median removal\nrobust amplitude normalization"
+filter: "Butterworth band-pass\nHilbert envelope + smoothing"
+cycles: "autocorrelation period\npeaks + up to 3 quality cycles"
+align: "piecewise resampling\n512 points / 4 regions"
+proto: "training-only prototypes\nmedian / MAD / q05 / q95"
+scores: "5 regional similarities\nmargin + continuity transitions"
+model: "calibration + candidate models\nExtra Trees selected by CV"
+pred: "5-class prediction\nAS / MR / MS / MVP / N"
+WAV -> prep -> filter -> cycles -> align -> proto -> scores -> model -> pred
