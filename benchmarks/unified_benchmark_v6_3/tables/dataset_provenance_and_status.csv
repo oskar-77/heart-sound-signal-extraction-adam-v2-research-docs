@@ -1,0 +1,5 @@
+item,status,source
+WAV files in fresh checkout,Not available in the repository,data/archives exists but data/extracted is absent
+Patient or subject IDs,Not available in the repository,current manifests and archives
+Stored original v6.3 result,Available,results/reference_v6_3_original/v6_3_summary.json
+Fresh unified Track A metrics,Not run,benchmarks/unified_benchmark_v6_3/run_track_a.py

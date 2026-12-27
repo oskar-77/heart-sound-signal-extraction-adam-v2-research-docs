@@ -1,10 +1,10 @@
 # Unified Benchmark v6.3
 
-هذا مجلد مستقل للـ Benchmark الموحد. لا يستبدل النسخة الأصلية من v6.3 ولا يكتب فوق نتائجها. مصدر المشروع المثبت هو commit `8a95f4f6a50567d7fc110691c8c03cf9ac887abd`.
+هذا مجلد مستقل للـ Benchmark الموحد ويمثل النسخة التطويرية الجديدة من v6.3. لا يستبدل النسخة الأصلية من v6.3 ولا يكتب فوق نتائجها. مصدر المشروع المثبت هو commit `8a95f4f6a50567d7fc110691c8c03cf9ac887abd`.
 
 ## الحالة الحالية
 
-تم إنشاء configuration مركزي، نسخة مجمدة من كود v6.3، نسخة من سكربتات المقارنة، snapshot واضح للنتائج الأصلية، وتدقيق أولي للتسرب. ملفات WAV غير مستخرجة في هذه البيئة؛ لذلك لم تُشغّل تجربة Benchmark جديدة ولم تُنشأ أرقام جديدة.
+تم إنشاء نسخة تطويرية تنفيذية، configuration مركزي، نسخة مجمدة من كود v6.3، مشغل موحد، أداة manifest بالـ SHA-256، سكربتات المقارنة، snapshot واضح للنتائج الأصلية، وتدقيق للتسرب. ملفات WAV غير مستخرجة في هذه البيئة؛ لذلك لم تُشغّل تجربة Benchmark جديدة ولم تُنشأ أرقام جديدة.
 
 ## المسارات
 
@@ -14,6 +14,9 @@
 - `src/run_v6_1_aligned_prototypes_frozen.py`: تبعية الاستخراج والقوالب المجمدة.
 - `src/reference_methods_comparison_frozen.py`: سكربت المقارنة المرجعية المجمد.
 - `run_track_a.py`: تشغيل Track A بعد استخراج WAV.
+- `run_unified_benchmark.py`: نقطة الدخول للنسخة التطويرية الجديدة.
+- `src/v6_3_unified_benchmark_dev.py`: orchestration الفعلي لـ v6.3 والـ baselines.
+- `src/make_benchmark_manifest.py`: إنشاء manifest للملفات والـ SHA-256.
 - `src/leakage_audit.py`: تقرير فحوصات التسرب وحالة البيانات.
 - `results/reference_v6_3_original/`: نتائج v6.3 المحفوظة قبل Benchmark.
 - `results/audits/`: حالات التشغيل وتقارير التسرب.
