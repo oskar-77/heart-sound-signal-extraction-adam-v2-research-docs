@@ -1,0 +1,37 @@
+# Unified Benchmark v6.3
+
+هذا مجلد مستقل للـ Benchmark الموحد. لا يستبدل النسخة الأصلية من v6.3 ولا يكتب فوق نتائجها. مصدر المشروع المثبت هو commit `8a95f4f6a50567d7fc110691c8c03cf9ac887abd`.
+
+## الحالة الحالية
+
+تم إنشاء configuration مركزي، نسخة مجمدة من كود v6.3، نسخة من سكربتات المقارنة، snapshot واضح للنتائج الأصلية، وتدقيق أولي للتسرب. ملفات WAV غير مستخرجة في هذه البيئة؛ لذلك لم تُشغّل تجربة Benchmark جديدة ولم تُنشأ أرقام جديدة.
+
+## المسارات
+
+- `configs/benchmark_config.json`: كل الإعدادات القابلة للقراءة الآلية.
+- `configs/environment_snapshot.json`: إصدار Python وبيئة الحزم المرصودة.
+- `src/v6_3_regionwise_corrector_frozen.py`: نسخة مجمدة من سكربت v6.3 الأصلي.
+- `src/run_v6_1_aligned_prototypes_frozen.py`: تبعية الاستخراج والقوالب المجمدة.
+- `src/reference_methods_comparison_frozen.py`: سكربت المقارنة المرجعية المجمد.
+- `run_track_a.py`: تشغيل Track A بعد استخراج WAV.
+- `src/leakage_audit.py`: تقرير فحوصات التسرب وحالة البيانات.
+- `results/reference_v6_3_original/`: نتائج v6.3 المحفوظة قبل Benchmark.
+- `results/audits/`: حالات التشغيل وتقارير التسرب.
+
+## تشغيل Track A
+
+استخرج الأرشيفات الخمسة إلى: `benchmarks/unified_benchmark_v6_3/data/extracted/` ثم نفّذ:
+
+```bash
+python benchmarks/unified_benchmark_v6_3/src/leakage_audit.py
+python benchmarks/unified_benchmark_v6_3/run_track_a.py
+```
+
+Track A يستخدم 1,000 تسجيل، خمس فئات، تقسيمًا طبقيًا 70/30، seed=42، و5-fold CV داخل التدريب فقط. لا تُستخدم نتيجة الاختبار لاختيار الإعداد أو المصنف.
+
+## ما لم يُنفذ
+
+- Track B patient-aware: `Not available in the repository` لأن معرفات المرضى غير موجودة.
+- إعادة تشغيل Benchmark على WAV: معلقة إلى حين استخراج البيانات.
+- قياس latency وwarm-up وthroughput لكل baseline: `Not measured`.
+- مقارنات الأدبيات المنشورة: تحفظ في جدول منفصل ولا تعد Benchmark مباشرًا.

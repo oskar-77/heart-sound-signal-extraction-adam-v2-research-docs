@@ -1,0 +1,123 @@
+{
+  "benchmark_id": "unified_benchmark_v6_3",
+  "created_utc": "2026-12-27T21:02:45.157103+00:00",
+  "source_repository": "https://github.com/oskar-77/heart-sound-signal-extraction-adam-v2-research-docs",
+  "source_commit": "8a95f4f6a50567d7fc110691c8c03cf9ac887abd",
+  "original_v63_preserved": true,
+  "data": {
+    "name": "Yaseen heart-sound dataset",
+    "root": "data/extracted",
+    "expected_files": 1000,
+    "classes": [
+      "AS",
+      "MR",
+      "MS",
+      "MVP",
+      "N"
+    ],
+    "files_per_class": 200,
+    "sample_rate_hz": 8000,
+    "channels": 1
+  },
+  "track_a_internal_record_level": {
+    "enabled": true,
+    "split": "stratified train_test_split",
+    "train_fraction": 0.7,
+    "n_train": 700,
+    "n_test": 300,
+    "seed": 42,
+    "cv_folds": 5,
+    "test_used_for_model_selection": false
+  },
+  "track_b_repeated_patient_aware": {
+    "enabled": false,
+    "status": "Not available in the repository: patient/subject IDs are not present in the current manifests",
+    "n_seeds": "Not run"
+  },
+  "track_c_external": {
+    "enabled": false,
+    "status": "Existing PhysioNet result is a separate binary zero-shot experiment, not a five-class unified benchmark",
+    "datasets": [
+      "PhysioNet/CinC"
+    ]
+  },
+  "v63": {
+    "adam_used": false,
+    "regions": {
+      "S1": [
+        0.0,
+        0.25
+      ],
+      "systole": [
+        0.25,
+        0.6
+      ],
+      "S2": [
+        0.6,
+        0.8
+      ],
+      "diastole": [
+        0.8,
+        1.0
+      ]
+    },
+    "cycle_points": 512,
+    "metrics": [
+      "robust_probability",
+      "quantile_inside",
+      "shape",
+      "continuity",
+      "spectral"
+    ],
+    "feature_length": 135,
+    "settings": {
+      "tightening_factor": 0.7,
+      "continuity_boost": 1.5
+    },
+    "classifier": "ExtraTreesClassifier",
+    "classifier_parameters": {
+      "n_estimators": 500,
+      "max_features": "sqrt",
+      "min_samples_leaf": 2,
+      "class_weight": "balanced",
+      "random_state": 42,
+      "n_jobs": -1
+    }
+  },
+  "baselines": {
+    "mfcc_dwt_rbf_svm": {
+      "status": "reproducible script copied; full run requires extracted WAV files"
+    },
+    "rqa_knn": {
+      "status": "reproducible script copied; full run requires extracted WAV files"
+    },
+    "classifier_only": [
+      "extra_trees",
+      "hist_gradient_boosting",
+      "rbf_svm"
+    ]
+  },
+  "metrics": [
+    "accuracy",
+    "balanced_accuracy",
+    "macro_f1",
+    "weighted_f1",
+    "macro_precision",
+    "macro_recall",
+    "per_class_precision",
+    "per_class_recall",
+    "per_class_f1",
+    "confusion_matrix",
+    "cohen_kappa",
+    "auroc_ovr",
+    "auprc_ovr",
+    "confidence_intervals"
+  ],
+  "runtime": {
+    "training_wall_clock": "Not measured in this fresh benchmark run",
+    "inference_latency": "Not measured in this fresh benchmark run",
+    "peak_rss": "Not measured in this fresh benchmark run",
+    "hardware": "Not measured in this fresh benchmark run"
+  },
+  "status": "configuration_and_reproducibility_scaffold_created; full run pending data/extracted WAV files"
+}

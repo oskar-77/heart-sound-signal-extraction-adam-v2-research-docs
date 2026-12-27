@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-12-27T21:02:45.953792+00:00",
+  "data_available": false,
+  "wav_count": 0,
+  "checks": {
+    "train_test_overlap": {
+      "status": "Not run: no fresh train/test manifest or extracted WAV files"
+    },
+    "patient_overlap": {
+      "status": "Not available in the repository: patient IDs are absent"
+    },
+    "test_in_prototypes": {
+      "status": "Must be verified by Track A execution; original protocol declares training-only prototypes"
+    },
+    "test_in_calibration": {
+      "status": "Must be verified by Track A execution; original protocol declares training-only calibration"
+    },
+    "test_in_model_selection": {
+      "status": "Must be verified by Track A execution; original protocol declares training-only 5-fold CV"
+    }
+  }
+}

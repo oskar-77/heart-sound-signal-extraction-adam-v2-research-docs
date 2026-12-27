@@ -24,6 +24,15 @@
 - [دفتر الشرائح المنفذ مع المخرجات](notebooks/v6_3_algorithm_slides_ar_executed.ipynb)
 - [مخطط شجرة المشروع](docs/research_ar/figures/project_tree.png)
 
+## Unified Benchmark مستقل لخوارزمية v6.3
+
+أضيف مجلد Benchmark مستقل لا يكتب فوق نسخة v6.3 الأصلية أو نتائجها. يحتوي على نسخة مجمدة من الكود، إعدادات مركزية قابلة للقراءة الآلية، snapshot للنتائج الأصلية، تدقيق تسرب، وتشغيل Track A بعد استخراج ملفات WAV. لم تُنتج التجربة الجديدة أرقامًا بعد لأن الأرشيفات موجودة دون استخراج في checkout الحالي؛ كما أن معرفات المرضى غير متوفرة، لذلك لا يُدّعى patient-level validation.
+
+- [README الخاص بالـ Benchmark](benchmarks/unified_benchmark_v6_3/README.md)
+- [إعدادات Benchmark](benchmarks/unified_benchmark_v6_3/configs/benchmark_config.json)
+- [MANIFEST التتبع](benchmarks/unified_benchmark_v6_3/MANIFEST.md)
+- [قيود المقارنة](benchmarks/unified_benchmark_v6_3/limitations_and_non_comparability.md)
+
 مشروع لمعالجة وتصنيف أصوات القلب الحقيقية باستخدام الفلاتر والبصمات المحلية، مع سجل مقارن للإصدارات التجريبية. تعتمد نسخ التطوير المبكرة على Adam المطبق يدويًا باستخدام NumPy، بينما تستخدم النسخة البحثية v6.3 قوالب إقليمية ومصحح Extra Trees دون Adam.
 
 ## البيانات والفئات
