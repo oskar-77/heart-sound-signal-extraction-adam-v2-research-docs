@@ -25,8 +25,8 @@ ROOT=Path(__file__).resolve().parents[1]
 DATA=Path(os.environ.get('HEART_SOUND_DATA_ROOT', ROOT/'data/extracted'))
 OUT=ROOT/'results'/'reference_methods_comparison'; OUT.mkdir(parents=True,exist_ok=True)
 CLASSES=['AS','MR','MS','MVP','N']; C2I={c:i for i,c in enumerate(CLASSES)}; SEED=42
-sys.path.insert(0,str(ROOT/'scripts'))
-import run_v6_1_aligned_prototypes as v61
+sys.path.insert(0,str(ROOT/'src'))
+import run_v6_1_aligned_prototypes_frozen as v61
 
 
 def metrics(y,p):

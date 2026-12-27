@@ -1,10 +1,10 @@
 {
-  "created_utc": "2026-12-27T21:02:45.953792+00:00",
-  "data_available": false,
-  "wav_count": 0,
+  "created_utc": "2026-12-27T21:11:54.908712+00:00",
+  "data_available": true,
+  "wav_count": 1000,
   "checks": {
     "train_test_overlap": {
-      "status": "Not run: no fresh train/test manifest or extracted WAV files"
+      "status": "pending_split_reproduction"
     },
     "patient_overlap": {
       "status": "Not available in the repository: patient IDs are absent"
@@ -18,5 +18,5007 @@
     "test_in_model_selection": {
       "status": "Must be verified by Track A execution; original protocol declares training-only 5-fold CV"
     }
-  }
+  },
+  "file_inventory": [
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_001.wav",
+      "size_bytes": 41742,
+      "sha256": "bcf99c26e2f6dd3fc47b9fddefef45aa93af28cab3d14034d77678e1e0346300"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_002.wav",
+      "size_bytes": 41752,
+      "sha256": "01e4c61760fae276f17dea0c74b007674937269686165a896200c4cecfc17258"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_003.wav",
+      "size_bytes": 41810,
+      "sha256": "66127e74346f95cca4fe8570404db126c38f163a9194c69690f9ea2615aede79"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_004.wav",
+      "size_bytes": 41786,
+      "sha256": "c9069c5e89c33d662a75131fc2424fee0ade636c58ebb1446299b91f24e4188c"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_005.wav",
+      "size_bytes": 42024,
+      "sha256": "ed1d3ca59b12ad16bc48647caf4b50a788650de958fd59b1ee04cf926f7da8fb"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_006.wav",
+      "size_bytes": 41672,
+      "sha256": "17f9e58011b76e16bb24fd95bd2bd906cd6746455cdee8ae9bdc65d044f6c74c"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_007.wav",
+      "size_bytes": 41782,
+      "sha256": "ba44d445d2bc31ac2b52957ae23bb3e3814aba1a1803a7943f58e45e9cbcf91e"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_008.wav",
+      "size_bytes": 41646,
+      "sha256": "dcedd8d46f8621077d91135701a35ab4f779774651def78be072a413f3e6733d"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_009.wav",
+      "size_bytes": 41840,
+      "sha256": "5d5a592ce6bc208d5058bdeddfb16b877289ced267f4ce7f1409267c91f8d5d6"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_010.wav",
+      "size_bytes": 41842,
+      "sha256": "5c5d56f59b5d926619d28a0538bf81dd9fedf1bc66febecdd409bcf321a81402"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_011.wav",
+      "size_bytes": 41520,
+      "sha256": "2123f93fce526f849b9a45fb42ab58fe3e3db45b483d6aa49d1ffdf8d6fb233e"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_012.wav",
+      "size_bytes": 41736,
+      "sha256": "cf017dc50fd2b97cf7f0e21795bdb265568f2b00a0c8e6a26e7ae67a77ab7368"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_013.wav",
+      "size_bytes": 42138,
+      "sha256": "8734782f95848ce83c332444f0dfdafcf1795882d84364dafa574a1ede88a725"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_014.wav",
+      "size_bytes": 41752,
+      "sha256": "71661e25b5c59c82f833ebbeb37652660a7cdba4b592eae3e095529ba3151fcc"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_015.wav",
+      "size_bytes": 41920,
+      "sha256": "ee08681b299b59f0cfd9d24e9ac4ff3184b92d9bc9c0124ced42dcfceea748f1"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_016.wav",
+      "size_bytes": 38840,
+      "sha256": "15412b0a95cd8130e9015c1aa1739fe36e9db18c26000941a31c10eb2645b8dc"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_017.wav",
+      "size_bytes": 41418,
+      "sha256": "2a05203690606c2588d9139497e55fc9f152f6d095ac0f46d95200c981c8053e"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_018.wav",
+      "size_bytes": 41698,
+      "sha256": "984e0394f390241cbb29fbcb4b8cbb2692b75b9d57aba031fe905d8098ec2898"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_019.wav",
+      "size_bytes": 41910,
+      "sha256": "8a7ede59c6ce816ea46c5546aca7a15c82fc1578f9f122a28f5ea258a1579f8b"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_020.wav",
+      "size_bytes": 41612,
+      "sha256": "eeb9b478cd014bc170889d54c7e44e365dd3c8689bc0aff1d76a8844482110db"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_021.wav",
+      "size_bytes": 42254,
+      "sha256": "4ea382ab8b4c778b93226b830ff38637bda20b2194a78f082c91e007fb9a170f"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_022.wav",
+      "size_bytes": 41718,
+      "sha256": "0776bce38c748bdec5f978b148bbaf5200ecd1f71ab366a0d68291f1777af8a9"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_023.wav",
+      "size_bytes": 42038,
+      "sha256": "745415d5d5fc1470cba2038de14b720f308de3b931b1c391f2d67a4b2c3de60a"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_024.wav",
+      "size_bytes": 45168,
+      "sha256": "1537a6ac4eb98d21a20bf932999c36a59c3e34b93057b645376f52c8dcb7e8ce"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_025.wav",
+      "size_bytes": 41866,
+      "sha256": "5795862c4d1ee5cf15d1413190e218f97db3c41c1b3d36c695a38c1eeaabf328"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_026.wav",
+      "size_bytes": 41638,
+      "sha256": "b962207fae23172463802c9d3029cc4424fc831c6b921df704ee113281736907"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_027.wav",
+      "size_bytes": 41782,
+      "sha256": "6c42dc0c5d686b24d88dd63e0308f2b3190d3486a52aab9695812ed95982f83a"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_028.wav",
+      "size_bytes": 42098,
+      "sha256": "e8121d59357a4830d98eb68569d871b29e5a134e8c4c546aa82b3cb67cb36165"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_029.wav",
+      "size_bytes": 41390,
+      "sha256": "e0b96a714e3f32e900064ed7e1585cf0873e590404cffc01bad2b201971517c3"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_030.wav",
+      "size_bytes": 41712,
+      "sha256": "74bbe5b707d8cf58b79b816b7efe7e9be7203e1532ca9ba44ab188d50c328e82"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_031.wav",
+      "size_bytes": 42142,
+      "sha256": "954e95f148921e1d998354ebe8c6057b1b94990d799a22b4a4b4d4c7a3b0a879"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_032.wav",
+      "size_bytes": 41790,
+      "sha256": "a65eabcb43f17c1c8f5e649b2a51a5b7d6b1bea59987ca9d87e4fde7aeb7c17a"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_033.wav",
+      "size_bytes": 41934,
+      "sha256": "0a85e4d5c70179597fd3f9fd968b509a6c5b6d2061758e24378ac2d55c48c63b"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_034.wav",
+      "size_bytes": 42020,
+      "sha256": "8ea8d4aeec7c74c93c7ff41f848e2d163afc61b88241bb8c6cce62cfb29b3d89"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_035.wav",
+      "size_bytes": 41770,
+      "sha256": "5f1ba938959f8d253d4b35ea33c54db123d10913b124f193b431244a101d9138"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_036.wav",
+      "size_bytes": 41838,
+      "sha256": "301763aed888d9d63150de79b6a212cceac4cc619c0154c7541b2b85be406158"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_037.wav",
+      "size_bytes": 41950,
+      "sha256": "d7bbec5d8c8bd313d60b95e39f1899b50d41fe9378958cbd8bff2dc97e1b02e2"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_038.wav",
+      "size_bytes": 41664,
+      "sha256": "e882d3bfcbb7d2dbc216fd996d6f8f454755fe5e8999758f9b2c7dc5b18d1f36"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_039.wav",
+      "size_bytes": 42162,
+      "sha256": "2af60062ee9442cfb4b5b770ca2ae1074e1d72d6275f56f29e9440a8e5680407"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_040.wav",
+      "size_bytes": 42186,
+      "sha256": "67d0e3f1a7df4f536c096d2c71ceb5f0f8572ffbf46456b1b0e957cb958be781"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_041.wav",
+      "size_bytes": 41474,
+      "sha256": "59ce15501c7ff5256c299f98cc14c0a95e032138a8112189d9f42c04e5d0fd39"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_042.wav",
+      "size_bytes": 41794,
+      "sha256": "6278dabf12b1b7de13c0ade19a8ced386b7930afe6077fdbde028c7545736ad1"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_043.wav",
+      "size_bytes": 41664,
+      "sha256": "da4af6f8b4adfcfc74a49fc2526e11c466c8ed256eb47249889379ee21ef9af6"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_044.wav",
+      "size_bytes": 41812,
+      "sha256": "44f7a24795088ee8bd85389a50b3954d1af562f257f179100e92b09e409aa318"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_045.wav",
+      "size_bytes": 42252,
+      "sha256": "6d237590dabae752dd5e920928a3c02ca9906036a1e7416d964ea4d7c212fe94"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_046.wav",
+      "size_bytes": 42076,
+      "sha256": "1cb316d4ad6bfbd9adf55236c6c628de21c7e786811bed13fdf0cc18044626b2"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_047.wav",
+      "size_bytes": 41424,
+      "sha256": "4586c87c4393e1e522f2f8df931d11539c148d49f38c3b7a5bc044fffc253be4"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_048.wav",
+      "size_bytes": 54878,
+      "sha256": "99f8355d6b27d48e697212f08862c356d3a7b23c7dc0a2ee9fcfbc9df069b9f0"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_049.wav",
+      "size_bytes": 46884,
+      "sha256": "d7ab54e94e90803d93aa291a9f6c25ac303631f099bee24c15b09066e1a90e7c"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_050.wav",
+      "size_bytes": 46726,
+      "sha256": "b81bc67c50e7513810e3550d2cdafe97da9c12804e012534a26f5572b86abeea"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_051.wav",
+      "size_bytes": 46738,
+      "sha256": "f364733bf80f98926e3c787bded1cd292af8c4b5d5dfac9c1935d5807753447c"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_052.wav",
+      "size_bytes": 46730,
+      "sha256": "fe56affce9ae277a485788e9d77d9817c99050c8e3ac077613836b23b33c5ff7"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_053.wav",
+      "size_bytes": 47074,
+      "sha256": "329772bfa8886ee0c67aaa57a6e5e290072df9f264aa6585008286ba6ccf302d"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_054.wav",
+      "size_bytes": 46674,
+      "sha256": "8ea7ce3c6400e9fc63502ae8ba290ba398e74b2dd2952fe755af93b1472caec4"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_055.wav",
+      "size_bytes": 47208,
+      "sha256": "184cf92ce24dd84d23c38b73f3d64df6e90b050e357dbaf54a7c6bd5961bd18a"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_056.wav",
+      "size_bytes": 46608,
+      "sha256": "43221270bc640ac547a521b40de10f66e037b2189e34216741a59de16cc501e4"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_057.wav",
+      "size_bytes": 46826,
+      "sha256": "dd895fe304942c379cb4e8c1a7d32e04bfe51136a1e58849e87ed02266401988"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_058.wav",
+      "size_bytes": 46312,
+      "sha256": "1cad01fe4a19eace396fe90d06b87a153d10af010f9e8fd9cd8eff36ba1d4728"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_059.wav",
+      "size_bytes": 46886,
+      "sha256": "6ac16affea36467ce466a91547d208dd8b87fbbc4f413bcda40959f84d9b7eb9"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_060.wav",
+      "size_bytes": 46828,
+      "sha256": "1dba221cce137c6d271f511796358a61772ef3c1931e0eb5278f76402c3de5ad"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_061.wav",
+      "size_bytes": 47408,
+      "sha256": "f6f058a6c4348aca60344e8136411dc270f2af4f3ccbbfb552ca2e4520eacbaf"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_062.wav",
+      "size_bytes": 46660,
+      "sha256": "724f4d290c8d82ec58b3381107df4be416015e8c40c6ef08fcee8fcad3b2d473"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_063.wav",
+      "size_bytes": 46738,
+      "sha256": "b8a441a170a774ce6bbc9f92413fded8fc73fc8d2453f2abbc6031eaa0fafb1f"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_064.wav",
+      "size_bytes": 46700,
+      "sha256": "74dd54136f40ac059248e47a8aa0847fdda7f6d9414f5aa60114bdfa8ad6bb01"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_065.wav",
+      "size_bytes": 47420,
+      "sha256": "db55fe5125beef4325d2991bf4458a9266bc12c2a9efa307475fcf4cb0430965"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_066.wav",
+      "size_bytes": 46616,
+      "sha256": "3ca27c5dfb2dde8b04edfb968363e606f333532cb6bd77b0c3b804423abaff64"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_067.wav",
+      "size_bytes": 47098,
+      "sha256": "2c7a52128cd1d7fc96f8c570eb4cc3a28bd6d63c0f6ee7a76fb9c5ab910b955e"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_068.wav",
+      "size_bytes": 46490,
+      "sha256": "c8c9cdd226fa341d7f251f37838452ff7e4a17c31b983394b686b544c4957c80"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_069.wav",
+      "size_bytes": 47422,
+      "sha256": "dcf6568fbfe96b544017df9c384e402434fa93702e3bdb45c5b283dd6eb49de4"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_070.wav",
+      "size_bytes": 46552,
+      "sha256": "c4a6fd7a95a90680d9f15dd3955a9675023a05f7c79662c25a1ae37e9c136e16"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_071.wav",
+      "size_bytes": 47208,
+      "sha256": "1cc6aa222c5629b8a7502f4da954a576f6fb0f2c014f4dcf847f2dd1baddcb23"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_072.wav",
+      "size_bytes": 46714,
+      "sha256": "a25047c8928f3c84c3e76c69eb9f20812bd4547885d8c8237fc0feb750cad7a7"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_073.wav",
+      "size_bytes": 47108,
+      "sha256": "bcf3ed744cae3b45ba5e291a0d59f38a94e67a3497ae34f62d08194601c8e1e9"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_074.wav",
+      "size_bytes": 46638,
+      "sha256": "6ab9bac922712215596be30d7697e85390dfb0a7221c3dbd965521616ece4b7e"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_075.wav",
+      "size_bytes": 47110,
+      "sha256": "e634956db094e0093b2a69074f61dcddaa0aa8713aa2a7c252dc4a0da07cf4df"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_076.wav",
+      "size_bytes": 46784,
+      "sha256": "23cf150d58551af2be9de84ed3c9f39553149bea605fdf8b1230dc760d189204"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_077.wav",
+      "size_bytes": 41862,
+      "sha256": "d8f4b68d69348be9b45ee0e1ba31f777c8b1e7e3e0c2d89b5a6b142f1526255d"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_078.wav",
+      "size_bytes": 41726,
+      "sha256": "387f0e26223a675438e0d5b6e4f9522114ce3315eedb17b4555222353ba9d202"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_079.wav",
+      "size_bytes": 41852,
+      "sha256": "d8b89e3bc3a63722edf46bc3b60e63b8d4f95432ae913d86bda32b3cea97ff94"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_080.wav",
+      "size_bytes": 42132,
+      "sha256": "2e86da5e781f231e478ffc34166e3ae230a7376ad82a225b713653462ddb3690"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_081.wav",
+      "size_bytes": 41474,
+      "sha256": "ada9cf1c5b459895ebca2b41e2c44894af7ea74fc853006bbca95e87837850c2"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_082.wav",
+      "size_bytes": 41890,
+      "sha256": "c747caf720de93388c7c43e572620f3d50a72a675fa2c33d786c953cf7e672b4"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_083.wav",
+      "size_bytes": 42256,
+      "sha256": "04be80a1e2f73ed2954ab701212909c461e3d19a4d49f77a381290092e9aad83"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_084.wav",
+      "size_bytes": 41836,
+      "sha256": "7935398ad906cdb3fe17e3265f6f6357d65910ad6ec3534fdae04e4e8bdb324b"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_085.wav",
+      "size_bytes": 41938,
+      "sha256": "26ab28d376fba93b1f8c45813a4efd2f9f452b0eb93a74a0ad2e8e5d3815dc99"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_086.wav",
+      "size_bytes": 41780,
+      "sha256": "af1e607bdb5f77b5cea9f39ea9826da6f7c0ff2e3e715b180592c07734f3a191"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_087.wav",
+      "size_bytes": 41702,
+      "sha256": "0c24daa582bc6293e7446a7bf915d6a615dd44ec21a1745a965d33d49cd30574"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_088.wav",
+      "size_bytes": 41804,
+      "sha256": "0222479657efc3b9ebce482e67a401bb5a779f6a171868e8261caf4234bf0b80"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_089.wav",
+      "size_bytes": 42180,
+      "sha256": "19d42ef54f09f80000b5d59a67e48d19f3c138b1c775804408f3c1908da14f52"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_090.wav",
+      "size_bytes": 41710,
+      "sha256": "d739b8a4938ca75696bc40571b18576e8236922fe0dfdecf5f793183e6bbaae6"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_091.wav",
+      "size_bytes": 41882,
+      "sha256": "d28fcf717caa84397d2b58273d93a1753b78d43236795fdb2e068621019ae912"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_092.wav",
+      "size_bytes": 42204,
+      "sha256": "a867ec825c9c12e82e48e1bd5a34e6bdc26c5ff0ce50a8e8a07bb92df3d67e60"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_093.wav",
+      "size_bytes": 41318,
+      "sha256": "1050ad13abe5201821840c6c14cf19c2099e8ef1ff7e3dc70f88c3e2627bd27b"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_094.wav",
+      "size_bytes": 41714,
+      "sha256": "eaa8901de7260938f3d1d30f03ce13728cada31f8d184bb0d40953da2762a8ad"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_095.wav",
+      "size_bytes": 42128,
+      "sha256": "b5a4397838a67c242a9eb3b177b43dc9c0234c7fc0ee5bcfb15ab6a36308c768"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_096.wav",
+      "size_bytes": 41722,
+      "sha256": "5286d0824b0d671992d22c02e45c7edf54bf0af66f8a3cc416ecfc971af225d2"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_097.wav",
+      "size_bytes": 41990,
+      "sha256": "4bbfa1405e7d12e8533aeaf57971d09978d69bb16ced39bfea1867ff973e4579"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_098.wav",
+      "size_bytes": 42070,
+      "sha256": "8309d1ac6efe9fb365de81a7c5bf4b9a9aa6ec5161a40e45ed8c497b4b73c734"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_099.wav",
+      "size_bytes": 41646,
+      "sha256": "771f04b427148a48d6b83c44e8714261d7c078a6054f5aa4bd7640120f01a068"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_100.wav",
+      "size_bytes": 49930,
+      "sha256": "f3e16ba855a776ef4b4b9fb358d616d0689c0b6fac5bc83cc9661cb5f5f2fb71"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_101.wav",
+      "size_bytes": 41496,
+      "sha256": "0c183c06a2921741d6ea84b05632e20fb6bc807672e7f3f491cc316460368cbe"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_102.wav",
+      "size_bytes": 41674,
+      "sha256": "1ecf8d2984df409cc6b9b14f5406171f5afce6525b4da6e7591d3fc9d48f9b79"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_103.wav",
+      "size_bytes": 41872,
+      "sha256": "667d0569a4200b85a15fb652b310192d0144189eb5a10a95a4200b03fa42cd68"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_104.wav",
+      "size_bytes": 42142,
+      "sha256": "c5d46321e6ef5d7a2fa7203806a1d1f8368c521405a7881590f1a0734e8645d9"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_105.wav",
+      "size_bytes": 41714,
+      "sha256": "d4ade0a4801e45b3ed97690cc01561dada2ee02b67d7fba8e8f3799141c441e9"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_106.wav",
+      "size_bytes": 41600,
+      "sha256": "b4de31239764e04d8526d324e12da50560b4365a3647f26e89e7cb8ec1761a72"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_107.wav",
+      "size_bytes": 42096,
+      "sha256": "e2e70884b7438be67c2aa216f42d88f8e967e9bea3c222b3997fefb679bdf99b"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_108.wav",
+      "size_bytes": 41778,
+      "sha256": "f5ba17aed7f554669db4b442775711637b60be2fd6a66b02428d2ac352f9419c"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_109.wav",
+      "size_bytes": 42118,
+      "sha256": "cd2678a27e5e221d4a289d3af4305be3194e3ca835589c0bd471334de164bafc"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_110.wav",
+      "size_bytes": 42064,
+      "sha256": "3e91555e1a35432104b12543cfdfa92b12931bb0b611392c194a6ce625b2b737"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_111.wav",
+      "size_bytes": 38612,
+      "sha256": "6cb3aab028768ff03ea28ab6fa91da7765524fd3aaa5d653795ad8de421e3d4f"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_112.wav",
+      "size_bytes": 38772,
+      "sha256": "e1f12443f53840fd2484f350918f96bfab2dd625254d6b8ff79a1a4d383791a9"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_113.wav",
+      "size_bytes": 38606,
+      "sha256": "5214451b14c38016f2e3106b8b75f332834ba723ef207c7a5d7b376fea11d79c"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_114.wav",
+      "size_bytes": 38706,
+      "sha256": "f0bf113bf33a0e00018d962a0d7975c20a33ad585ee1fd2aba31d274fa658b8f"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_115.wav",
+      "size_bytes": 42282,
+      "sha256": "36e03ade8931e166bc37aa7351a421e2fa8f4e6f74382000b342113d85276a39"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_116.wav",
+      "size_bytes": 41892,
+      "sha256": "01a60ca0abf64d3fc784931e2fd2eb54f53a07f742c5ccb1981ab61a52259adc"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_117.wav",
+      "size_bytes": 41772,
+      "sha256": "2eb4c9fb23fb24542f044ca757a51786b0c6732bee494066de96c36f911604fc"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_118.wav",
+      "size_bytes": 41882,
+      "sha256": "f0bfdbd5075360938ea99eff60319044ad6e243254f54fbb08d5c48b9421a8cc"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_119.wav",
+      "size_bytes": 42024,
+      "sha256": "fc96e08fa32ea79fc17e6aad48d1f299d4b3cf6396c749a29f6d0ac655d60928"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_120.wav",
+      "size_bytes": 42118,
+      "sha256": "c25a2ade7cff4fec0b39e8c9ce968ed03051ad0d2a7402dd3ee61265e60e851a"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_121.wav",
+      "size_bytes": 42124,
+      "sha256": "c6cd56f90dfa4e5662b6b726dbed8bfc382d3bbfc5f67fd178528cd283cb1ef1"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_122.wav",
+      "size_bytes": 41636,
+      "sha256": "f8083c4506c9299f9c75ecceeb9c07f968281d9b2e4dd115a9ad534f0849d78b"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_123.wav",
+      "size_bytes": 41940,
+      "sha256": "62348cbc1ef63de5b801e90ddb480815c4da502fb21e025d5598dcb776824a75"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_124.wav",
+      "size_bytes": 41818,
+      "sha256": "865c57e9574c5524ff7db94a17f9fc708460953d38a84567fe243c7e05881fbd"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_125.wav",
+      "size_bytes": 42068,
+      "sha256": "f37b47cd264241f67eea1e6d55ee67eda9bb179fb6d6422b1d9bf8db6c3713bd"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_126.wav",
+      "size_bytes": 42212,
+      "sha256": "8cde9ca9d496bcb28636f2ee48d07ee3d01f433e404b5c63c80dc4edf1b659cf"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_127.wav",
+      "size_bytes": 41412,
+      "sha256": "2622a5c112d2c29cc0fff13b9a899dfbc4feb1b907adb9fdbf2d0e760a1aefea"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_128.wav",
+      "size_bytes": 56848,
+      "sha256": "e55b8dca9217562942d1e1cd1088bc428c7ed83f2f25ac77ea4945e2022f71bc"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_129.wav",
+      "size_bytes": 38004,
+      "sha256": "73a96f0a920e8bdc47a3c4fb7481b32b64adbc6f8abd077adb6889b3e26c112c"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_130.wav",
+      "size_bytes": 38306,
+      "sha256": "5200380b68119902d9d4b7c70b207a651c8e365272200ee67d2446bcc013a37d"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_131.wav",
+      "size_bytes": 44764,
+      "sha256": "f8dcaa2fbf045397aaee2e947ede79bdcd4e57a2dea88efde3f4428d9149f679"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_132.wav",
+      "size_bytes": 44460,
+      "sha256": "5699a704f29066e9b90b3de5269e24456193e01732847d67ebf2b4b2fd2592cf"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_133.wav",
+      "size_bytes": 46840,
+      "sha256": "078d6f66034ea8aca33e06c5dc567250e97c3cdedb939df3f15ca0300a1aab4c"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_134.wav",
+      "size_bytes": 40752,
+      "sha256": "ff00710b5a61b48b587a7b5f0698b4cc1104408ee7f6fcd569c4d10c04493f1f"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_135.wav",
+      "size_bytes": 49732,
+      "sha256": "c16e57bc98a5d24d4072b684f07fb026dc37e7992876267983f1b2b1fcefd919"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_136.wav",
+      "size_bytes": 37874,
+      "sha256": "0473e6450afd754ce5dfa193f41cb29f0b8aeb0e41ae89af9ad172b611ae62b7"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_137.wav",
+      "size_bytes": 37840,
+      "sha256": "aeee2600a39012fad61a9f06c792e191bb165bc30f7f8170373b368d515edc13"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_138.wav",
+      "size_bytes": 37890,
+      "sha256": "a736e3063bcbea2ce384b0ee429ff95007cad29b942bb759404f5622a345cb65"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_139.wav",
+      "size_bytes": 37834,
+      "sha256": "248e5f41aed57f247174bc4b4be1b785524a557cdf4e48c98605ec60f8d31263"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_140.wav",
+      "size_bytes": 52620,
+      "sha256": "5a4744b86b9cb58b431ba048bbd80de4cf4eb2f5773b9478c3f8ecb846cc43a4"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_141.wav",
+      "size_bytes": 52760,
+      "sha256": "16bceb887cd2fdfc7d97a286dd8b04bd11725f8d27e2ca0cba7cb28610d71f49"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_142.wav",
+      "size_bytes": 53196,
+      "sha256": "84f49563f09a6cfe259bac8521afe5115fb681fe1654fad49fbb18861b401de6"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_143.wav",
+      "size_bytes": 42554,
+      "sha256": "d02a89a604f0b542cd942e748cf6ca32aa27d3c06bc0f320e37d7bdaef89e450"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_144.wav",
+      "size_bytes": 48016,
+      "sha256": "cd5bd21437577598b8037392bd50e86aca210d7d79c1d0a06e34cb0864720655"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_145.wav",
+      "size_bytes": 47682,
+      "sha256": "5a2e9e1a83ca56427f086f5e9a10b6656df0036545e73efa7ab7b73bd8d7ba78"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_146.wav",
+      "size_bytes": 48228,
+      "sha256": "815bcf5f76b2cf6d7b6e9dabafdf187aee6b04331c54df900ba3efbb2ce80800"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_147.wav",
+      "size_bytes": 47986,
+      "sha256": "502d221d843cbe5e1fa48e5cd84f5aece25341aa98dea6708b9ea3fa432d67e4"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_148.wav",
+      "size_bytes": 46274,
+      "sha256": "69bcba6c116fbe2c1a843e56baf8b8b75302a8cbb1cd233ddae85d48a21a9f55"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_149.wav",
+      "size_bytes": 47940,
+      "sha256": "bfbe11062f0c95f8656b96ae362f0db58aa12ee088403b1fa656ffe243ccb208"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_150.wav",
+      "size_bytes": 48316,
+      "sha256": "fafa77bd5e3cb5cad9c8fb465f18153764f46167eb44a1b4f45c1d3033b4b624"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_151.wav",
+      "size_bytes": 47946,
+      "sha256": "b914d7dbc47b695bb407e21d8e13f17b76fa4f81dd35a95afe1c14a1596155a5"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_152.wav",
+      "size_bytes": 52824,
+      "sha256": "5de75108128960b643287d441337578f2511d4701fdc29f1f15f71e0e4cc721f"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_153.wav",
+      "size_bytes": 52778,
+      "sha256": "ddef86261b7352f6e4500b15fb77a8f4d4592d9dff1dc70fbf335ecdcbf5292f"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_154.wav",
+      "size_bytes": 53198,
+      "sha256": "55f8bc0a2e501b66e8aef74db2bdc68a55780dc121a03aa0dc7f1f6932fa9103"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_155.wav",
+      "size_bytes": 46776,
+      "sha256": "8133bf6307526e8536145b8d6e1c1b09710c80989a524b29ec1bdda425a83242"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_156.wav",
+      "size_bytes": 37910,
+      "sha256": "c71127ec243c3b3f4c2c89db044c3557c72c27528aafe397fbd15f1dac082062"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_157.wav",
+      "size_bytes": 37722,
+      "sha256": "ce75403c66351e3417e1a2d6e657d75d983a462385a187841410517f899b79d5"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_158.wav",
+      "size_bytes": 37968,
+      "sha256": "9e0071962f7da5142c02242031544903169ca5127ce8dc2e8c65785cf4964dbc"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_159.wav",
+      "size_bytes": 37898,
+      "sha256": "ecd795c239a0aa1f17d71029a89795e5b367e239139d2bb5ea46ebd9caa7fe0f"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_160.wav",
+      "size_bytes": 37992,
+      "sha256": "01949162ccaf77c67afd4579f060edb1d1c0971547203d28c2905d4efb72342d"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_161.wav",
+      "size_bytes": 37950,
+      "sha256": "9115cdaea511ac9894ead7f8b1de172fd3e9ee53bc569d570b79ce4e43ef3da4"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_162.wav",
+      "size_bytes": 38120,
+      "sha256": "b2136887e9b2604cde3a5f6cd2c0415b00b16145104f0082e3e7c7d3eba38f7f"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_163.wav",
+      "size_bytes": 37928,
+      "sha256": "e46b5afb5fe64fb5661cec22c9f0e2be60cf37eef7c34c91f25c4dffcb7c881b"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_164.wav",
+      "size_bytes": 48294,
+      "sha256": "216c4687902845c1d7e0ea9a40954c0f1c3260e10cf16181a9a95ec44f82cd4b"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_165.wav",
+      "size_bytes": 48228,
+      "sha256": "91d9a8bd3cfd52e11bbafdfa5ff0e50d322f9d9983977bfaf7bd43c0e7d07f9f"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_166.wav",
+      "size_bytes": 47832,
+      "sha256": "89aa2fbe2c6cdb53904f365ff2bb3831df8ba2277d35b9f6676b7a10823bdf0f"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_167.wav",
+      "size_bytes": 48290,
+      "sha256": "b9418f37051c2fa9b2a1bcba26b44d413618c001940fcc8e0a9ffc6a944b6bc9"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_168.wav",
+      "size_bytes": 48600,
+      "sha256": "412561f40bbefcb32aa5120124fd55dfc28ac5796bada7f4d2e69f4d48fe831d"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_169.wav",
+      "size_bytes": 47250,
+      "sha256": "87e3e97394b79c822164620c4bfda6a6dfb7c5f7c6b6579540d07e7a9f5bd313"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_170.wav",
+      "size_bytes": 48136,
+      "sha256": "6e2c5c0c8443cb70e11ee48efc8d573274b359d7fe946abee2774a587968d70e"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_171.wav",
+      "size_bytes": 48308,
+      "sha256": "ca48035e5c30209280d4af3ce71ea03cd9706eb0ec267e3d3b25b545978445b5"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_172.wav",
+      "size_bytes": 47504,
+      "sha256": "7186ed9b65be73666726b044d71a19aad52ed2d3bfe0c61324912172950f4476"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_173.wav",
+      "size_bytes": 48308,
+      "sha256": "00149fe7d527733e9bb1bbdfb3f98dd1fd354c95f06c71b0133489dd6d9fe72c"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_174.wav",
+      "size_bytes": 50490,
+      "sha256": "c4d934edb367b9f98b33df7cfc99da1314e4c7b1d62ff558f5e523d522709ff3"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_175.wav",
+      "size_bytes": 45132,
+      "sha256": "6f161c80395e6a269e0946bb735bb928c171c57c416e08b21f8676f83a0f3fe9"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_176.wav",
+      "size_bytes": 48178,
+      "sha256": "2b73a02a6d716da00e44f7e9c621329ea1dc259f088b8445217234bc9f61d8ef"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_177.wav",
+      "size_bytes": 48298,
+      "sha256": "9cadb932c6f92b413987111ab4b48f4756ee3268f039791ecbeda84f43ffcce3"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_178.wav",
+      "size_bytes": 48204,
+      "sha256": "255ea1f59b6ea0b141011bf92b4f2b45e2ce45198ef1584ef71cea76cfc31294"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_179.wav",
+      "size_bytes": 47562,
+      "sha256": "d67eddfde10f433ca68eec3818a7e1ca4f71de06ac059c303ab6a9efe3a57c02"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_180.wav",
+      "size_bytes": 40354,
+      "sha256": "43aa135606f53d190e5730823afe88fafe249eefcde693eae468baabc249552b"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_181.wav",
+      "size_bytes": 40330,
+      "sha256": "60ab6aa1a0eb465d3e7f6d72cae87c917780a9b2ade6cbbccd1df8cc96171d3b"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_182.wav",
+      "size_bytes": 40416,
+      "sha256": "5947729027cbc70705b03539e5d434410c479deb41c4fbcf4938fb74fe13f5ec"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_183.wav",
+      "size_bytes": 40330,
+      "sha256": "a54ebdb4b3025e047ffa68f3905f46b057de9e9ce2f9ab6fcf8d73e981823217"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_184.wav",
+      "size_bytes": 37990,
+      "sha256": "0023747781775afb2916ad867f8fa89d47e1aa6e064ae812979999699c4bc2d1"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_185.wav",
+      "size_bytes": 37862,
+      "sha256": "018e03ca4806091f41d471fa1a9d278efddc0c3bb03a243cf0ba3b8665e63959"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_186.wav",
+      "size_bytes": 38174,
+      "sha256": "2fd2ef3526187e71ff86aa06e58d21222fadf2970cb0b96a56fa16e6a3203eb5"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_187.wav",
+      "size_bytes": 37984,
+      "sha256": "25a1dc1682c8b919a61f1ca7ae664aa6344177d2fb436c1ab4b6a916628413a1"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_188.wav",
+      "size_bytes": 38466,
+      "sha256": "5bd7d31d19d75f042eae6c78bc723e9722680cd3c62cc03063259c53d78ca7ca"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_189.wav",
+      "size_bytes": 37642,
+      "sha256": "5f7f9acfa0b00db56eed98e1436ba1c559b57dcb592cf1a7854b5145fd200ce1"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_190.wav",
+      "size_bytes": 47570,
+      "sha256": "daf2975a703081fcf8a4055c3f836a049add645db9add0289382f68d76404c21"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_191.wav",
+      "size_bytes": 47524,
+      "sha256": "eace6d2127e86eb02a2fd7439a7d9895da1968ace2dea579c3cf2ff89bef3e6e"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_192.wav",
+      "size_bytes": 55580,
+      "sha256": "29a4bf074904a2d16466ac8eacedd335f826a4f6ba1f97e82148a29c58913aa7"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_193.wav",
+      "size_bytes": 56454,
+      "sha256": "d7d034d78dfce8f4a98068444c7bc5a921141d5a99b0fcc74a4004b0c9ec8f24"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_194.wav",
+      "size_bytes": 52120,
+      "sha256": "ffce22489856c5a1d7405f41da534f458d317ea74162ea44548b0c09162a5add"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_195.wav",
+      "size_bytes": 52046,
+      "sha256": "cf3a3062c74244654164d1e2bfe7a190552ae74ac27b1d36e62b34881d4a8dc4"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_196.wav",
+      "size_bytes": 49018,
+      "sha256": "3a10d331a72c4548beb15b40d106c397b5bb9884615a78078cb7c684e6e3b7e9"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_197.wav",
+      "size_bytes": 49454,
+      "sha256": "6bd548eff9a1e6c6a6f69d1a89b5b4be614ed0f446ad1d529eefdb40049cb670"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_198.wav",
+      "size_bytes": 49310,
+      "sha256": "e068ede310b90b898cb852e1b2383b8c86d927c7fbc8f61f2109221462872a3e"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_199.wav",
+      "size_bytes": 48648,
+      "sha256": "0ec92f4e51b625babcff1185d6646b0323489cc9f1afda4a39231db5b71ad4d5"
+    },
+    {
+      "path": "data/extracted/AS_New_3주기/New_AS_200.wav",
+      "size_bytes": 48702,
+      "sha256": "0681a93dce60c2b92625f8a7b42590ba0acc4d3e194913b97251b475e6e363c3"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_001.wav",
+      "size_bytes": 33634,
+      "sha256": "ced27fd4a6dc64b6ae5949952e96bb6c8e3f61ca707bc6f2108eebd887d0f1c3"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_002.wav",
+      "size_bytes": 33396,
+      "sha256": "597e1424931011fbcbed37d2e2609464a2dc54f07397042e2e10a21dd1957ec2"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_003.wav",
+      "size_bytes": 33872,
+      "sha256": "3ece3c6e448c8ae2f7eb764a6296297c9592a8fd2c97202fc6d2d4a25a7ae17c"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_004.wav",
+      "size_bytes": 33276,
+      "sha256": "5ab9ea17063aa14be23f0d8352c9b3bb6a03670afdcd080e8258a7c306fa5940"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_005.wav",
+      "size_bytes": 25252,
+      "sha256": "1a8945a81decd777dcd52f30b8426e35c41c040fd5c7028a20cce7adfcbff7a3"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_006.wav",
+      "size_bytes": 27544,
+      "sha256": "c423a9111d2a72349207d1b1b2437de8335fbb9cd8f204eb15263343cde7637f"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_007.wav",
+      "size_bytes": 28944,
+      "sha256": "32f4c320ff7b6b46c158cd7dde44a2cf5af4d4176f238773a1fe74cc5c8d3481"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_008.wav",
+      "size_bytes": 25872,
+      "sha256": "2c04d9c602fa26ee8f1d0f259559b94aab6a7a35b249c78ce0b2d3ad4871d937"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_009.wav",
+      "size_bytes": 28442,
+      "sha256": "1efd6c1db21bef56e57e123ddca16026bc9b7d0bdf10703fd2a3b7dbc3257888"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_010.wav",
+      "size_bytes": 26698,
+      "sha256": "60d69d8aac7b632b0d340f5e203f5fe3873f817f1ee036a24543cfaea2676b35"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_011.wav",
+      "size_bytes": 39186,
+      "sha256": "973b28fd59159c95eb8ed6fa964c60182c3f4d2173f5f1ad80b1e2dfe94d9e07"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_012.wav",
+      "size_bytes": 38500,
+      "sha256": "b0d482ed0ce0a1cea0560e18c4997b3bebd4bada0cf4642076854c1a8c66097c"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_013.wav",
+      "size_bytes": 39070,
+      "sha256": "9940f15ecdcc12937b084acdaeb405f31b43cd57ad8866f85fbcf2717b4b33c4"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_014.wav",
+      "size_bytes": 37986,
+      "sha256": "c088305d827e146d5f19911df769d0526cc7d5997d4d5074917f88a2c35bc852"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_015.wav",
+      "size_bytes": 29654,
+      "sha256": "69b56d625fff984f612b30355baf7ae26ba634f2424c01687cdbc9ef46d9f84f"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_016.wav",
+      "size_bytes": 28312,
+      "sha256": "9eac5c5102ad4674dae6d4e1090798a07f57f0de1e1bc2e6a61ea7ed176a8fb2"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_017.wav",
+      "size_bytes": 32824,
+      "sha256": "527e3d5a702af5871e621554700ec596736c810891ddcfcf4382dee92359e403"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_018.wav",
+      "size_bytes": 26684,
+      "sha256": "11a039b7ec4633fe88d73bc063c22c833d0d4fa21012a6446dd724a13244a541"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_019.wav",
+      "size_bytes": 31216,
+      "sha256": "ad569457b6c43413799d16cf57dfb8a888bee5be3ff2d0fa1ccf8fbc9257d6a6"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_020.wav",
+      "size_bytes": 27754,
+      "sha256": "3dcf76c3694d6f71abd0bd4db7a108e6d0dbeff69f08e0e3a3da52fef34173f2"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_021.wav",
+      "size_bytes": 29896,
+      "sha256": "8cfe1dd2307786166d587a674d59c23d2cfadb195a403dd06948e3915a13e641"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_022.wav",
+      "size_bytes": 30218,
+      "sha256": "229e84280337e2d573c1c0752b030b4efec266d0c36523f564a69d2319744578"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_023.wav",
+      "size_bytes": 31152,
+      "sha256": "0769760685b91500e14c6dd56c803364bcedd0f7b20cf60e72c36c017d3551e2"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_024.wav",
+      "size_bytes": 30718,
+      "sha256": "1a66b8e345fdb59c1ecb08644a2662e3d9fffd98d9cfd0ed3a6561fc8de88eca"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_025.wav",
+      "size_bytes": 31790,
+      "sha256": "d969324b410d51b04830a7d6adc6850bbe4f1ccaa7320b72bc2d7047a0a04625"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_026.wav",
+      "size_bytes": 34910,
+      "sha256": "edf3165bd925b6a4fc78b0288abf6fca5c648e46c1b556f02d90bffc242abcdd"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_027.wav",
+      "size_bytes": 35164,
+      "sha256": "bea509327de18f2c89309ff0adea86cdd9b6a9d1771b6924e0c691b7e9ca2dbe"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_028.wav",
+      "size_bytes": 35350,
+      "sha256": "ae12001a4ae2df63a6e7817436259bbda12140ad75dfee3b1a2085fdba0568af"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_029.wav",
+      "size_bytes": 35228,
+      "sha256": "be13b62cb52a189a9f350edab4b0fdaab8500ba34f9b9904fca7513645f2c4f1"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_030.wav",
+      "size_bytes": 35952,
+      "sha256": "89ae0565e41817f716e4582288873e27c7fdf31f5ecb777dcf5d5ea38e2b6abd"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_031.wav",
+      "size_bytes": 34962,
+      "sha256": "bbaa3b5b889a767120d8b4375764e56cbdc8ea5f2cd52e5a5ce6d1cc98a3de96"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_032.wav",
+      "size_bytes": 35952,
+      "sha256": "a955a3f6f228ed6d94e3c0f3a5d11634e7e30eef4e0b5b4fc7c1166d94bb566b"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_033.wav",
+      "size_bytes": 34932,
+      "sha256": "ca2f952355673d9a9f3c29bd32fb3a12141f44922b054cee63fc191883b8a0cc"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_034.wav",
+      "size_bytes": 36820,
+      "sha256": "ff7dde99f99da401691a170594be26d2707ae7b6e570f202ef93c1a869dd1ea4"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_035.wav",
+      "size_bytes": 36950,
+      "sha256": "8e331a942df28bb1a59fd5213c302bcaed0eb0cabf6fce1c9a59222217e0b0e2"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_036.wav",
+      "size_bytes": 36898,
+      "sha256": "d2a578b4f7d76c437442f777fab8324972fdba09dbf49454588f8e13887a4587"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_037.wav",
+      "size_bytes": 32292,
+      "sha256": "dde4c9dabf5569bdb280aedd1cc977d8bc309ed0aca2204a41fcbc617fd32003"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_038.wav",
+      "size_bytes": 38210,
+      "sha256": "b203c2ae3982703389da37f990c425fd427a9bf6a474f4b0066fa234f28b9506"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_039.wav",
+      "size_bytes": 36380,
+      "sha256": "7ee81144c7a23e7a0d9b4f45c4cec7191987e99eb9034f15a262f4b6ef470e50"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_040.wav",
+      "size_bytes": 38016,
+      "sha256": "d21f9d5d0bea0f0a4bb3ce6e9a81be457382d207ccff227c6bcf0f98be0ebdce"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_041.wav",
+      "size_bytes": 38968,
+      "sha256": "64ec817fcb9fd78833aae14698f043239b6dd6a620479d97da21da72d22b181a"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_042.wav",
+      "size_bytes": 38268,
+      "sha256": "8ada604346f9a74f3ef51ae7b5a7f01623bd739e943ffec807e836aedd22e1b0"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_043.wav",
+      "size_bytes": 39086,
+      "sha256": "b020796956120cb908ee014519ae9f76caafa73430fcf781e9ae9d64e3462d40"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_044.wav",
+      "size_bytes": 38930,
+      "sha256": "f494e60cf4c90d0238f7a5ed5d598a2d4fc740bfed1283e02881fd322dcebec2"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_045.wav",
+      "size_bytes": 38932,
+      "sha256": "edc16b4352e3ed554adfe92538bc81783549a707f2586f0827240aca70f3fd32"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_046.wav",
+      "size_bytes": 37974,
+      "sha256": "93d714cbcbd145f9ba6f53dec06d30bab9f39c4d01d0aa8f328a775ae7c4098e"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_047.wav",
+      "size_bytes": 38516,
+      "sha256": "464ff0bde87af6dbdb47b02c3bef13d5224c8ebc812ba9f2510db88e935b844e"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_048.wav",
+      "size_bytes": 38620,
+      "sha256": "b4ac9b09990e138c7eef85bcc0f02c6f0a077da574e9d86dd1e9368da4c788ae"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_049.wav",
+      "size_bytes": 38756,
+      "sha256": "20bb3743f15c9766d9ecdf4bc413a67bd83079ed042c600971f2598bea9c3397"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_050.wav",
+      "size_bytes": 37756,
+      "sha256": "a5f3a15c11f1ae345e30796d1f877db058ee5354a8cd52e38d865630989effe7"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_051.wav",
+      "size_bytes": 37756,
+      "sha256": "1abe2c9a24322afd6251700469ab339d93a5824f43ed67d701e0f98625392e65"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_052.wav",
+      "size_bytes": 35386,
+      "sha256": "483a057cbfef068596a89124b70c1b19c09e4a802b4e7e18fd2a12f7122d76e1"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_053.wav",
+      "size_bytes": 35010,
+      "sha256": "d966603a57e7a3c0831123fb6971b5fb653d585e3d388f8d136040012c6f4e0c"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_054.wav",
+      "size_bytes": 35712,
+      "sha256": "9b06b49ffafc7431c277880aaa067505e4b2349a2779acd09739e02b61194571"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_055.wav",
+      "size_bytes": 34840,
+      "sha256": "4e0daeb45df9a0f41bbfafe72ecc7d88f0ee9ff7b4f8852f930dc868cdc040a2"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_056.wav",
+      "size_bytes": 35670,
+      "sha256": "e71bf7fbcb1e61c123c8af6444ecf67ce3e9377a059fbf0a9ad5035c470c0846"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_057.wav",
+      "size_bytes": 35054,
+      "sha256": "64681735bf2e3db63046eae48bb09f8758ce6fb8a984d580009eac83bb1e69f9"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_058.wav",
+      "size_bytes": 35640,
+      "sha256": "06c9f07db141a15e67d4ef47fd3a6ec31d7ba1dda092b69e5e5eaabbac31724a"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_059.wav",
+      "size_bytes": 34760,
+      "sha256": "470f4da30f5998e3b9a6f18c09a8c9220de662d0ca74696e5e16076c9dfd3138"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_060.wav",
+      "size_bytes": 35196,
+      "sha256": "344513959548b00c5abe930034009e55357438319dbdf77ec5375c6a3fc3cb0f"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_061.wav",
+      "size_bytes": 35320,
+      "sha256": "8ee0dc09cd1a3d9ab1c744c70b3080ff00c522d55a93e17245d140a335943cad"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_062.wav",
+      "size_bytes": 35246,
+      "sha256": "462de12255551afb9d6bfec1c226267ca9decf6950057399346caa740b8ad348"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_063.wav",
+      "size_bytes": 35874,
+      "sha256": "68964034b557e1814ca608a0d80eb96d008c9b630c738ca9d502538d4eb6ef3c"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_064.wav",
+      "size_bytes": 35656,
+      "sha256": "c5be3a8c9af2363dc56531a1c7c85107ca6f55703948afbc802c0291b589d5ec"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_065.wav",
+      "size_bytes": 34774,
+      "sha256": "ff13218c355f0a32a6e0ca6fe9f8439d26faa55c36508b5fa95f209c1830a984"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_066.wav",
+      "size_bytes": 35356,
+      "sha256": "bfdbe66291f0d219f88790e58598be51e2b54a62d99fa53e75a73ec2d862b8c6"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_067.wav",
+      "size_bytes": 35730,
+      "sha256": "923655e4f834d4edc20a5a29b1992b6e9e9e5fb7b8bf466983b4a2a66cf0dd27"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_068.wav",
+      "size_bytes": 35766,
+      "sha256": "0152de6476c1d941383e77e5024a2c7ba64d31044602f5caffd65e1124bba23a"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_069.wav",
+      "size_bytes": 34886,
+      "sha256": "d79e78932fedc6414be0c999bd2289d14a9a72bc9358a703a78eda0609984b36"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_070.wav",
+      "size_bytes": 35542,
+      "sha256": "874407ee5b35c77ccd18d0c864648fa49cffe2d6aa23b98bcaa93de427ffdbc2"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_071.wav",
+      "size_bytes": 35670,
+      "sha256": "31442442223aff4e1d554c2ee890b9412ca7217625401349f766b4f2410f11ee"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_072.wav",
+      "size_bytes": 35444,
+      "sha256": "f64205ef4db0fcb8674e76d575e2d1ada9ba3e7e7f5ee02c97472d54843d9547"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_073.wav",
+      "size_bytes": 35568,
+      "sha256": "689a732173bafce3e8e605d41b0d07f221121d091680ab8a4753fd6b8bd8d97f"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_074.wav",
+      "size_bytes": 34732,
+      "sha256": "d9d4a831692bac9d4ea858df82252267067e3fee875c5edda6d666fe63f08f51"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_075.wav",
+      "size_bytes": 36104,
+      "sha256": "3555bf064e5152dfc94fa577fe6ef906a7bab3bf0b934188bffb7ec58512f091"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_076.wav",
+      "size_bytes": 35184,
+      "sha256": "d0cce2ed601640f4d5d2a2e6f387d7dcea83b56903c7ded77bf1f1912aae86fa"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_077.wav",
+      "size_bytes": 35568,
+      "sha256": "1c14d4f360c69e682cac8b0061d45dbf1fb97238ba2e19792733b3a4319af585"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_078.wav",
+      "size_bytes": 35712,
+      "sha256": "5a36226790c3f1381aff0aeec2b525a9ea4c2e02f08785ec35de1a035ada0a0f"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_079.wav",
+      "size_bytes": 34964,
+      "sha256": "fd25deff7bbe8a527d79096b29030af1c0f3c83e4265637616e5472e41f387c4"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_080.wav",
+      "size_bytes": 34512,
+      "sha256": "80051d08ac53b3ea68bc688ca1e0121e59f60dd405ee02662286fa6e83860392"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_081.wav",
+      "size_bytes": 34608,
+      "sha256": "7129bc40a813efc1091289484e020c052cb3b48b7fd8d3f82b7bbe361ca1ab91"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_082.wav",
+      "size_bytes": 37062,
+      "sha256": "d5d4466bb80647b2420169fd3ac52b4dc83a4216d6117947556c561fc9748688"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_083.wav",
+      "size_bytes": 36024,
+      "sha256": "95e2fb89cb6d635c459023559e632bb7d2747ba530830fd98cedfb9dd264915c"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_084.wav",
+      "size_bytes": 37100,
+      "sha256": "adfeab397d0de25dd72d005ccf74c7a1e31cc5ef8accfafc1dd7eeb55bbb521b"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_085.wav",
+      "size_bytes": 37288,
+      "sha256": "20237db9b3d9fa4b1e3e55bdbd56a490a0d32c42e9f3574195434e88e2e3c4e4"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_086.wav",
+      "size_bytes": 37018,
+      "sha256": "d4c0509203b3f37d1d0146a3034ad76c673869bc9f43f350623a345d0c6dff8a"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_087.wav",
+      "size_bytes": 37266,
+      "sha256": "473982543750700a1d8b12e6e3b519822de27d1f6079ace98fb6fe8748de3eda"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_088.wav",
+      "size_bytes": 48598,
+      "sha256": "d97003def61437a49bae53c66d897e24f674893376cdf2af123cc2d67643e770"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_089.wav",
+      "size_bytes": 47072,
+      "sha256": "fdaf45b318e1955b5725eb255db097c427a7d6a27a0855219423aec5c0f0ed7e"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_090.wav",
+      "size_bytes": 47920,
+      "sha256": "48f1aa1b0f4a560e7e5e9eb19253c9086c81e7cc7a1e1ea1e1ad3ed8ce49e02c"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_091.wav",
+      "size_bytes": 47072,
+      "sha256": "b00f01a3608fc745d876036e9a1f2631e80a03fd4169b677059d2fee19823ddf"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_092.wav",
+      "size_bytes": 47874,
+      "sha256": "bfce757874f55741df1194c7452020c76958cd673709ab9f347bada3c02ef176"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_093.wav",
+      "size_bytes": 47034,
+      "sha256": "a7a26a5ec26946de2e71869682dd2d5326d8bce512827d186fce72d33b3f55ea"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_094.wav",
+      "size_bytes": 48134,
+      "sha256": "e9e5904d2203504fa930ec1e6281f6bd4d5d737806612732abdc2453f2927284"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_095.wav",
+      "size_bytes": 47122,
+      "sha256": "15bcdd168ee7513d460c148521e253206d0d3427f41bf4832a6e711906719c97"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_096.wav",
+      "size_bytes": 47924,
+      "sha256": "3cd25ea991ebcedaac2d02dc44f9c3ac4cb94ffded78811397201ce23f5b5aec"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_097.wav",
+      "size_bytes": 47420,
+      "sha256": "b0de3b9796b5e0a725bee45b08abd52ebbef492f2f579ca0f8cefa39bc6d53c7"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_098.wav",
+      "size_bytes": 48094,
+      "sha256": "b96701b3da286f65efa98832a790dc75b9f2bcba2849dd331af629d4f9b300a9"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_099.wav",
+      "size_bytes": 47422,
+      "sha256": "b9e0a2267b2131a6dbdcf9262783367b8ecd6290ac71cc97a10d75c590bce7ea"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_100.wav",
+      "size_bytes": 48172,
+      "sha256": "adfaae1a0280e431c379ce9bc05eb30fe3a1cfe8ada98806da3ceeb1a48ec40d"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_101.wav",
+      "size_bytes": 47494,
+      "sha256": "b6b78736a737c488ccb3ac887f756119033bb1c847cc7613a7c2e8989c178d1b"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_102.wav",
+      "size_bytes": 35536,
+      "sha256": "d73bd8f6d5bd1cea3109b66387f015bec43c09b14b7ae55049599a1af8a58f9a"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_103.wav",
+      "size_bytes": 35536,
+      "sha256": "5323e068d40c46f3531e4831b33f8ea549023639f88eba3aa8a392ef5b38f6b7"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_104.wav",
+      "size_bytes": 35666,
+      "sha256": "3eda684a9902c705e3229340eea237245d82136953309cf26e9d27052c89b8ac"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_105.wav",
+      "size_bytes": 35414,
+      "sha256": "42672e49972c070f71aa598874a77b12a4842cbc14f96be57c80d3c43e880f1d"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_106.wav",
+      "size_bytes": 35272,
+      "sha256": "3fdbaa82c17d1c35edf5179111353c25763bca9bb32c261c1a425693af7ddc90"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_107.wav",
+      "size_bytes": 35530,
+      "sha256": "17590219a2bd50c1901892e1613df7baec232196bbc09d29a0563eebf8da7e52"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_108.wav",
+      "size_bytes": 35410,
+      "sha256": "acb98790d9e76affa16975075cd6ba45ac18cfa4d7e197002b2203e6205cd5e8"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_109.wav",
+      "size_bytes": 35156,
+      "sha256": "57fd28d8c0b98521c43471b9e104ac4ca3f6d349b17a326fb5176e31c9e25464"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_110.wav",
+      "size_bytes": 35292,
+      "sha256": "d1396e5ca2dc0e101de1718f720f1691819e28287712699d9d418ff47f424d40"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_111.wav",
+      "size_bytes": 35666,
+      "sha256": "66b332a822073c9f12746fc4b4e1b63495f5259f2e4e46cb770f2bcb98f1b96f"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_112.wav",
+      "size_bytes": 35666,
+      "sha256": "d4d4c5ce616f8d8c887618fe7f6a58fed4f732affd693d4cb9fe36533b26bb42"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_113.wav",
+      "size_bytes": 35414,
+      "sha256": "9f45e6a0d105e22921890bd2e1bbaf3b377c8d6a05e89a0a1cbe396e7580a4f9"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_114.wav",
+      "size_bytes": 35784,
+      "sha256": "3bbe1aa6a3a74672f0d5e1cff5e65178a1cdf97cbf32538b2b4aaf227208d92a"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_115.wav",
+      "size_bytes": 34776,
+      "sha256": "07360255e5d584c7c3c9c593620abaf7839dc8a977442af7581860d272918de1"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_116.wav",
+      "size_bytes": 35622,
+      "sha256": "5af1afee75cb6f736b3a505abec9088803a74a2be69e52ee822e7091cabe268c"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_117.wav",
+      "size_bytes": 34826,
+      "sha256": "bf1ae4d1f5db2593c523c4e46037fd9d45e01a8b4c982ed95324c59c6728c1bb"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_118.wav",
+      "size_bytes": 35838,
+      "sha256": "5897973cc2358f4ff49aa383fc57fdbabb866374114ea84dcf687f76445d53f8"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_119.wav",
+      "size_bytes": 35588,
+      "sha256": "430718b77653212538bc27d0e5ae6e7732afbba3a18d4ac894f7c9707fa38d3d"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_120.wav",
+      "size_bytes": 35492,
+      "sha256": "6aaed51b0b7fc9b4fa43314dc9fd73eab33e02bb1e76970d87c094253cb6fe6c"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_121.wav",
+      "size_bytes": 35492,
+      "sha256": "9bc668ac52454d688601c12de50a79c7a3068660b1cd9fccbcad97b8c2d41867"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_122.wav",
+      "size_bytes": 35528,
+      "sha256": "6d33a8e5c302d595c210e6d187b0d9a3c3d899c91e94c9ff42b66f6b7fb0910b"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_123.wav",
+      "size_bytes": 35404,
+      "sha256": "8bd11ea635f3900d17790cb2dbf994cd7fe0054a12b005476df364339e7dda5f"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_124.wav",
+      "size_bytes": 34716,
+      "sha256": "5760bfc904c4493ad3d23148d88fab62a1fa83cb97aa5fda58e9ad5ca94340b5"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_125.wav",
+      "size_bytes": 35090,
+      "sha256": "feb4e6a26b4ff52b57eee978278f44628ff69984bfba47731bf49dd90b15b99e"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_126.wav",
+      "size_bytes": 35570,
+      "sha256": "46988c7ff11d94b513a0eea4cb03097fac60dbd7c14ddd5348d0d2eedd947b37"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_127.wav",
+      "size_bytes": 34568,
+      "sha256": "e048b47d7d14c28d79ac99e2c9151b80980272b9cb8477755c70b00771c43897"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_128.wav",
+      "size_bytes": 35852,
+      "sha256": "a3f0d1089b1dde26eed433e7648fe6ac97e54e5273eb5f56c6d90ba78bb1e281"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_129.wav",
+      "size_bytes": 34734,
+      "sha256": "5aaad7ab37eba93e83028dd385b7763f52f1c24de7c90ca5e81c3356c2dbe6f5"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_130.wav",
+      "size_bytes": 35458,
+      "sha256": "b204cce264534059072da9cbd22cceb96703b3ea6940f29af1c7281ecf97efa3"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_131.wav",
+      "size_bytes": 35080,
+      "sha256": "54ec5e418e0869dba174eb0cea07e47f5a71be04e2272d0aca56d336b5620ab7"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_132.wav",
+      "size_bytes": 35942,
+      "sha256": "989efa89b31196569e0915fdfc1dfeb0ba0d37a6230fa6132f27a346a796fd71"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_133.wav",
+      "size_bytes": 34828,
+      "sha256": "b81213f34309fdb6841f229875fcb008f641b58322e46019dfd1a3adcf7c511c"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_134.wav",
+      "size_bytes": 35912,
+      "sha256": "6c1b28052be977175665ee426555699fc1714262df2a028c0dbc97cb61de8c10"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_135.wav",
+      "size_bytes": 34560,
+      "sha256": "27b8aa7bf427b0de1146d7dbb0e57d5a10e8807c1653732a9689df82003c2743"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_136.wav",
+      "size_bytes": 36034,
+      "sha256": "d176c40c570e306279cadeb437d403d468ce722c2e48e876f7e37627d9b2e54b"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_137.wav",
+      "size_bytes": 34776,
+      "sha256": "7d85dacd3b068bb80d22fce251cab1968bd7eb6e8640fd624bd11cf484e7b28f"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_138.wav",
+      "size_bytes": 35564,
+      "sha256": "16d4564f0c065bfe359e7c21ec740f483b06f79bebd5d230e26cacc385c27baa"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_139.wav",
+      "size_bytes": 33098,
+      "sha256": "7dbd1a66cd9cd982bf80b80ef18d4621e8aa991d19a2cad5cd2a282abdc06f08"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_140.wav",
+      "size_bytes": 35890,
+      "sha256": "44b31235ba55572bae1a10f8f151fb3b220676f66fda28d81bbb0a35d57b1e1a"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_141.wav",
+      "size_bytes": 35640,
+      "sha256": "fdea30d4f47766ee6977bf2db917ccebefae7fc974d8d2ecca57007dc4976b05"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_142.wav",
+      "size_bytes": 35546,
+      "sha256": "efd60a2bff556f6c74ba6c4bc6ab6a7566a659d5af566e757d18a0c153854da0"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_143.wav",
+      "size_bytes": 35042,
+      "sha256": "ea057ee8531582ed5bc06261e048b428578e28d0726e7ef6ddebcb5fe71de1f1"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_144.wav",
+      "size_bytes": 35812,
+      "sha256": "7b737b60d7669257ac65ae3cf8bb7a9956168b705c812f20455b6b0c34b96385"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_145.wav",
+      "size_bytes": 35194,
+      "sha256": "3184a96cbba5c4633df61aeb4ffc3e61cb964b41d600344d5da7fe37216e438d"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_146.wav",
+      "size_bytes": 35354,
+      "sha256": "fb6d27d6573d6b061098b3d5c429c00f47e56c08bba9d4402710a74bab80441f"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_147.wav",
+      "size_bytes": 35356,
+      "sha256": "c88e23652221cc7b4f9c557bcf94ce8107637c601d9ef0d7dc1bd867f51359fc"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_148.wav",
+      "size_bytes": 35456,
+      "sha256": "1e527ac929a83bf7b604e7e6fb24a5dd3da776db6c0bc163faf2ae24f2198489"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_149.wav",
+      "size_bytes": 35714,
+      "sha256": "762b79d25cd21f138a7cd310b6360934ffaceda69daad8d91271c43f622e8aab"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_150.wav",
+      "size_bytes": 35976,
+      "sha256": "2af5db8a363f5abfc942350a3be88ab226141aae986c4e29c12453f3b539dc3b"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_151.wav",
+      "size_bytes": 35106,
+      "sha256": "0afabc25941e9d4d253a058ebf95569c776a1a738138c637e3b4ae7ababc076a"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_152.wav",
+      "size_bytes": 35278,
+      "sha256": "9087aacf92b904ac1c85321ac3d9f88f8d33252144d6e9ef72023f2eed3fb894"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_153.wav",
+      "size_bytes": 35782,
+      "sha256": "aab58efc5aa2a805e29580f527c59c2debad1ddc114ce062573b6347531e22bf"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_154.wav",
+      "size_bytes": 34936,
+      "sha256": "c76231e9b073c4c71ada5396e3153d3a662bd9e8ad7641f1acab8c7feb82261d"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_155.wav",
+      "size_bytes": 35700,
+      "sha256": "b94d9b22289539de7e10af52e98fd073dd8629f72c77451951cf34b5a4a61176"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_156.wav",
+      "size_bytes": 35956,
+      "sha256": "27e38d94ad435a9d263403935b8094ca532219a7e10faf565508654bb9fc1743"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_157.wav",
+      "size_bytes": 34470,
+      "sha256": "e57a44b88aa874c01539f01a2621e1f6f24e087b7ae7b79ff9d2d561c85e921d"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_158.wav",
+      "size_bytes": 35126,
+      "sha256": "fbc1a8d086cd1affdaebd2b6cb5e4a749a7319bbc2080e094b0289dd109667cf"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_159.wav",
+      "size_bytes": 33514,
+      "sha256": "31432086c510599fbee142aa691cecc2831d8842b3112c3e6554d58f69144a98"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_160.wav",
+      "size_bytes": 35466,
+      "sha256": "141883aa071584d9fbfd00c94b77d71b9caa6bbd0c0f530ec9e06aacd17c06e5"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_161.wav",
+      "size_bytes": 35212,
+      "sha256": "bb169f699f3be14b7f1490baf8ba618211e27c32538e46dc3e43c4b0a985e666"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_162.wav",
+      "size_bytes": 35216,
+      "sha256": "a813a47ae51660bb65127458c694f4a302814855207598c0da6ac6d599f8b2d0"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_163.wav",
+      "size_bytes": 35590,
+      "sha256": "1c24bfd787a5310a29e884904f731b104c40e11706a4dc2a2ada9a3b1fa39341"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_164.wav",
+      "size_bytes": 35894,
+      "sha256": "5eb1d4dafb11b855b3e55fb12cfcc71be224c616ddb7f2ba0ce8393dc8830f77"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_165.wav",
+      "size_bytes": 36408,
+      "sha256": "d1584ef15c4a21a2f230cd2b4cbe897fe4409f9f2aec683cccd6a3084f4bde11"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_166.wav",
+      "size_bytes": 35570,
+      "sha256": "3b74a571bcc7371d735eaedb71e2749c1ea18d92faac3492daf715cf362ff441"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_167.wav",
+      "size_bytes": 34222,
+      "sha256": "a3745676ab83c03e2b18fea17af5d28465e1e38f8be6f417e7762176f9208e84"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_168.wav",
+      "size_bytes": 35462,
+      "sha256": "9263c0473429e78de342915a784b178adebb96fdc4a21d723706e24ec1c2d239"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_169.wav",
+      "size_bytes": 33974,
+      "sha256": "0852dc97007e286fb497201d1a671ca40832e15ff45d6f699826ce19b21aa221"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_170.wav",
+      "size_bytes": 34888,
+      "sha256": "55579de2c32aa85f5cabad3eb8442c6b69fb8d93a833048dd4febf6fee1d77a2"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_171.wav",
+      "size_bytes": 34884,
+      "sha256": "58c07554a365e3db1e1c20a5831601f02b3311e9f92f09bf9bc0e66a144cc8a9"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_172.wav",
+      "size_bytes": 35708,
+      "sha256": "1baa8dd4b8061e8fc637c675bc40b794202ee4df153c9ee8bfdab033ea1efe6f"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_173.wav",
+      "size_bytes": 35708,
+      "sha256": "7912b335e63cdc02fec8a914e02bbe9f179c5121387fd7bfca30e3524d05c176"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_174.wav",
+      "size_bytes": 35152,
+      "sha256": "10bb7b43c4b6ebb81e52715458b8b6f6a75eb47475ea6bf81e758e25cd6b615e"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_175.wav",
+      "size_bytes": 35278,
+      "sha256": "acfbb734f6248cf78deab93ebea7d4a0686bbcb17a767761399fef09be206015"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_176.wav",
+      "size_bytes": 35212,
+      "sha256": "2598d1d7cf15a751ae57bf099ba79343b1c4df4a19de83e32713c5147edc5124"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_177.wav",
+      "size_bytes": 34090,
+      "sha256": "25f718781ee6986d738ebb01be2af1e32b973b8140957ae4a380fe03062a5262"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_178.wav",
+      "size_bytes": 35394,
+      "sha256": "9997474cf25da1bbc0370bab874608fb1239d9abd6f9b52485ab90815ea5078b"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_179.wav",
+      "size_bytes": 34654,
+      "sha256": "1e8add3e3e8bdb187f9b3c3fcc06b53ea19c1dde1db6ca951acdc1390b5af067"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_180.wav",
+      "size_bytes": 35278,
+      "sha256": "a5482dee27e61794ee99f673f65ad8fddc2f4dba5581065808a64b252c72a92b"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_181.wav",
+      "size_bytes": 34780,
+      "sha256": "245bb886920ca8cb4445695a0f1fe01025417f0c4c256c629cec1dfc0c560132"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_182.wav",
+      "size_bytes": 35780,
+      "sha256": "76efdcd4c1242d0e65a6938cb8a304ff9e33f87637a60d29be98fefbb6837e87"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_183.wav",
+      "size_bytes": 35140,
+      "sha256": "d70954a87faca0ef919eee240e6d9e7c7922fa2bf68f7648ac20501a9f9c6d08"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_184.wav",
+      "size_bytes": 35592,
+      "sha256": "43473eadeb6a32ed7ff0cadfa02f91be73b518dadf5d4ac4e72a67190a57b194"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_185.wav",
+      "size_bytes": 35214,
+      "sha256": "42124ad729f65015ff4f395f464abd09af6d34ccd37da06864c89f6d4fccfae7"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_186.wav",
+      "size_bytes": 40854,
+      "sha256": "2fc8d095cfbccaafe18b036fdd3024e6257043687f6d61dd4f7f37ed02406969"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_187.wav",
+      "size_bytes": 40424,
+      "sha256": "e484be0cb276b1ef99469cbd372a1399ab4ddf328b6b68d0900137824e59c9b1"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_188.wav",
+      "size_bytes": 40782,
+      "sha256": "2ed8fb2a1bfd86033df9dcf38df73e034e73e9e9995ba1e0b75b42cd73cc746b"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_189.wav",
+      "size_bytes": 39506,
+      "sha256": "e353c291fc6bafdd9d447f25595c36598f952b0ab294ba2268e75edc95d9f59f"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_190.wav",
+      "size_bytes": 40566,
+      "sha256": "5844825ad01a1afd8e643e8752b0f7fc16a6088c63c0ddf546b42f9682269b2b"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_191.wav",
+      "size_bytes": 40282,
+      "sha256": "78e854df1739da385d6cdea76a25fbf938596e70d673cfd0e37b95bed816a09b"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_192.wav",
+      "size_bytes": 40616,
+      "sha256": "b2d34796b6323efffc2b189e90799c0d0a5a7da6595093a132dd87402e5cbc96"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_193.wav",
+      "size_bytes": 40046,
+      "sha256": "80407f79c27900d8a3996d87ed0893476bea77ddee6adc8edaf80337653b0cb4"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_194.wav",
+      "size_bytes": 35910,
+      "sha256": "852d66d22c45c459e51539b075ee3f5022b9eb50128b089a75e7dfcbeaccd217"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_195.wav",
+      "size_bytes": 35646,
+      "sha256": "f8d0e39bceb24c080a82fcbedd8fd0c8fc1130490fc36cc0a7e11e9c01b3be3e"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_196.wav",
+      "size_bytes": 35602,
+      "sha256": "4bdd7ba7e7171fc3a4a821bda288f600578a2b4f7d0d2b8e6708c91eea3ada7e"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_197.wav",
+      "size_bytes": 35222,
+      "sha256": "8c1bd53560a7583bc485c378f817663e8b2690ed130b8bb368967df40fad375c"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_198.wav",
+      "size_bytes": 36196,
+      "sha256": "4d929cabd6244cc0041ec2e6e7ea50c21b84b2ca8fa2dc49dc4521a449bda9e6"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_199.wav",
+      "size_bytes": 35558,
+      "sha256": "e43b25a1a2635f48378d9cddf97280080c4ff970d39b44509c48cfaef12651f0"
+    },
+    {
+      "path": "data/extracted/MR_New_3주기/New_MR_200.wav",
+      "size_bytes": 36196,
+      "sha256": "73b37c68efeb8c4d96f07abeb905420d0e6cd57bc8f3ad12a757a20e0d53cd1a"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_001.wav",
+      "size_bytes": 47296,
+      "sha256": "740f565b3293869704851df7fd83860cec93916b169b8e4dfdb6354636f3d9af"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_002.wav",
+      "size_bytes": 46144,
+      "sha256": "97a7a0b83ee6fa09bc48ec68802dbccbc7a9ced52d1d0bbb5d915d4163481c42"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_003.wav",
+      "size_bytes": 47196,
+      "sha256": "21ed2aa12ec46d3d11dcea287171c894424bd1020734095907b99a246695d81d"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_004.wav",
+      "size_bytes": 45558,
+      "sha256": "2cc13daeab9a05c71de32fa619ccc4e161c6ffa6e780a51b5e2c218b1921ac59"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_005.wav",
+      "size_bytes": 19314,
+      "sha256": "87c04148cb9762ef13450ae8bc5af29558cd58f4b06fb6525b8748ae8ae7ab89"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_006.wav",
+      "size_bytes": 18534,
+      "sha256": "fd198951c61559d37540697a0a2272284748b584b7fdda3e1b84b8024c0e21a1"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_007.wav",
+      "size_bytes": 20408,
+      "sha256": "19a87b995f2e5e323833c68024079d526e6d46e0cfaaa2b614f7fb0e2f8045b2"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_008.wav",
+      "size_bytes": 19344,
+      "sha256": "a7f2741141bcac1d58b6bb300e6020b86946da7531a7a38debf8dba10a165c7a"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_009.wav",
+      "size_bytes": 21102,
+      "sha256": "e9ef73f37d203f2607e9d68e03d616dcdc62b810980c8c37e3585cf9998081b1"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_010.wav",
+      "size_bytes": 20668,
+      "sha256": "046c03bd19dae76a90a6bc523ff1f5619054f36dd6a66d8fae26cf70d39b2e86"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_011.wav",
+      "size_bytes": 23486,
+      "sha256": "b5ba5a299918396c7304a7e1c119474c145ada0a9deb4302518e9676b78d0853"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_012.wav",
+      "size_bytes": 21536,
+      "sha256": "1277a6fb8b5670c175e7399cd07cd2fda88fc598d3f160b835fe4d663acd58f3"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_013.wav",
+      "size_bytes": 19198,
+      "sha256": "8a64d16a78be22ea0bbcae22111253b44caa11e725944ec9c61402a55cbcb482"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_014.wav",
+      "size_bytes": 19470,
+      "sha256": "50d22b59badb1c3644b5c383898ea6c57a1ab7f1ded53824c3505cec5b3e4426"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_015.wav",
+      "size_bytes": 46466,
+      "sha256": "0d95bfb273e1a9411fe6948311c0ba0f4c721a46039a046720f11f1af57470cb"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_016.wav",
+      "size_bytes": 51266,
+      "sha256": "29e0819ebbcc0d628486ca6000d4cfd24a009a52d3f18cb9feb67a8a48ef22b9"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_017.wav",
+      "size_bytes": 36414,
+      "sha256": "686d8485a94c194d18dd159148ac0d1c74e40549e6a1c105857f207de526db9c"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_018.wav",
+      "size_bytes": 36110,
+      "sha256": "2c66a25131f220d6bfe88d6df03dda216cdc7119747dc96cb44c31c89a5d83e3"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_019.wav",
+      "size_bytes": 36592,
+      "sha256": "ff1219a0134fe7f2f9cf29ff2b7eabb592edbd91b99467332d48408a5e09f6f2"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_020.wav",
+      "size_bytes": 36388,
+      "sha256": "89acadc3145cd1e558f0f20d7baf361483eefc32c575d1cafeedd3eba78b76e1"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_021.wav",
+      "size_bytes": 33304,
+      "sha256": "9f5b5a34d63f681e5e67873f5c87b70fbb6a46e7cf71c10335108927585082b6"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_022.wav",
+      "size_bytes": 32340,
+      "sha256": "139c1738818334261ab2c9f14330bdc171e2233defe5ac36121c663162ac17b4"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_023.wav",
+      "size_bytes": 33284,
+      "sha256": "75f057f9cf74f26354a771298e3164637a04ee17e421ee2fdee5256f5eb4a75c"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_024.wav",
+      "size_bytes": 32730,
+      "sha256": "c703377b31a2bd9a8938c2505dfc03888af88572dfe7ff322558eb3d409767a7"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_025.wav",
+      "size_bytes": 32614,
+      "sha256": "028b7bcf805c348f7e63d2444d6561c648dda896c31b4e54f71025db2f8383e4"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_026.wav",
+      "size_bytes": 32570,
+      "sha256": "be6fb841bfb6dcde75bcffdc9a308d5dec645aaba6aa72255c94ab8688828401"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_027.wav",
+      "size_bytes": 33492,
+      "sha256": "64b502f7db8df19d73acec72c55c7609fe2a3b5b55209ca6da756d439b132bfe"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_028.wav",
+      "size_bytes": 33492,
+      "sha256": "985b09fdf6258d14fc4bc38c8d5700b71ef894a63516f04cb7063f08da8d51e3"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_029.wav",
+      "size_bytes": 33004,
+      "sha256": "b97a9963615e52165e3264fb5342749113de872a3bd4641f6552c4a606daa06f"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_030.wav",
+      "size_bytes": 32000,
+      "sha256": "164d686fd9a1a14306372d25d8e036b0257bd2cd530818ee88d287c369769916"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_031.wav",
+      "size_bytes": 33562,
+      "sha256": "51cca86d4e4713122e0fa180839b9462172cf319de0cb73adc641a0a3b09e1a1"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_032.wav",
+      "size_bytes": 32822,
+      "sha256": "1df7c54532ad2eebd70ec3906da4ff61ee624ad8107524a8222d53750ebddbf6"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_033.wav",
+      "size_bytes": 33138,
+      "sha256": "47fd7d00b0156ef8893dd49eca205f578f5c4d4b006538887ef695a0d837a417"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_034.wav",
+      "size_bytes": 32318,
+      "sha256": "035d38863acc664fdc374b447e0442e8c5b8ef71da4d9b0656588f5429844dbc"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_035.wav",
+      "size_bytes": 33492,
+      "sha256": "44fe0a567218fe9ba818d9faaeaaf359068bad46293460a63f29834449ccd486"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_036.wav",
+      "size_bytes": 33214,
+      "sha256": "2422f1aa728420823def70fbb3309e795dd0d993a25ee89fbab0f8f0dfa56358"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_037.wav",
+      "size_bytes": 33144,
+      "sha256": "52454fb0b8f6dadd1bb132d9608be8a73d9e44b5e1adb3628b89475ac6d1886d"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_038.wav",
+      "size_bytes": 32776,
+      "sha256": "d5d6d3af0f742b1190c08da0a7b8f3ff82165af693ace7b046efeaff5960e52c"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_039.wav",
+      "size_bytes": 33368,
+      "sha256": "6e105118ec0ac593f7187408fbc6d92afb45b92a5b8f729230c7261f05ca232e"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_040.wav",
+      "size_bytes": 31634,
+      "sha256": "a5c63d148f679ee45caafef933e7e390f9a6cdc1b3c0017dfa0c2ce52dab3824"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_041.wav",
+      "size_bytes": 32960,
+      "sha256": "953e398e1ad8bd2002fe3ac5803a025d57a97630ec22954276159c1ef62ebe10"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_042.wav",
+      "size_bytes": 32730,
+      "sha256": "d018f8dae2c9157907a3bd84cf87bba25e0a395a7d150a085d4cc0b87ac0eeea"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_043.wav",
+      "size_bytes": 33238,
+      "sha256": "66164b1923f5b416267aa1f8033a97e445e0b9f48a73fb342c512525cf5306fa"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_044.wav",
+      "size_bytes": 32222,
+      "sha256": "5d18b0b7e38eb623dcd24b17b4cf02ed85153516a795dc96d40a240ec253f23c"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_045.wav",
+      "size_bytes": 33258,
+      "sha256": "465da1e80afdbc86542e1f6fae63920cdba20ee10c0a4b08c860f27de722b936"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_046.wav",
+      "size_bytes": 32754,
+      "sha256": "6fe5665a29ab1a59a4e7fea84d6b60a694a7b23733bb37c7b90c1ac00756bcda"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_047.wav",
+      "size_bytes": 33074,
+      "sha256": "4174fd94c8d462a6f1ba56eb8d13cf46cf255840be62b717b20559e8ac1a4199"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_048.wav",
+      "size_bytes": 32610,
+      "sha256": "6db676596c23e8473429e8ee0a2159b112686e8cf37bfcc741d275b8ac181c9b"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_049.wav",
+      "size_bytes": 36404,
+      "sha256": "228f017b383393b0276e40e17df400539980fe8967b30ee12f81f29e5a0de856"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_050.wav",
+      "size_bytes": 36150,
+      "sha256": "b3c2e7125401ebc23d84b37a0c9526e833239b5a13d664b757a2e4a7bfc2be4a"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_051.wav",
+      "size_bytes": 36444,
+      "sha256": "7c33093a04b98f44e23f8bd1b88bce3e3ed206168648df709a37537bdfb230de"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_052.wav",
+      "size_bytes": 36286,
+      "sha256": "2e1e727115133a91540f1210e290316e62284ad4390f520bf4d0eeae048be285"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_053.wav",
+      "size_bytes": 38468,
+      "sha256": "1ea705e63ec1fcaa43522e750ce024d10bf0b8a341482b385ddbfa05d6f8de7d"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_054.wav",
+      "size_bytes": 38850,
+      "sha256": "ccff2f3a7116d548aec681a4efbfc456d65885b409eac99be3a14689521dfad0"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_055.wav",
+      "size_bytes": 38454,
+      "sha256": "14b2617e6c99e2b7ccf290fd8808f9483c4d0589532376bf663b949a7777f7c2"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_056.wav",
+      "size_bytes": 38508,
+      "sha256": "9ba2bc03b3dbb69477c9c50b9c573a6ee85ef0d5cab192827fe3db8b8ce8ce67"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_057.wav",
+      "size_bytes": 38314,
+      "sha256": "5c0870bb69c164ee164cb7c8d41dfb1fd091370dcdf9ee09ec646708993101ee"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_058.wav",
+      "size_bytes": 37722,
+      "sha256": "6513dad6ed2c0b436c2f086e8fe1a07d9a374b660022b523e1e723a3cc0c5f6a"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_059.wav",
+      "size_bytes": 33448,
+      "sha256": "1305c7cd5f563d97cd827710e64125a1ff1a107c2d84c30968c85e31f89fcd35"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_060.wav",
+      "size_bytes": 33306,
+      "sha256": "dbdec7ea48b715d65e877cfc426a117c6f763c6b46f416e51ab63c0b7215bf44"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_061.wav",
+      "size_bytes": 33360,
+      "sha256": "cc6eee2e7bd23d0402518d5e91925c4969b41ddda13fd168f89574601e78db75"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_062.wav",
+      "size_bytes": 32990,
+      "sha256": "5ddf005e884edba376f5bcce92f9f9706e6e51932aecc3d62b39260a2bf6ad70"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_063.wav",
+      "size_bytes": 33176,
+      "sha256": "794966e26f2ff909fbd5c492a6a4fbc2c90d3684a6b388434335388f8d5a1ae4"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_064.wav",
+      "size_bytes": 32850,
+      "sha256": "c3d470621cc94315c2f9c23ec6e95a593e2c11a1fc23bef05b06c4e05ec86010"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_065.wav",
+      "size_bytes": 32990,
+      "sha256": "ec0657c6105a6de2cc824dbf39831c10e40d0374a8f45e6ed1f12ca5671726f0"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_066.wav",
+      "size_bytes": 33222,
+      "sha256": "ec59dba327ffc229a588df0b7d4cf775db482173b8f2d4d0cfe3b2d4c36e64d1"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_067.wav",
+      "size_bytes": 33496,
+      "sha256": "2309e3bb59a199af5ee40a90614c52ae75315ca7f02e8d1a4d5cd6a1e53d6e77"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_068.wav",
+      "size_bytes": 32256,
+      "sha256": "9b3e3aa351c2d5714def770eae4c53b600b07e3891e73635970b429204ac5165"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_069.wav",
+      "size_bytes": 32912,
+      "sha256": "05f88d3deb572a971554ef4714c5080cc7a3d11b10aa8c7580f6ee13e365771a"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_070.wav",
+      "size_bytes": 32866,
+      "sha256": "afb5bd57ce4232aef110502142d8324052af3f9822d1aa47e1b668dfef02f3ae"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_071.wav",
+      "size_bytes": 33320,
+      "sha256": "6649659b2a170abcb9246e56f580116031594359888a6cc34a5fad40926abb6e"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_072.wav",
+      "size_bytes": 33274,
+      "sha256": "51dff6ec41289abf4930ea71768b86646cb704f9b564e0fabe60d51f574932f5"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_073.wav",
+      "size_bytes": 32914,
+      "sha256": "b824a7cc4d30d1a57f7edbdf417e2edd0aa88181d19ba7c7b063ff7e0c83dcff"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_074.wav",
+      "size_bytes": 32822,
+      "sha256": "bd1f7045f00af2d5c20bd6aaf211eab95bf153413fd53b1c37b031677f805ab2"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_075.wav",
+      "size_bytes": 33300,
+      "sha256": "149ea893fc45e321eed5608d9d143db68beccfc099ac4f50794b0fd3ef7498a4"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_076.wav",
+      "size_bytes": 33070,
+      "sha256": "ecbe883b2712e120dc0e9d51a1a9e70308e381e81df7883eb565f431d38c551e"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_077.wav",
+      "size_bytes": 33024,
+      "sha256": "67bbfc4b092b946484e41a58cb953022d31658332417610558a42d71ef682ccc"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_078.wav",
+      "size_bytes": 32840,
+      "sha256": "fe65d0eb1ce5aabcf7f621c8568e45ced8f0e843888e2ccd13eeba03607b04c7"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_079.wav",
+      "size_bytes": 33866,
+      "sha256": "26a5489462c1c5a11a151bf7aec28463fbc4c190ba864a6b6a16c1c860b75368"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_080.wav",
+      "size_bytes": 33352,
+      "sha256": "35c11ee6d4f811294266c695715d190acb7aec8c0e0de2ab0c211531282a466c"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_081.wav",
+      "size_bytes": 32938,
+      "sha256": "f38803d807f0ca19677da46e63140616b28b176d492c57506dae0aa3cd98b0f1"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_082.wav",
+      "size_bytes": 32848,
+      "sha256": "c20f8b86934ebb7ef843c23bcbc00d2d5c0d73986a4c3fa4de17da482dbf6789"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_083.wav",
+      "size_bytes": 33382,
+      "sha256": "5d78881cadadeb17ec03bcc2ebbabac530c35a406a5ac397221b45373bff6519"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_084.wav",
+      "size_bytes": 33290,
+      "sha256": "3c08c5e8b5619b27aa316ed5f19eb6eb99a69153f11e0fcf705bd14ef7f1fd49"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_085.wav",
+      "size_bytes": 33208,
+      "sha256": "95cb6f63c4f86667c0d436316b03b625c3de18e953176639106de3cb25aa5c78"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_086.wav",
+      "size_bytes": 32886,
+      "sha256": "76e358ede9017a9cc149cc855174ddee64cd5a55cf1a88f7181870597b1443d7"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_087.wav",
+      "size_bytes": 47376,
+      "sha256": "da27e269fc95881dab002029b4f5870c89a3fa95094ca9e9da1dd6749f5160c0"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_088.wav",
+      "size_bytes": 46620,
+      "sha256": "6a747b17587e7f1ad248a4131edeb235ddcdebfa82954ad0e69cc8c2b51b67a1"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_089.wav",
+      "size_bytes": 50802,
+      "sha256": "3315c31524d649a4e0e0f5a74a9d6972c1dc15ff50ea0812a7a63d6adba3d017"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_090.wav",
+      "size_bytes": 38670,
+      "sha256": "e13063a2f746313fc466f195fa05cf20a7a22e4e35564eb37090cf92312cf72f"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_091.wav",
+      "size_bytes": 38832,
+      "sha256": "7560fb0ab14958e630a59a52dbaefd7526603a04a549433a5aa3fb14d133c7f4"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_092.wav",
+      "size_bytes": 38994,
+      "sha256": "f35711f66185af0d98fe26c01766f1f0598c57dbbef5151c52653d766378907f"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_093.wav",
+      "size_bytes": 38940,
+      "sha256": "e55b7c6769e67ce78df62486ff5615cd48337946550ff96510894013a8209689"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_094.wav",
+      "size_bytes": 39234,
+      "sha256": "bc4f1adbcafeee73746da867c0b70fdbef698a82aa2ac062be5bbfc5445070f4"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_095.wav",
+      "size_bytes": 38908,
+      "sha256": "f592b971473155d4f25803f4c4c2b64f6cb45039a0a7596ddb2477e39a92d9c7"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_096.wav",
+      "size_bytes": 38880,
+      "sha256": "1890f69f33b231259e417e4796b9b191f616cb4b9bc59610fe683ab857444bbb"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_097.wav",
+      "size_bytes": 38446,
+      "sha256": "078f09b93ab0d5ddd248de0ed249bb56b01d6c6e3ddb9663083e10d1496b17d9"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_098.wav",
+      "size_bytes": 39172,
+      "sha256": "fa4f5440aab4a255d7b164593a72bbc9bd8e131f33f56229e81a0267c8376f80"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_099.wav",
+      "size_bytes": 39008,
+      "sha256": "3695ad01c8baf073e3789fe7d1facf04c320931845182595b6efe9a2b68884ec"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_100.wav",
+      "size_bytes": 38994,
+      "sha256": "f60f63b3b8ac8c7775722b19743cc8a86056f0bac93bec3dc2984fded9bdf554"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_101.wav",
+      "size_bytes": 38882,
+      "sha256": "de9d6ef7c64e711700d47b612095f7eddd326a6e966810a5cfee44c9ab3d830b"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_102.wav",
+      "size_bytes": 38830,
+      "sha256": "3aebafbe466cb21584f0fc84aba9b5b5854c2328fe51141e360e86adda8036a9"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_103.wav",
+      "size_bytes": 38776,
+      "sha256": "477311fa31a5366f9814c4a5a39d4e7c6fd4abf2b518c3bc4b61d67996987237"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_104.wav",
+      "size_bytes": 39004,
+      "sha256": "77a3994d0bbba21374992936a9cdd1f3db30ddb15f444815c6c2be92a6243c09"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_105.wav",
+      "size_bytes": 38304,
+      "sha256": "30765ce53453e3d4c63b072984959d707abe740432a456ce9a00d8f2653dfca0"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_106.wav",
+      "size_bytes": 38736,
+      "sha256": "069304104a2ed130ce7b9308e6fb036fb496b800b82088c779b6591e44e15adf"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_107.wav",
+      "size_bytes": 38198,
+      "sha256": "63c83b022a18d96838095958e0415313154c076bc5a623ce0b8ec6aa441272a6"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_108.wav",
+      "size_bytes": 38866,
+      "sha256": "8a5b9ba8e6d04f41b5b972a246fbe694d74dc8339ab6c7c3129a29670fd9ad2d"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_109.wav",
+      "size_bytes": 38756,
+      "sha256": "1834edf4e375e22e31475cb72c5e987d05e94a9f156903bc19022b729723a3a7"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_110.wav",
+      "size_bytes": 39502,
+      "sha256": "77ea9c80f850cfcc6a39538e4971b4c22b1439ce0cbd3b16a9bbdede11e605cc"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_111.wav",
+      "size_bytes": 39336,
+      "sha256": "b377f74b7da1d4bf5061ea54988e05970a166d7513ae36cafa61315c7f0bbe96"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_112.wav",
+      "size_bytes": 39046,
+      "sha256": "4f6434421b7848b52a365b757cb43b6d1b3e7f4fb5ec89854836326cb963cd96"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_113.wav",
+      "size_bytes": 39210,
+      "sha256": "99a40c6fe0391be03c26f3f08a91abe2e120e9faab635c8b1a098570e32fa090"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_114.wav",
+      "size_bytes": 38768,
+      "sha256": "40f6fcb7c9dfc56b8234121de094978926aabb11a956c783602d880a844bff36"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_115.wav",
+      "size_bytes": 38446,
+      "sha256": "449417e13f7b65a0cb09cf3f2b81f511ab6b1839be18a4883d6212c4d2ac4cc7"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_116.wav",
+      "size_bytes": 39136,
+      "sha256": "f7e3dbb02cb3b80cb5fa8ec83ac095ff703f814a5efc50d51dfcb80d1ca84ef3"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_117.wav",
+      "size_bytes": 39850,
+      "sha256": "65e841be1802374fcc9312fd868b42e8660a533bfdcf5d5a39bb776bb8b3ecf8"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_118.wav",
+      "size_bytes": 49864,
+      "sha256": "0f878898e22cb2d8224d61398faeb227f316f5602af436842f08724b134751f4"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_119.wav",
+      "size_bytes": 32632,
+      "sha256": "61ceea2d73b6a5e7db7352aa820ee96a2afb7790d5c6b0c06c63aa7a406d3918"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_120.wav",
+      "size_bytes": 32044,
+      "sha256": "900cb38dcd072f0c3c7774096f50586f2dc3006de1d582805edd5bf83e715c12"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_121.wav",
+      "size_bytes": 34004,
+      "sha256": "2089781414746de2808ec76df62500ec1bf851bb9244dbe1c5993783cb47a17e"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_122.wav",
+      "size_bytes": 32164,
+      "sha256": "719ea6aabb7d22535c5b6e8c99063cb57abf9a5b598402b14206048b47fea440"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_123.wav",
+      "size_bytes": 33912,
+      "sha256": "9763f9f2244415c07481e5616997a3997da80b915bd1ba72dce00194fa0b1a1f"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_124.wav",
+      "size_bytes": 31656,
+      "sha256": "e04aca07b00537f873610510bd7bba8a8a806aa5131b3e1d94bb6545e7f45e79"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_125.wav",
+      "size_bytes": 49462,
+      "sha256": "cd823f483aef312eeb8a82bb6a042097ded48165385c567b9cad7dd18c0314ee"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_126.wav",
+      "size_bytes": 47638,
+      "sha256": "1f788afa2c9960f870f15df7c6fbe85d0aea6b782be8f965dffb22ec1c24e39d"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_127.wav",
+      "size_bytes": 49124,
+      "sha256": "a42b12f49cf201152e658580d146fd81ec8a05d029247beec4d4bffaca57e3ba"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_128.wav",
+      "size_bytes": 46558,
+      "sha256": "ffd31161b349466660153da9332e0844ff170b71fd74186c810ed5b283c9c136"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_129.wav",
+      "size_bytes": 47900,
+      "sha256": "f42403af0bfbb0a06447f6a99605bfb594941d2607bb74641c4058ae370e66e4"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_130.wav",
+      "size_bytes": 45478,
+      "sha256": "ebbe462606af9c85d3af329fb9dff3083294c3fb76a9ad5589ad0374d1749b8f"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_131.wav",
+      "size_bytes": 47692,
+      "sha256": "c065a145141e597c2291f98660462e3bcd6b883ef2e3ffadae96619b31f51fab"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_132.wav",
+      "size_bytes": 46050,
+      "sha256": "f9d3a8ea0c98974096637f0831d1614db1236afb344553dcb6cb71ac92dc4411"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_133.wav",
+      "size_bytes": 47816,
+      "sha256": "4706a73591fa216eae4e3dc4bf4446334b5f5894d1dff039d90d49e1e75c5067"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_134.wav",
+      "size_bytes": 48156,
+      "sha256": "aa1fc32480f82e21e4c0d1a4b2d893a2f38db7bfa853752ac36259da56c793a9"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_135.wav",
+      "size_bytes": 47692,
+      "sha256": "3e626c46d8fa4bb61a998873a058dac8cee3d2edbeec545e023aac5aa52131e9"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_136.wav",
+      "size_bytes": 45262,
+      "sha256": "cacee57ac1ff309ff9ae440781a5fcbf42840824e2daf4eea00c3a6f2d434495"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_137.wav",
+      "size_bytes": 47980,
+      "sha256": "478baf3fcd5e2263118557f557d83995e78bf4525d467442a0d5abd51eef7ee4"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_138.wav",
+      "size_bytes": 46292,
+      "sha256": "972ad6f28a6036074aa05a3037aa0da1c51fd81464fb9ee3690aa03bcf64e454"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_139.wav",
+      "size_bytes": 47980,
+      "sha256": "0344471130c84e40872903362e33d17f2f94fe606026ae14c4a339c75755e1f2"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_140.wav",
+      "size_bytes": 46096,
+      "sha256": "9dd2c0e16fe2317b6cce1c8d2e66c3b501776462462b0e77cdb38c3dcad017f3"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_141.wav",
+      "size_bytes": 47306,
+      "sha256": "db865ac33be0b3dfba46610a8b15138c34e0cdf81e5076bfa6b03be6de031588"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_142.wav",
+      "size_bytes": 46768,
+      "sha256": "1c080e4f382fc610fa020b8edff01cd1b8e50257235da171d933db6b9ae285e2"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_143.wav",
+      "size_bytes": 47824,
+      "sha256": "cfb78e17cbde43acf2b783b20a54dc45108b69167d3bbbcdd0911cf5b997aa42"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_144.wav",
+      "size_bytes": 45458,
+      "sha256": "6875df162a9e012c13978846d69610f23616c25f4672c483f1ec021c996711c8"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_145.wav",
+      "size_bytes": 47934,
+      "sha256": "d3aa7ddcd67b80d98112632d060ea57c71a5c84a45028fe5c0cce7c54febf8b3"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_146.wav",
+      "size_bytes": 47598,
+      "sha256": "16137135a833899c36d18090aa91af4151140f51ca2317d007165bf4c6ba606e"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_147.wav",
+      "size_bytes": 48088,
+      "sha256": "1525efde018accd43be47312686a6a74c9e8d20490c7bd0524c18766744b9bdd"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_148.wav",
+      "size_bytes": 46116,
+      "sha256": "9adaaa48e8de02b9cf4039362750cc9eec26072801e7f31c4b20582cfcaf9e1b"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_149.wav",
+      "size_bytes": 48086,
+      "sha256": "3d222f62eb5c942c21d75200d1cd75f3245e2082f7d7a8209b04b8859f1a7005"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_150.wav",
+      "size_bytes": 45062,
+      "sha256": "f13357a3c2e042b15ca4fc7c491d56d198e14071d88464fea7e46055cfb944ff"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_151.wav",
+      "size_bytes": 47748,
+      "sha256": "9de11e5734624186031ce86ad16a6c8e66f587f097b9d67bbd87c281c394d93f"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_152.wav",
+      "size_bytes": 46622,
+      "sha256": "bdccb0bf115709de398de62fb51fed0e09a62b39182c09723ecbd140ec4cf2f8"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_153.wav",
+      "size_bytes": 48156,
+      "sha256": "c5f0dcf556471b0948a907765b681b60987f19b24c53b601aff144c342b19405"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_154.wav",
+      "size_bytes": 47546,
+      "sha256": "4cec69347bb1b17b8bf40fd7ac11db7683e2397eadaf2713341d900ef5765c0b"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_155.wav",
+      "size_bytes": 48202,
+      "sha256": "844d1c220f7f9237b7927a98460d0b063e49fa5f6a24d943b37cc7dda0cbdfdb"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_156.wav",
+      "size_bytes": 46732,
+      "sha256": "a426eac1d7dedc982ff291fb532ff5e39d58014ae507dee12ddca4e0cadf7ad9"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_157.wav",
+      "size_bytes": 48212,
+      "sha256": "704c5fd0d6a288375b4353012b1821c76d4dc6e3d25ebfb17bb717631823d9f3"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_158.wav",
+      "size_bytes": 46622,
+      "sha256": "4106fe29e17315541df604ed80512594662aa8d77ec69c3c2ad3ea06be956f0b"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_159.wav",
+      "size_bytes": 48280,
+      "sha256": "05431ab248d678dbe81106d6d84ac6dafe9e2e231a34fd1c970e2eb000c7a740"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_160.wav",
+      "size_bytes": 46160,
+      "sha256": "3e7d84b13f3693efdd1101388f43152c385001a550a11751acc3889a6938904c"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_161.wav",
+      "size_bytes": 47822,
+      "sha256": "1712ae3d0e66066f297b532f7c6ae9058d580466bd1d947d092466b58f2b2654"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_162.wav",
+      "size_bytes": 46312,
+      "sha256": "a871ea08f2efec5de4dfc819021cbc2e034853406e56c638cd52f78bc1a568eb"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_163.wav",
+      "size_bytes": 48148,
+      "sha256": "30aa109729b19a7b17317f2b5905985156a963f1220762057c8de3bfac3e328d"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_164.wav",
+      "size_bytes": 46292,
+      "sha256": "fe2ba517b0b25390970b27f39512270af194b8439ccb6a5cc01cb9eeb4aa7539"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_165.wav",
+      "size_bytes": 47696,
+      "sha256": "a81d299d2b642ed666707855915c165e97580efbb6867129c268aac2c538ddf0"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_166.wav",
+      "size_bytes": 45154,
+      "sha256": "853c4a4ab0e40e1edc26674fad909a6e8d62b20b40a6f3a8ef70b44f202a199a"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_167.wav",
+      "size_bytes": 47634,
+      "sha256": "b9678b774cb33cd096be9e0e4f1cad2d85cc949021f042a55d5637e53e9e2b87"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_168.wav",
+      "size_bytes": 45412,
+      "sha256": "2ee4c40cb9c703997af88803ed14366c20c09728c46378eba8a0bc8acbef5e35"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_169.wav",
+      "size_bytes": 46646,
+      "sha256": "855b602b1aec88185e4cbc3ca6fea7dfc9bab06a971bb9c03c1b726f7612baf0"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_170.wav",
+      "size_bytes": 45252,
+      "sha256": "262e7a9c15dbb3a158f61a16b9e2030502a6ea213304f16284ca4e1eecd9bb67"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_171.wav",
+      "size_bytes": 44928,
+      "sha256": "c196264e6e901b2b7146ad4b5c3fae3c4e6118c51c7a296dee874a66f63c34b7"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_172.wav",
+      "size_bytes": 38692,
+      "sha256": "93f39611484c9728089f10c2109d83cddf612809fc8f042cba261ff71874c923"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_173.wav",
+      "size_bytes": 38264,
+      "sha256": "6eecc1f3f271b8a78ce0df5f83f7e1bd2c0f72b23a118aaf29ca8c4e5d5406f5"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_174.wav",
+      "size_bytes": 38634,
+      "sha256": "fb9861852808f70900a75edafb000d5e96356293cb1ea5a8f00c2ac561307fad"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_175.wav",
+      "size_bytes": 38420,
+      "sha256": "d606ca0e6603887c5175e5e1428bea32fe410e9b1d38f2dd7f7047b0f705af6c"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_176.wav",
+      "size_bytes": 38522,
+      "sha256": "30de1b5422340fec163edc3816796437c5f7c33aa9dd4d7e9478507f53fe9ae7"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_177.wav",
+      "size_bytes": 38096,
+      "sha256": "73ed8f47f344a98a1c47ef0039f4c8476a28f0cac90f12ddb1963a3dbe0df0c0"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_178.wav",
+      "size_bytes": 38648,
+      "sha256": "e71e00d783c02724af4c01a45968bc1fb57bb53fadc457ac12de84448aee47d8"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_179.wav",
+      "size_bytes": 38222,
+      "sha256": "da51e493cb19b58dc666fa30a04e38396e30229f5518059c307c77356b399891"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_180.wav",
+      "size_bytes": 34220,
+      "sha256": "ff6a6d9d84d7745a5c6ab508ec72ba0184e98a3d79926c67c78bfdf6d6048dac"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_181.wav",
+      "size_bytes": 32372,
+      "sha256": "88af5dcac7e751482f0d973e5b7ff6292849a1a529fed0bc9c90ce4cebc6890c"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_182.wav",
+      "size_bytes": 32834,
+      "sha256": "e8949fb3d02cbcb8182cd8636d7833f177489ac26ce9a6c76704ad6829eafc96"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_183.wav",
+      "size_bytes": 32928,
+      "sha256": "5d91500e19bc1d99fe192801bc937f35746a8467b964e0170c89a14a6bc630f7"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_184.wav",
+      "size_bytes": 33464,
+      "sha256": "6970905f386e9c32d341696177c0de61cc1083ec8bc8761aa16424438d737b27"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_185.wav",
+      "size_bytes": 33128,
+      "sha256": "82032a5b2f36b7d0f08cd902dc3dc976357e739cd4f124363086cf81ca06965c"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_186.wav",
+      "size_bytes": 33204,
+      "sha256": "b497771aad34590edc0b8217c9753d9dc452cda6434c025b82c5b26f29d41080"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_187.wav",
+      "size_bytes": 32324,
+      "sha256": "89d5fccccca95d6e3b59b1509d8882a1c06c8b0c094c360bf5e293c1f5cc1c8d"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_188.wav",
+      "size_bytes": 33574,
+      "sha256": "5df49822f2497df666f2467cef8062f0a4fe468b9766785be48c8fd254d18f9f"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_189.wav",
+      "size_bytes": 33108,
+      "sha256": "a6ba64684e224eb8e7f11911c33e8420bf004d2a84851be259e349f9155b0986"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_190.wav",
+      "size_bytes": 33296,
+      "sha256": "9e09e62b2fbb41d860290cc0a927020b37b85cca76e05231398b49c745183aeb"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_191.wav",
+      "size_bytes": 32010,
+      "sha256": "b7eb4414d9a52084f67628f19ac45f934221940396b1656d91fcb635c0c57c28"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_192.wav",
+      "size_bytes": 33480,
+      "sha256": "49fcf901eac51c76e9446f1c3aac4fa54d3b72908af276f7cdbe6d8e0fbc4c7e"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_193.wav",
+      "size_bytes": 32286,
+      "sha256": "b0005f09444d4f15ec710a308e849b31d16dc6023731e7ea1696dce482555b3b"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_194.wav",
+      "size_bytes": 32338,
+      "sha256": "a19d44c71695649fabe28da71dd2aae34a326694f0533a53a65d06df82a70dcc"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_195.wav",
+      "size_bytes": 32108,
+      "sha256": "cee34a7f1f30f0a8d3b6ee5f346b3f651a6e284f7e80c27433bde7042d87cc6f"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_196.wav",
+      "size_bytes": 33706,
+      "sha256": "35c732df0a24d47a22cd192d6f575dbd431c2d6a5e33b4577d7b2847ce70bfd1"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_197.wav",
+      "size_bytes": 32190,
+      "sha256": "bbcbc2c77a1525868abfa7174659fb466b396168cebb3ccd156396e1c9b3ba15"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_198.wav",
+      "size_bytes": 33122,
+      "sha256": "119b9cbc7ff9dadeff6465c558d2a72f565753a575c7292e36051d6b8114c0d5"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_199.wav",
+      "size_bytes": 33006,
+      "sha256": "5d529ccacb9fbbbcc19bc617b2c8809d94a7cca329ab453d3aeade9eaab1de4a"
+    },
+    {
+      "path": "data/extracted/MS_New_3주기/New_MS_200.wav",
+      "size_bytes": 33678,
+      "sha256": "8fea91c34162bba5663ec8ae7671a733b8f74ae14c9fa0c440532cd510d6c12e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_001.wav",
+      "size_bytes": 44666,
+      "sha256": "79765f49b53dc6b7b9b6f02448935a7aef00fe66e596fad3cdc41ee8cdfa4e66"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_002.wav",
+      "size_bytes": 63646,
+      "sha256": "2592a50e7efef3daca67480c792edf8de7cb103a19675aa287a6378c7c141eeb"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_003.wav",
+      "size_bytes": 63930,
+      "sha256": "fee1132410f89e5896c53e3d2ccb57de0791f38744fed9f777aac98bed8c253b"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_004.wav",
+      "size_bytes": 40972,
+      "sha256": "a957259ea1d004b5db745559b6a4d350678e6064bf90cd5c52a51ff2b29f6729"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_005.wav",
+      "size_bytes": 40854,
+      "sha256": "9275b3257b7e2db2ab77ed2e1775d93c9430e3b15513fdf6f65b1404405ac12e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_006.wav",
+      "size_bytes": 40974,
+      "sha256": "f7f1d13415ec29cf8e8a9bb9069b5c16751b348e3e06aa6e9a51a70f3101e7b7"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_007.wav",
+      "size_bytes": 40850,
+      "sha256": "78e6031e3e0acadaae8c6dc7ab9e55774a804cc0fc928050fb0b9060bc0e1348"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_008.wav",
+      "size_bytes": 41468,
+      "sha256": "0054c33e6279accf83236d9d3dcdc835eed72eeb15fb4bd21041418c19d2bfc4"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_009.wav",
+      "size_bytes": 40846,
+      "sha256": "0b9a77e45ef6cff5fc40a5c998161a25a6aca4f5eec7e244aa6cbdf392a12528"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_010.wav",
+      "size_bytes": 40988,
+      "sha256": "7fcd2f803f6c2b6ce59f5fb1fd3c3a36b7bb9af41869ee8e9415bc8ac018451f"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_011.wav",
+      "size_bytes": 40798,
+      "sha256": "e8d0995432cbfb65e03acfb005fffce00543e77cb604574e1cd0afc14ae5f85c"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_012.wav",
+      "size_bytes": 41392,
+      "sha256": "9d639d43c38f8ea76a6d3aec8f23b66e6cb165ff07ea56ad6932842d6004697f"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_013.wav",
+      "size_bytes": 40760,
+      "sha256": "b02a56a053c4a1284879135e1f85cab1956ad6feb90e72a4200c8af2db7d2ef0"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_014.wav",
+      "size_bytes": 41492,
+      "sha256": "f6b4387321ee91294c9697b3d67bd518aebd36f568ec84adff15eb47eeac818d"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_015.wav",
+      "size_bytes": 40948,
+      "sha256": "78e2942d8c29046f3c0b827316439a350df92c8b1a82593b53fb817d13f07fae"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_016.wav",
+      "size_bytes": 41334,
+      "sha256": "bf3f219f11b7e2f94e68139b91f75c3a1b5099fb5edb433da06295787d9fc07d"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_017.wav",
+      "size_bytes": 40964,
+      "sha256": "c9fdc8b462da00d981d60a8bc8ab4d903e3dd261c198a846c4fa78a221bd3d2f"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_018.wav",
+      "size_bytes": 40918,
+      "sha256": "e657696b9bf2d8d429c967daab40c97fd5a260bdf2fdaf2d48d5c8ee13374ba1"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_019.wav",
+      "size_bytes": 40804,
+      "sha256": "e1fa6de1367fefc93be4413f689c1912bcc48092a192b4660d35769c6b763da6"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_020.wav",
+      "size_bytes": 41298,
+      "sha256": "bcdb4a3993bfc03c016725a4e805938466f0b4d629feba2a64e5d8e535ddb841"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_021.wav",
+      "size_bytes": 40848,
+      "sha256": "ec3d8d17524a57b7bd8a573fe9a30834f9fa09f37f7e482af6e6993036902aee"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_022.wav",
+      "size_bytes": 40866,
+      "sha256": "9b36f7ad7319545cd61dce3617ae474ed0fd644e84e7dd461ce501b39dc1882f"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_023.wav",
+      "size_bytes": 40854,
+      "sha256": "e02ef13c904ea0fd1db6017bc638e585ab254a7a5ffd8c5e14cae95ca348503f"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_024.wav",
+      "size_bytes": 41002,
+      "sha256": "a0082ab88b16b70e3743595583fad6ba4ce563b6b06edeecbaa553f0ec94c437"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_025.wav",
+      "size_bytes": 40926,
+      "sha256": "731efac8ab5e0eb93a702db308a6a3ec326fe7f6d8a1b45a1b58f2c79358a9e3"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_026.wav",
+      "size_bytes": 41504,
+      "sha256": "0829945fbcb3de103910607039adb58fdbbad9faa53fe322877d34ad18a09b0c"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_027.wav",
+      "size_bytes": 40916,
+      "sha256": "9b3376a806eabb75162c9b46cd63ee31899aed1489457e473210323cb7958188"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_028.wav",
+      "size_bytes": 41044,
+      "sha256": "8fbf2ee4b9d8b02c5c457fdb8ec0943d2b35186984878b72c762e84fc9584572"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_029.wav",
+      "size_bytes": 40844,
+      "sha256": "a64cee749138b1d4e7904ad91dc9f19c56edbb83287107dca0e8c5a36392085e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_030.wav",
+      "size_bytes": 43078,
+      "sha256": "355766a19a63e2028a9bf6166f9be9094d36c39712b186a47ee271cd2cc15e3b"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_031.wav",
+      "size_bytes": 42874,
+      "sha256": "00397c354dbaad494909a82c28439ce2e75e7058eb3d5a12fc59c88493ce3905"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_032.wav",
+      "size_bytes": 42996,
+      "sha256": "63b903b91b0d23e738e32e3d4eab9e49df542cef531836c98a0431f85c9c24e3"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_033.wav",
+      "size_bytes": 42888,
+      "sha256": "0eb5992e8a03297a2f205e88c1c08b1a7dca269877ee6e515eff13eecc3d65de"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_034.wav",
+      "size_bytes": 43266,
+      "sha256": "e7a3d4771bff039c49172380e21fb108a5b1a0e059e023a24f31a2aa4a287389"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_035.wav",
+      "size_bytes": 42962,
+      "sha256": "c7b6934713262e6e1288bfa88ec36263a00fcb25e2bef822d09ef13761beb7fc"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_036.wav",
+      "size_bytes": 42938,
+      "sha256": "f345bdb247b557b36ce991501f6641dae9f1af9df96952aeb8407e7324023084"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_037.wav",
+      "size_bytes": 43004,
+      "sha256": "556fec587c6ff8a870e9fbc2bca200d5fd6ae041b892da652e850bfec3eefde9"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_038.wav",
+      "size_bytes": 43030,
+      "sha256": "b00d28f83f7cc21da7fb039d325d6329ef5a0bdbdee600178e4be08e144bf664"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_039.wav",
+      "size_bytes": 42998,
+      "sha256": "adc25db51776ebc01f5456b8f8fcb7969e0e13260cef597666b7ffc5f70b2950"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_040.wav",
+      "size_bytes": 43200,
+      "sha256": "b749da3f823d0567feecdc9d14b863c74dc57a795e390c262f9e6b2f6528aee6"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_041.wav",
+      "size_bytes": 43010,
+      "sha256": "db29dcb2278a67be8e1b229031f623375875e8a765b420e7f388eda951a838a4"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_042.wav",
+      "size_bytes": 43218,
+      "sha256": "52f17807f699cfce4a7bad76512020239ac4ac7e8279720b779cacdf66a8de9c"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_043.wav",
+      "size_bytes": 43048,
+      "sha256": "954a2ba328ef4ae8bcadf74aa88e55e246f4b3ff3343c1a777bbda268be5326a"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_044.wav",
+      "size_bytes": 43142,
+      "sha256": "e5c066c312bf0a3020eb8c90be87746c37022e3b543a31919c0a855515d79d4e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_045.wav",
+      "size_bytes": 42922,
+      "sha256": "0d7d8e07b6d14e5f63f81dd18b6d93e966c9d49311029bdce19346840313a7e2"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_046.wav",
+      "size_bytes": 44090,
+      "sha256": "3f6ceef50658ee9bb48b82731dd79849b013ecf2848bf63a98c7881164db3c3e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_047.wav",
+      "size_bytes": 42868,
+      "sha256": "0a168554e44905c96d4f135987d28e1912fb41e34f9351a6e12e4bc266fa0c3e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_048.wav",
+      "size_bytes": 43212,
+      "sha256": "bcb4c90b1c12ed7e8596449b5d8113d9bc4ed954286ad5e7218fd4c4c11cba9d"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_049.wav",
+      "size_bytes": 43006,
+      "sha256": "1618131cb66a0aa202ad2a4398c637bf4ed6b9cc69e635e8b43870ed67932afa"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_050.wav",
+      "size_bytes": 43344,
+      "sha256": "757c2530fb780c08fd7fa6cb78ac045ee0689ab20641bb0999a3921883cf6332"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_051.wav",
+      "size_bytes": 43008,
+      "sha256": "c817cbe9920ac822c2f267e145de113be7589c9055c4fc7caee5a86ff7de58cc"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_052.wav",
+      "size_bytes": 42918,
+      "sha256": "439cf2b881ab5ab2d3d354ec6b61a9cdb3e9a2eaf06af07ad5f2bf13e2241b37"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_053.wav",
+      "size_bytes": 42978,
+      "sha256": "c543e17837f03a1920c93988aa1176ca6645741a127f809c236d18da2f24cab8"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_054.wav",
+      "size_bytes": 43172,
+      "sha256": "42e0dbc685522032bb57af3d35aad55ef23edab97a585d32dc760895042966f7"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_055.wav",
+      "size_bytes": 43118,
+      "sha256": "2ff9c762b13ab5b9bce3c03c00b22b4c2a2e54d55b95d9f8aa6b486a24780b1e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_056.wav",
+      "size_bytes": 42936,
+      "sha256": "dbec49f6cdf3df1b122b284e25fec0944180529893229175b54e2a4ef2e35af7"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_057.wav",
+      "size_bytes": 43004,
+      "sha256": "9a6380fc9342aa4e427c97691d4916a8d6d314d19aa1183f6e2ae3fc46c42fc0"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_058.wav",
+      "size_bytes": 43932,
+      "sha256": "1c20e6be007102814399e3bd1dd80461b4997c99ba1ad68c6c97de47e4155eaa"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_059.wav",
+      "size_bytes": 43032,
+      "sha256": "4a0b22628320cc199a2cc30fd4f371978db3978ff57966fd4e040202b8b96c8d"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_060.wav",
+      "size_bytes": 43246,
+      "sha256": "501ee3e7fbe4b088f3559787014ff79b72b51f3eb5ed9934cd4f7e8f981a4aec"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_061.wav",
+      "size_bytes": 42948,
+      "sha256": "a7340f3a5b51cd242d8c8efa47a315f4ea5551d3bc906590835ee131f053556a"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_062.wav",
+      "size_bytes": 43288,
+      "sha256": "7dfe3b10f6045cab297e05eab6531c2280b5a05a5d7c6ae8d44aea76ab0b835f"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_063.wav",
+      "size_bytes": 42926,
+      "sha256": "631b77a3abeeba5717fbc72f919a220a2453b0f18613e60440a8a607fb0da2f0"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_064.wav",
+      "size_bytes": 43040,
+      "sha256": "5d5cfed90bb310a7ebc350c7e06b3a5256d6d80e29b16dba45009ed11a035dbc"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_065.wav",
+      "size_bytes": 43018,
+      "sha256": "f3e2a40fcea7eb8f6a7c8012fe9c50a5a7b978419b974267de3ecda1de118a86"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_066.wav",
+      "size_bytes": 43016,
+      "sha256": "9a2375b3973d5089bda92079c0a54c98de8fad11cf45d07130d796818afceca3"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_067.wav",
+      "size_bytes": 42932,
+      "sha256": "663c0f4ad100e8d4ee7911243827568968932cc734b7e5638a1f6f2d16acbd3f"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_068.wav",
+      "size_bytes": 43444,
+      "sha256": "af0a6830ea40ad32b4f499f43f554a685e7a19eb56ce551c71d8054ce398c507"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_069.wav",
+      "size_bytes": 43030,
+      "sha256": "94e9aed3f1cf44f6b24933d97d61ff063c041c2873f67c89cd8b70fd79ac41be"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_070.wav",
+      "size_bytes": 43672,
+      "sha256": "885d4b2487cda0942ed62f36b1f78ba43cb48edc2162bf1858441567e1cc9287"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_071.wav",
+      "size_bytes": 43078,
+      "sha256": "e5d821ae4a89c4b5462aad1d60b43387d4ba3b84b851f9a35afd9ea8df04fb2e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_072.wav",
+      "size_bytes": 43106,
+      "sha256": "40bfa823c9c851f76518ff72450244ef578a5514450fc3e0bf6177816a9f8a69"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_073.wav",
+      "size_bytes": 42988,
+      "sha256": "f12715a4dd67b9b3fe6467004a340f4deef74b6f6567e1eb95bf3cf6f204630e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_074.wav",
+      "size_bytes": 43430,
+      "sha256": "d8dafd9ba39921e8d8e3c996b7d0b3b48c15b49ffdde07d9e08de57468db2d0f"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_075.wav",
+      "size_bytes": 42924,
+      "sha256": "8c7f14c16214e987c97362e0c2f6298ff94ee8eafa70cfac51b6f88c431bd067"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_076.wav",
+      "size_bytes": 43346,
+      "sha256": "e8afcb81c0143e823f02500363dde08c110fa5e7faf6e0e034c3f62afff19589"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_077.wav",
+      "size_bytes": 42940,
+      "sha256": "f24e1d2892698a403a0f3a1cf78008027f8bd5aac78beb52d6947bf280f9cd69"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_078.wav",
+      "size_bytes": 43260,
+      "sha256": "82e38b602730105b72261d053a73ec0a725fcca3180aaa5bc71357855abf769d"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_079.wav",
+      "size_bytes": 42974,
+      "sha256": "18efc026e21b756feba52ab56c7c7d0c3d4cf2f17181b31d1bfa2ab7855e0489"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_080.wav",
+      "size_bytes": 43276,
+      "sha256": "b35bfac6cde3bd104a2a0895d57d7ecb18f281d4d8482bd228a4e154dfefd853"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_081.wav",
+      "size_bytes": 42974,
+      "sha256": "5404488323b023eeb3f0a23699cf014a2f171354877616401a9934a6646d79f9"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_082.wav",
+      "size_bytes": 43180,
+      "sha256": "96d9c96cf211ce9781023ceff1409ac6cdaa4ed91e4e27cf94f1975eef9889fb"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_083.wav",
+      "size_bytes": 42940,
+      "sha256": "7776b84bcea0d94d41b7801bed704ee131dec92e76844a5edc1a71adc81aa31e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_084.wav",
+      "size_bytes": 43232,
+      "sha256": "b531f7cebd7c46db9b8afe551519d4166eadff6f3f50a416309115f3ab47269b"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_085.wav",
+      "size_bytes": 42944,
+      "sha256": "ac5d858cb50c1f5ef9296e92578b912b57310a0fc03cda02e74cd8a2f1d8a9b8"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_086.wav",
+      "size_bytes": 42956,
+      "sha256": "0467553e67b8619b10a3112721877cf035e9f96f1fab23d7aad2dde55ad66cc1"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_087.wav",
+      "size_bytes": 42830,
+      "sha256": "9599a70ae65c1b6e27ca8744940892cd9ea2eda27e8e8aaaf5d1cb64ad3bd545"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_088.wav",
+      "size_bytes": 43300,
+      "sha256": "5852bdb50d364c58cf33217344a4f80e6c49398541b96935bef23f0b1c8fb2a7"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_089.wav",
+      "size_bytes": 42974,
+      "sha256": "e3efd46364d8aecbb781eef9b84043c64ea3db89d07360819091ff376626f328"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_090.wav",
+      "size_bytes": 43444,
+      "sha256": "085773296f764860dd421b16a590ac40227aeb85de9b63ef76545b934f6d5638"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_091.wav",
+      "size_bytes": 43048,
+      "sha256": "5c50b648eed3014972575b50b4d066450518c186cf6aaeffbff5c7d3fd5b336e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_092.wav",
+      "size_bytes": 43912,
+      "sha256": "1de123d9b8c47eefcad27bb5a809cff0bf72331e8c2519999b8821e1eb590fd4"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_093.wav",
+      "size_bytes": 43008,
+      "sha256": "739c05051a1aca0745f7756e5801eddab34acb9bcc836fd07b23b38eba69c30c"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_094.wav",
+      "size_bytes": 43382,
+      "sha256": "5c5ce2988086dab59e26658e7746d6835ccf45f0804c4c8490aa335d936639b4"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_095.wav",
+      "size_bytes": 43014,
+      "sha256": "d662feff8ca2a3fa30ca86a04bc54363f616cb8b97f9353a5e55763db46b2125"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_096.wav",
+      "size_bytes": 42898,
+      "sha256": "f7ca54d59715cd11b138c3795183cab4f48f03e69dd69c600c9f0152b957309c"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_097.wav",
+      "size_bytes": 42934,
+      "sha256": "d1d65f69ff6bdb57c0fce33a3bdb02191bf1dae08a5967bbb3a884bd3bfffbf4"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_098.wav",
+      "size_bytes": 27916,
+      "sha256": "6aa7473d4f911be190caa156ba9e5b2b6603285a68d7b1498a3c43fcb3db00ca"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_099.wav",
+      "size_bytes": 27684,
+      "sha256": "f38eb61eb24e046c41860af68886c741ad13a5ef2671f77f973ba7e8fb0bf08e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_100.wav",
+      "size_bytes": 28454,
+      "sha256": "a12cab5bc9529d08d0818850d0655c69a96c2810995a8e3db3215d1c1236221e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_101.wav",
+      "size_bytes": 28724,
+      "sha256": "d8fe0aae9bb489b73fdfddb3de30f7373700a753eafabb0e7590b1eacef6f848"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_102.wav",
+      "size_bytes": 31058,
+      "sha256": "1ac7f492700af0a38a8c321a89e6b4015d5e192d32f34458d2649d837387fbd3"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_103.wav",
+      "size_bytes": 31304,
+      "sha256": "9d92bbf11f7a677fcd085fc445bc5db8319fea10d3f90e66bd2c671a161d05f2"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_104.wav",
+      "size_bytes": 39794,
+      "sha256": "12685c55d04e5e7e0f30a2828ccec6e5ffd0a76d5c1efa7700ef2aafd784dccc"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_105.wav",
+      "size_bytes": 37462,
+      "sha256": "f9dc8f74926742e4d6f4bad9f7e3b53a78169201ff145bbb8edc5b7925fec230"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_106.wav",
+      "size_bytes": 43546,
+      "sha256": "e9c72ff18b56c87dd4b10368d2052792d151a1fe4b315aa686324d5a45de6caf"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_107.wav",
+      "size_bytes": 46808,
+      "sha256": "709fb3fc50707f5460ac8385eef98452c45ab4efb68820d47a043d29f584f368"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_108.wav",
+      "size_bytes": 45572,
+      "sha256": "686e58e9dab860e2902cd799eb05c577efce0ed2845df8d21a8774d0a6a565a8"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_109.wav",
+      "size_bytes": 39636,
+      "sha256": "777cb82c4cf4de20451cf912e8e50678c73cae5fcd76350dacb71049349e7760"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_110.wav",
+      "size_bytes": 39612,
+      "sha256": "ef4d03622f9f969aa16bb29aa470a0b01ccc817e9446817141cbd7f96c509ca5"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_111.wav",
+      "size_bytes": 46698,
+      "sha256": "6b0a0439f5fa5cc7a5012f657cd22b71d41a8777b64fb0eed481099e5f3d75c3"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_112.wav",
+      "size_bytes": 46918,
+      "sha256": "8a9d93b27ad95bd6c901eb486487f538308da20ed96b0f7a96e7bcfcb38a1c27"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_113.wav",
+      "size_bytes": 46908,
+      "sha256": "11223d4296fec319b60cee1da07084bf7bab89153cbde8a23cb906858a410b1a"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_114.wav",
+      "size_bytes": 46930,
+      "sha256": "0cc0492f17fff3033a24092efe0b9198cc79303ff7352191ab11427b61bae2fa"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_115.wav",
+      "size_bytes": 47740,
+      "sha256": "88afa1952b8e8fcb68908bb883a1ce078df23a0a5ecbd7e5c7b04b2146e3ec8d"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_116.wav",
+      "size_bytes": 46926,
+      "sha256": "a6863de56ea7d04adb24e39a1ecd45ad2b04c442559d732f6e5c100a1c5e4708"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_117.wav",
+      "size_bytes": 47372,
+      "sha256": "8215db6758bc4ef4104fa8cd90fab775c4ce510a6d67eaa188e39b16bb444691"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_118.wav",
+      "size_bytes": 46690,
+      "sha256": "ad374ed2ec764c23e4328ec46b89749f4c6288f60e26bf85b179f42d96a6ea9f"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_119.wav",
+      "size_bytes": 47184,
+      "sha256": "c35cd567f94cb0996e311d6cd7642a5588ecff8e236f8ceec9cc9a0568026586"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_120.wav",
+      "size_bytes": 46932,
+      "sha256": "bf540f8ed0948ec5d8e7840ae39b83db5a4efa28eba60c109aa4bc5b6189315c"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_121.wav",
+      "size_bytes": 46928,
+      "sha256": "59ab26d68a8da9d1a83c217d76f155982b88b42e25c0ebef078887736c2ea97f"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_122.wav",
+      "size_bytes": 47046,
+      "sha256": "46671267b435da4792c6b7a213fb30367fa2b3244a11c7a4bda127e6d8ef741e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_123.wav",
+      "size_bytes": 32828,
+      "sha256": "bbd1b3408f07fe5db5a24aedd9af4c446798e79d1d754a53939247b58bf6ccc8"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_124.wav",
+      "size_bytes": 32278,
+      "sha256": "d5a025c8a0d1bf7d799c77472f7f2267bfda51c2fcd43846c3f4af31c1c7c50d"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_125.wav",
+      "size_bytes": 32862,
+      "sha256": "eb0fca956ea8cb0609298473952878270417cba21716080529e494ad335d7545"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_126.wav",
+      "size_bytes": 32932,
+      "sha256": "19784d5bf0ec170ae7da0f64ef0f8a707205348ccae0e91996f0a23bdfd2c4b1"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_127.wav",
+      "size_bytes": 33762,
+      "sha256": "5fae2d9b26e654f12723cf8962239949266a74fca89cb37867ffd2b25b12a472"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_128.wav",
+      "size_bytes": 32254,
+      "sha256": "c08d05f13b00c48e6a983b7efe121f7125fadc489c7fce9d850d119c5698aafe"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_129.wav",
+      "size_bytes": 32898,
+      "sha256": "c621f49676ba3c7e4c2bfb7647dc0c40228656d16779635e68416eb84d77558b"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_130.wav",
+      "size_bytes": 34416,
+      "sha256": "2997886615879a4432bc03f805338a79f823ecd694d34a5ac541ae7ec69faf3f"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_131.wav",
+      "size_bytes": 32526,
+      "sha256": "22230b89b7b70257b18fbf2e4308b62695ae41bfc9331f70717c39f0b06ca7d8"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_132.wav",
+      "size_bytes": 32610,
+      "sha256": "7e0d847a5d94a70810dc485104df9f78a728ddc4d69cb166b09544dfb754d8b5"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_133.wav",
+      "size_bytes": 32654,
+      "sha256": "2521c067433e531f85fa15fb9fc12db990dcefd20c89dfb5a9ada9868f8bac52"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_134.wav",
+      "size_bytes": 31402,
+      "sha256": "04a80a00c11e8943f4ebf91687c2eceea39855a3c748b38cee79ae1ce08a752b"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_135.wav",
+      "size_bytes": 35270,
+      "sha256": "ea3bcc1ec58a9ab3276f1462597f90498f31324903737d317ac7aeb8c6c4619e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_136.wav",
+      "size_bytes": 33152,
+      "sha256": "dd07b65f3f2b802758b1297861d6fa4e81e96ed30d6b8c7127264abc2d864ca1"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_137.wav",
+      "size_bytes": 29728,
+      "sha256": "4bcd367205857a242cf2c79b09e0748d6cd6a6a0c4e3d7dfa4d3e5d1cfc8f967"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_138.wav",
+      "size_bytes": 29734,
+      "sha256": "f88edb9137c58083154ad6bbd30d90ed51bb6057ea1f672b6f9a110dc6a2331b"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_139.wav",
+      "size_bytes": 33032,
+      "sha256": "b027a7c6f7a161beae209655dddb71a7b59e39538f06f85c79cffa0ba7a3f1cf"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_140.wav",
+      "size_bytes": 32214,
+      "sha256": "381bda5cb159d6223e578ab1f69afc7ced7b5bfce406b7b1321d8d352973837a"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_141.wav",
+      "size_bytes": 33564,
+      "sha256": "d82d02ad02a5e05f88f74b1edcd8af5523d2eac94dc1a27e0c1544a9b0717a57"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_142.wav",
+      "size_bytes": 33636,
+      "sha256": "6f7d13272b8777a27d99f67ef77868b0299fa9fc6c7bba566e38c5ee0f65d1ee"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_143.wav",
+      "size_bytes": 33094,
+      "sha256": "b9622b49ab9beaea5fbfa2e0bf41ce2aa247e4337a8822968c23c092dbef6fee"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_144.wav",
+      "size_bytes": 32226,
+      "sha256": "d24453586bbc7bc60222faa88c2d9c482b332ef37a0cd5ba1a6cd4e25645918e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_145.wav",
+      "size_bytes": 34654,
+      "sha256": "eb4e6cc2240ad5a72b14766745ab7c1889777b7ae8acfa26efe8794f914698e9"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_146.wav",
+      "size_bytes": 32766,
+      "sha256": "ef9d1626c681fcd89c60eab88821e8ea59899aa98fe2491c69f23a5e0e9e2a78"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_147.wav",
+      "size_bytes": 32438,
+      "sha256": "0cc1aa025115d3ddd05b3858986a75a9e85213e5428775cba09ce880e3e9adcb"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_148.wav",
+      "size_bytes": 32610,
+      "sha256": "882fc59a7967066c56b190687933d5cd54649656636dca83361376f902e93f2a"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_149.wav",
+      "size_bytes": 31896,
+      "sha256": "6701b81cc2854491487e8f909f1e5cd045ebfb983163ecb370a8376c7d75e501"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_150.wav",
+      "size_bytes": 33246,
+      "sha256": "eaf6ab8e26e15d82078128a876450eea3e00233ce50db5c1291c36aec52b36ae"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_151.wav",
+      "size_bytes": 33330,
+      "sha256": "1f57d4975b2560084bf3f997d0b644ddc47900d4a5f14dc4d2fc8cd7449f370d"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_152.wav",
+      "size_bytes": 31888,
+      "sha256": "af44e212db67b3549754b7f001af463ad30edf24aab74a78908b8888d20d799e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_153.wav",
+      "size_bytes": 33890,
+      "sha256": "7176e72df443e8e6572dfdf8637ab31da3df75d39020476f6a153a9a813b331c"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_154.wav",
+      "size_bytes": 32326,
+      "sha256": "37e8dc311d2ea1d8b88ed067518f213d9c7f4e4c0297665c69d5ee7a219596b4"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_155.wav",
+      "size_bytes": 31308,
+      "sha256": "aecef63a33bf000e93a8a5d7c9a946e7fafc8a6a9792e00ed0dc5a6314fac61d"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_156.wav",
+      "size_bytes": 32772,
+      "sha256": "c321f69cc9a523770fa2807df455070f1ac3e0a128f785f3619b151e3da4e1a0"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_157.wav",
+      "size_bytes": 34264,
+      "sha256": "5648dd6b35586762d87f09b487695077935d3fda44f0bd96c0452ceef7bef0b1"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_158.wav",
+      "size_bytes": 34838,
+      "sha256": "e6d402c826316e7872646e4f25bd589db2a5b0c7631c85737228ba2e0a5a132f"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_159.wav",
+      "size_bytes": 32548,
+      "sha256": "2a04948592fdd4b3de9c2f9bc6a1a13181677c4ec824c2fd45c6b3bbf2a95149"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_160.wav",
+      "size_bytes": 33002,
+      "sha256": "174eb2adb7110f25fd091a552de45b50b66b93f5f2547d96072699cc15e7f57a"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_161.wav",
+      "size_bytes": 33380,
+      "sha256": "17c76814901da76596172a7e981d69ca422f651f065d125212ed1cf094993c81"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_162.wav",
+      "size_bytes": 32752,
+      "sha256": "c0a8024d14d6f71fadbd8e8c7e6d3554331cca8343c541864f55f244ca07a6d9"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_163.wav",
+      "size_bytes": 32704,
+      "sha256": "d4d2a1351d9e3f267e0cfd646f0cc8351377db2b9518c2cba16d9e7e5d892f5f"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_164.wav",
+      "size_bytes": 33014,
+      "sha256": "d08c431a48d5ad3d8f027b1f6ecfe6e40d8a8ea0d7289dac98a29e739444b5ce"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_165.wav",
+      "size_bytes": 33656,
+      "sha256": "78957450bedf0fe6278ad2aa72d4fcfdc5a7e616be52b92902da74dc79e7954d"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_166.wav",
+      "size_bytes": 33090,
+      "sha256": "ba97ac51c772161f13ce360778cc3a7ed8d7a0a365ef0b14a0c3f5cd95ab8e85"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_167.wav",
+      "size_bytes": 31952,
+      "sha256": "dfc05476c3090dd109d39702d0131d203b9dc63d829a41437e3adab80ef8f82f"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_168.wav",
+      "size_bytes": 34554,
+      "sha256": "9810662ec538dabd9a4496fdc18a503998031b620cf18989dd78885c5b46550c"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_169.wav",
+      "size_bytes": 32606,
+      "sha256": "d9c82fcfae333aeedc4355ae9abb7439073f667bdc08f7ec5d6ad1ee20545bdb"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_170.wav",
+      "size_bytes": 32318,
+      "sha256": "cf36b76cc2fc13cd48c6b38c3b34bb09fd6f8c97aa6fac1e107a51b1f1326ef5"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_171.wav",
+      "size_bytes": 32950,
+      "sha256": "6c2e79c8c950d78c44efe7872a28414eccc15512add7b353a4e680c7f69fc1ac"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_172.wav",
+      "size_bytes": 31636,
+      "sha256": "741992a3b86964864fa2c9e54a96e125d9a1a8d33c9499723399d8a2adf8d1d1"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_173.wav",
+      "size_bytes": 35168,
+      "sha256": "210f9805e834af374753548ce6de998d0737ea632fe30c575d07a26818a25b62"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_174.wav",
+      "size_bytes": 32978,
+      "sha256": "d498840f626ee24539a6027dbeeeb793ff8dc1a78e06fa36a54c3909f06f4554"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_175.wav",
+      "size_bytes": 46682,
+      "sha256": "6a943b115bb5460fd021ec920a49bae671baeb0c38700aa1447213adc75ed69a"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_176.wav",
+      "size_bytes": 38246,
+      "sha256": "24e8c43442dff4450dbd65c9396c620585e336773b32aaf0df10d7c35f17a429"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_177.wav",
+      "size_bytes": 40822,
+      "sha256": "71d6208a768a825f4c5dfb147542e926a137e2b6c33ae659318c68d6236b5e5e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_178.wav",
+      "size_bytes": 40228,
+      "sha256": "a8b433c0eb22ca1fd472b9893dfff66964254adfad4c63421f6fe4b8c7701e5e"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_179.wav",
+      "size_bytes": 40260,
+      "sha256": "27c25c87ac98837dbf34f1fa9a8c3aa19268401741cd7f167973254c399dfdc7"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_180.wav",
+      "size_bytes": 40284,
+      "sha256": "ee9fe44e7aaefbb948bb1f0eaf3800e6c900809eaad2f7677aface9bd73a1eb0"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_181.wav",
+      "size_bytes": 40636,
+      "sha256": "d264afc011fd3901c9e4acdaf1988d0bc690ac0fd681b40a8a663ae69921ee2c"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_182.wav",
+      "size_bytes": 40168,
+      "sha256": "9486bdaeb882757bd458d1dfb821cda3e6e307f8817837c1255e65878be4a535"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_183.wav",
+      "size_bytes": 39540,
+      "sha256": "1197f1b0db6eb7e24185e9552284ca3c39b20389c51dc342ea7700ff694ab7ee"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_184.wav",
+      "size_bytes": 39480,
+      "sha256": "e372df649de294de97d20a4f755bd5ac91526eb13e3fb0af816024d066a7339a"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_185.wav",
+      "size_bytes": 46700,
+      "sha256": "ce58f8d542677f9b0d92ed238495ddb4e6abb9fac6d11bd9a0379a5f4fb7c3b4"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_186.wav",
+      "size_bytes": 38254,
+      "sha256": "b7a5b0b23a55a7680e11abbb59041f63f0f84c2a4b54f7116ff5521c356603c0"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_187.wav",
+      "size_bytes": 46602,
+      "sha256": "aa9c51831aa4d46d85f66d63ec3f634b561bc4f0e0c736dd7a4fb548dd3c4cbb"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_188.wav",
+      "size_bytes": 38238,
+      "sha256": "624f0ff740091f31f24c2cd30c71a5eff95f7132f57df5a3b39610c30fdd1343"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_189.wav",
+      "size_bytes": 42768,
+      "sha256": "5d80d8957f2716ab0a5b2b855978d70fb5e823f85e58a07fba07a67231bc628b"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_190.wav",
+      "size_bytes": 42768,
+      "sha256": "52703ab62df317a33dbd5c30b79fee469571b385e9f0cce8a78796a0ab03af4c"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_191.wav",
+      "size_bytes": 27666,
+      "sha256": "d6caff4a3a29c6f1a2562df854554cdde3bfdd193f47afc78c2a5aaafc8ca40c"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_192.wav",
+      "size_bytes": 28262,
+      "sha256": "46427d30bd8583a12ec3f6a893817894f429bcb0b572775e2066675166734111"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_193.wav",
+      "size_bytes": 28696,
+      "sha256": "e3c097d57688be254585cca7858443b84fcc77057c7f96ca01c07fa1075bde44"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_194.wav",
+      "size_bytes": 30098,
+      "sha256": "208189df60c8bc9c02698caaa321384a0615d6300d6537aada65d8913ba617e3"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_195.wav",
+      "size_bytes": 31320,
+      "sha256": "75f66f897b2bb017955fabdf96ef92d8dbdd2c4b3db9ba328ded1cd30c72d168"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_196.wav",
+      "size_bytes": 32500,
+      "sha256": "e3a57c383f78f51163751a9797ab1b874a6a09b6a0e98b5488a39b1d015e6a50"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_197.wav",
+      "size_bytes": 57124,
+      "sha256": "875aeab6f3038ab5ae626d1e06178e4ffc8a257761475218e3b37465f922768c"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_198.wav",
+      "size_bytes": 57326,
+      "sha256": "0204c7960fd7dcb4f375de3831ccfbd248889b43dea5a82399cdd541ce645aa7"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_199.wav",
+      "size_bytes": 40622,
+      "sha256": "b99bf5210cbd0b3c4acb456a4cec60ea6209f86c84c6baa941ea67b370dba11d"
+    },
+    {
+      "path": "data/extracted/MVP_New_3주기/New_MVP_200.wav",
+      "size_bytes": 40884,
+      "sha256": "2a38d0686550172db1ea505554f0f397760e3c42a27657dffe5b7bf17fb9de2e"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_001.wav",
+      "size_bytes": 33718,
+      "sha256": "573347424ed24012db8d9336394227a1eef53432f6204f11a2d11daa3c1294a2"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_002.wav",
+      "size_bytes": 33956,
+      "sha256": "68c46dfc7b1fa6f1d2e6481c5eee6ff0db9bb4ddc87aacedeb439a40b8c507d0"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_003.wav",
+      "size_bytes": 33910,
+      "sha256": "7675e6056062f1dc0acc4948791164877b5a019fc7ae431a2ce94eaafceebfd1"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_004.wav",
+      "size_bytes": 33436,
+      "sha256": "fdb20c8a8d8c5d92a338dcbb066457e05a64ae6654f2718bf9944d192df14832"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_005.wav",
+      "size_bytes": 33970,
+      "sha256": "922f31a4063a3734eb7a2555ae3d9ce507d7d7d009ff1bcf199e473865c6f0ce"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_006.wav",
+      "size_bytes": 33494,
+      "sha256": "b1df194bc8bd21a2e3a4e106ba357bda38442d320f4bd03a988179ea4d67bd5a"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_007.wav",
+      "size_bytes": 33674,
+      "sha256": "88d089e3cf65c26c8c42c2e570b2cbe2cd400eb31339dfb10393390de94aca20"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_008.wav",
+      "size_bytes": 33792,
+      "sha256": "9991006c2b803a2d9f1ed6a3520b9a7edc23b654d350260ea2fa3e797d41c29d"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_009.wav",
+      "size_bytes": 33652,
+      "sha256": "fb9880bbce9e5f4dc0636c39597b152cfd630e1dc0c63e410b9f46890731f8ed"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_010.wav",
+      "size_bytes": 33532,
+      "sha256": "6de4833f11bf1fb78a7ffed470ce55f4eb0b6df89d4d9d49e3b790420643c6db"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_011.wav",
+      "size_bytes": 33812,
+      "sha256": "98a9cf1144c890355b95dc868f5ce76eeec92273cfd0729416fe52e4e9925513"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_012.wav",
+      "size_bytes": 33574,
+      "sha256": "6012e9c1dac3b0e4f1d0baa6bee46d062a6de12986c0ca641cde244debeafb22"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_013.wav",
+      "size_bytes": 33888,
+      "sha256": "f76c988d9f71aed989c2ac8f8544b38ae7d5c5a6dba087a5464ea5e07e1ff12b"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_014.wav",
+      "size_bytes": 33532,
+      "sha256": "696dee9f20e114bf756aa49080f0e9e51493c3d72f006cd1ae81a6ad2829fc18"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_015.wav",
+      "size_bytes": 33532,
+      "sha256": "c5f18971a4f719f16c06a83e7c18abb033162c2591232217f69381bccbeea794"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_016.wav",
+      "size_bytes": 33416,
+      "sha256": "cdb97438f025127d2d9af3553ed7a28784b0291233b28611f21a897fffba1576"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_017.wav",
+      "size_bytes": 33062,
+      "sha256": "a64c612636508b87ff696308df9d92a9a325f9b4cb2e37b3ad9ca919aa886111"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_018.wav",
+      "size_bytes": 33654,
+      "sha256": "e31cc17c90ebec2e3c6536aaaafd65b70afa6769aa155259b6916e349bf28b7d"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_019.wav",
+      "size_bytes": 33512,
+      "sha256": "29b3cc54203ef4900d0b8d372d9f4b54f3ef4b0fa1b40cc434884474bcc9b2a0"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_020.wav",
+      "size_bytes": 33276,
+      "sha256": "9c4754d399a49dfb8d60570064d5263547aa270f8ac0faa7c07dc6371b60cee0"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_021.wav",
+      "size_bytes": 33812,
+      "sha256": "1a013283de3260eb5d4c7f42ff06692a1a7bdd73a1617dfb05a60ef54fa4444d"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_022.wav",
+      "size_bytes": 33450,
+      "sha256": "ff724a9126f992a9537faf4d06429780870be94dcaddbcaa8a19664394e879a2"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_023.wav",
+      "size_bytes": 33910,
+      "sha256": "9f3aaa9dcd0ad3e39683f3ff510660ccfa47d1cf4c22e8457b9a6e2aa3229dfc"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_024.wav",
+      "size_bytes": 33792,
+      "sha256": "a79b7efe41a799537b51b31bfd2dc14a30ea59be7c5572922697f216f34ae34d"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_025.wav",
+      "size_bytes": 33692,
+      "sha256": "a12e8fab6004450f00fad183974ae3dc258cf7881faf7d91e8b9cb0a6885fe73"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_026.wav",
+      "size_bytes": 33812,
+      "sha256": "6f31b8d6916b290d01244949a481f46bf2d264f1b7aa24adebef9b56ff6a9068"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_027.wav",
+      "size_bytes": 33910,
+      "sha256": "6ed439a74aae5ea8a77a028d53255d284b7e2326b939d3a9bf865d49d044b99f"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_028.wav",
+      "size_bytes": 33436,
+      "sha256": "2c88651a70f62046e3080c2f53eb66e85c2e23d86a7ae551bd964ade34b65670"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_029.wav",
+      "size_bytes": 33692,
+      "sha256": "ae7bf9110f11e81330789b24c0efad9a3fa12c688d080e93a579fafcdae5dfb8"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_030.wav",
+      "size_bytes": 33812,
+      "sha256": "8229014c5f8d66c426341b1b85ba52c729912c974fcd758a11a1f95cbb415d17"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_031.wav",
+      "size_bytes": 33616,
+      "sha256": "4ea9c8a8412c2512f324bd1e1d387e9e18c9de90ee6676f91c59f0d13f6e7243"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_032.wav",
+      "size_bytes": 33382,
+      "sha256": "6fbcd5ef092aa1fc3c871eb5ff81e827cbdedca7af01d97097cde39441010904"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_033.wav",
+      "size_bytes": 33812,
+      "sha256": "547e4b9f6cd5af0955506ae0e539395b901df4c29e152f713e22850176a93fd9"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_034.wav",
+      "size_bytes": 34292,
+      "sha256": "56de8f0cd7045d14865cdb80047e201c19167a5a2fb84f9e26128babfc33673f"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_035.wav",
+      "size_bytes": 33512,
+      "sha256": "e3b247fcb3a75ad03fb1b16c5f27f40ec0aadbafcded1580a94b541252ac0eac"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_036.wav",
+      "size_bytes": 33394,
+      "sha256": "d9950b3fbf43bfc3fdb8e8c50b8fde41568ee58fb88126fdf0ef9065dca462a8"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_037.wav",
+      "size_bytes": 48160,
+      "sha256": "3b27ef9a0b3bf8b2184e704cdabf2631c840602e59605d8286c6f76529caf696"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_038.wav",
+      "size_bytes": 47650,
+      "sha256": "d9d02a8f1716448fbb496b18d354c39718753355bb37d777e2e5d59f36c71edf"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_039.wav",
+      "size_bytes": 47382,
+      "sha256": "9ee4560f7fb160e43920ac4fe6651f9a5be35b79868470c0ac4f762b166de080"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_040.wav",
+      "size_bytes": 45580,
+      "sha256": "38e28ef6c0d079e0c5fbfdf6f4c42f9836200987be7d5a86d7fa89506908e370"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_041.wav",
+      "size_bytes": 41520,
+      "sha256": "0cf09cba196a88bcd9964e7d424053f711a42840d6d6e6a9a78c5823fe34022e"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_042.wav",
+      "size_bytes": 41228,
+      "sha256": "9d1e664f39272ff3dc56b1de59a65bf2d07b1fdc5598c25268ef7ac81e10532b"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_043.wav",
+      "size_bytes": 42536,
+      "sha256": "a5603a5ff1ddca7757941e40e56d6b26ec861b032a8cb825f3aa3b3595a0db5d"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_044.wav",
+      "size_bytes": 41060,
+      "sha256": "0fd7285d873df92edef80a818803d75313ad397b2c2c4bf4d2d6a658d64e0511"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_045.wav",
+      "size_bytes": 42810,
+      "sha256": "154c886263ba91d2666fe1686d06182371ec6749f4944bf8a32262311cc6a064"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_046.wav",
+      "size_bytes": 43110,
+      "sha256": "e358a70ec97a6d471bbbf6cf88934c6de91bc2f6c1b38ba3888ce54b946e4271"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_047.wav",
+      "size_bytes": 41734,
+      "sha256": "904251886dd7218781f894a600c8224959a25e398d3a63fe66da3797840e483e"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_048.wav",
+      "size_bytes": 42326,
+      "sha256": "12fa65844b88a1306408ec54574a029f075dc33a834f2e3d440e03bbc1de65c5"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_049.wav",
+      "size_bytes": 41684,
+      "sha256": "3e36c0f66ddab407564cf08594d51e3002f63f94620236b5cf59a99f805baa6e"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_050.wav",
+      "size_bytes": 41246,
+      "sha256": "d2024369c8a9dc140f79b6cc611c57bd55a8b1c33070b14f637dfd793b8b96a7"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_051.wav",
+      "size_bytes": 43056,
+      "sha256": "543498292567119f8f94d4072fe79e8571af9cdb1342562782024aae5512a362"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_052.wav",
+      "size_bytes": 41408,
+      "sha256": "e91015ca8d3c86436f4564956c577f0f55ae08ee45b663ecbb690eee788ea138"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_053.wav",
+      "size_bytes": 41946,
+      "sha256": "e63f0d14d10c03f63ff09982092dd4443af2af35df4bb0798a321c22b2738011"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_054.wav",
+      "size_bytes": 42096,
+      "sha256": "da7e32f95b802297a74c8ba4772f7e6ae122f7aa5a8b32da0b67e78d10b9d139"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_055.wav",
+      "size_bytes": 41538,
+      "sha256": "4b4f8b0a5430825623db79500a7d7eec042d87cf560a2ceb9eb6809b84120932"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_056.wav",
+      "size_bytes": 41392,
+      "sha256": "f08a119a1bbb45d7465a6151a3abb7b639cf2f15fa89804d268bfe9a38f2e5a7"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_057.wav",
+      "size_bytes": 42920,
+      "sha256": "9153bfd7b770d878c08aa660367d7293b2c0b7148a2f76e1586ff7a271700fa1"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_058.wav",
+      "size_bytes": 41140,
+      "sha256": "4569de1d7e0b85488b7a4b7840a415b8b6cd40fca01303f6bfd7c363ffe2c450"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_059.wav",
+      "size_bytes": 42906,
+      "sha256": "576631d05b212850b90369d32ba2283d95ca174aba4ffbb2e0fd52cad6c04b7c"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_060.wav",
+      "size_bytes": 42756,
+      "sha256": "87b4e6dd1b7f651bff946193e9704d59814fd4186c86dc1e339a7863b2cdf754"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_061.wav",
+      "size_bytes": 41586,
+      "sha256": "1a90285ad3a0147e9900d27d2f4873fd2c630728de9e7d666ad69218a1bd6b2f"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_062.wav",
+      "size_bytes": 42326,
+      "sha256": "8804348fbccdce9314ce950210aba17aaa402c6f99ac4d1fd57145c379f80497"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_063.wav",
+      "size_bytes": 41670,
+      "sha256": "9ed672918e5df3ce0597efd4ac8bcbfdf226f1acadeb192681aa34e4bf9fda76"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_064.wav",
+      "size_bytes": 41374,
+      "sha256": "125d26c23ddac4899a0ed917791d496e94c2cba0e2e8c0ffafbb3c63f41be78b"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_065.wav",
+      "size_bytes": 43068,
+      "sha256": "f617ae5769e6453eee0636176406e34c9070256eb969bbca1722d8200f91bdb4"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_066.wav",
+      "size_bytes": 41140,
+      "sha256": "c1b827e45d330b9fcefeebc7c80fbef55f1b3ae91615fe3b909d5ce52dfe804f"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_067.wav",
+      "size_bytes": 41666,
+      "sha256": "620433cd86fcd38729cc9f0dd54a468137ff1752d1bf247f53f204aae749c8a6"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_068.wav",
+      "size_bytes": 39504,
+      "sha256": "0eca423d383f08cdb74f137764a71b151c5d16409be985029bcd1781e3eafadc"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_069.wav",
+      "size_bytes": 40690,
+      "sha256": "ab798bd0d81a18b1d1fcbb70b14dad4befa30d9c3fed5a6a710405ed3324e4d2"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_070.wav",
+      "size_bytes": 40980,
+      "sha256": "b848f767e574ca49ffdda4414f3436abfe01624d7493680db630a5a0b6c48148"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_071.wav",
+      "size_bytes": 41378,
+      "sha256": "a5a3f5c5060675ca591230f791de189922ee0ce43d27047f18962fcfedb20425"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_072.wav",
+      "size_bytes": 40656,
+      "sha256": "0c6696a5a32724c6dc02461bc4089bfd7706aea6c8d4af95690fa45718573a19"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_073.wav",
+      "size_bytes": 41182,
+      "sha256": "34ab2bf6442ae3a3f860ca2d30fac56b8d64bb8efbb5fae7b8e52edbcab3d210"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_074.wav",
+      "size_bytes": 40750,
+      "sha256": "7b1311dc0a8aa0cd4c443bdf25b15592652427640e2f9d0712b1c2dfa545d723"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_075.wav",
+      "size_bytes": 41090,
+      "sha256": "df95a79335e6e9f49538cfa92b8b95f815e4afc723c20897950e0aa5b53106ea"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_076.wav",
+      "size_bytes": 40512,
+      "sha256": "5bfa4a0a02f1f05c0c42adfecede4111a249b973fd0a3d7cdb215e3c4f4ab0b3"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_077.wav",
+      "size_bytes": 40894,
+      "sha256": "70de55e651570517610df2851ea1e3a33fe80ae15ae4e277da8d2899e3dfec27"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_078.wav",
+      "size_bytes": 40462,
+      "sha256": "52cbab76dd68e9c15f16fc773ce3b0f51288a423aaa6a8ce303d9e169b18b0f5"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_079.wav",
+      "size_bytes": 41036,
+      "sha256": "098a13a96b8b988c2baf81423a21edc9b0ada0777735b0c627d2a7578bac5459"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_080.wav",
+      "size_bytes": 40606,
+      "sha256": "1e8f3568148df66d16465adb58ba2d3bae7efc366918519edb8b387c336cd6af"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_081.wav",
+      "size_bytes": 41340,
+      "sha256": "b6a95e112d7c8e7f97e2ed11206a6ea54c3fc3507be7eef975ac477d19ee6c70"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_082.wav",
+      "size_bytes": 41194,
+      "sha256": "3300b124e9a47e291c36597d54e3f27cd9ae4cbb85a3affdaff1a74a80bd45fb"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_083.wav",
+      "size_bytes": 41380,
+      "sha256": "2db8b313ff9bfa6875e59ce65fa69fb6e14a1ea8d765dcc4c9a70d7651ea8df0"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_084.wav",
+      "size_bytes": 39500,
+      "sha256": "8f3789e17413c0ab6bb023df85a81d2c6f8ef5dcbd02606d862dac7975270936"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_085.wav",
+      "size_bytes": 41092,
+      "sha256": "0aef43cced0306657fa77120517049c562e0412d57885a7d1642b148169aedaf"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_086.wav",
+      "size_bytes": 41092,
+      "sha256": "a9994ab72ee42fe7a21faaffc53a61507fd1157c4b05afbac3deab1e275fb35f"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_087.wav",
+      "size_bytes": 40892,
+      "sha256": "ccd27aeb13413b57d625170e85a7ca630eaae07bf6a7978778ea9f94beb1be0b"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_088.wav",
+      "size_bytes": 40462,
+      "sha256": "85b3dd2bf0c9893d9ad8a5ef56cbd40fa4da38695770d51120dc5970f896890c"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_089.wav",
+      "size_bytes": 41288,
+      "sha256": "e68eaca5e80c2f31580aa2ef6a2157195b74fd7eff9c5f5b19120f2e8833b8e2"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_090.wav",
+      "size_bytes": 41144,
+      "sha256": "ac26f6fde7b09f531b6a1cba2e0d3d82bf0cdffd6a229dcb814041948e346afb"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_091.wav",
+      "size_bytes": 41142,
+      "sha256": "dc48652f3bf1132b6046403a36ec6b1f3fc153a48c85098518021fc7f6ac32d8"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_092.wav",
+      "size_bytes": 40852,
+      "sha256": "88541916f140e0af2bc1ed1f50e6d6035ee345c894bbdc68566de818a6fe8b65"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_093.wav",
+      "size_bytes": 41236,
+      "sha256": "066f573a4d8137aae7d0687693f27b637b1dd97f4d0cad956791b257b7c39ae5"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_094.wav",
+      "size_bytes": 40802,
+      "sha256": "738ddfef776f286eb37c2e694117887c47db56ef04112a54053d01044355b483"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_095.wav",
+      "size_bytes": 40892,
+      "sha256": "537d38b6ff2fe07ee7cb493cd45e691133b380716d71fd1707c5541d0d2910b8"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_096.wav",
+      "size_bytes": 40462,
+      "sha256": "421ffb26dc4fb2488d0a67788d142f829592e9b1e377a64d0aa978f8c1ff53f1"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_097.wav",
+      "size_bytes": 40974,
+      "sha256": "ac5bdfba2fda7fe0070de5909edb1088f8f014fb24f457ca696d90d6dfd3013e"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_098.wav",
+      "size_bytes": 40516,
+      "sha256": "67d9fc5886973a056edb36e209b5bd883631ecd0a4b4c3945b294329965b804d"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_099.wav",
+      "size_bytes": 41770,
+      "sha256": "2346727b2a0b8d81f9f870510305bd037263b04b8dd0550b4e33073eddb507cb"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_100.wav",
+      "size_bytes": 42072,
+      "sha256": "7167b35eda09f6eb4e1609f1265abdda76698c3ce0a8987311b0f296e540898a"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_101.wav",
+      "size_bytes": 42084,
+      "sha256": "1b9579ddede37935555af193cdcab19a8ffc65148eac65bec839a039d5b6edb2"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_102.wav",
+      "size_bytes": 41352,
+      "sha256": "00c7ae48459fd2f059c58defbc881adbc7840cf656e1ec59a7aa032a3f560d1f"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_103.wav",
+      "size_bytes": 43058,
+      "sha256": "cf4655b645f467191e8eeeea2a4cd1b395fbe36580215e3569cdfed3e5f71e26"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_104.wav",
+      "size_bytes": 41708,
+      "sha256": "b70e93b0e2202f4bcdbc2d791463b6f1c4d56e33e8905965d81102ccee9f6005"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_105.wav",
+      "size_bytes": 42126,
+      "sha256": "02908548561269cbadb4b2074afee71206cbe67c07bdd4c34ae6228359cc355c"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_106.wav",
+      "size_bytes": 42126,
+      "sha256": "5b84f225ec75f6344da6b3f5ccdd6da50c9c54eb04f9dffe47f6cf76c3ea2584"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_107.wav",
+      "size_bytes": 41558,
+      "sha256": "21715a02b30dac4616b2629dd9ada2826731d7d7a54ad17f11d0e3819062fefc"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_108.wav",
+      "size_bytes": 40406,
+      "sha256": "06874334ea366bd4c7f795ea6ca68721700a54c88d961bf1ade8a861ca6c0a56"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_109.wav",
+      "size_bytes": 42730,
+      "sha256": "67431a71a8453dc02a259f5fa3acab7e2179127295be20089443028d83d68f51"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_110.wav",
+      "size_bytes": 41382,
+      "sha256": "f4cd387ef3ebd2b3ab8a401e13302230c4b0cd348fec02095bdf6dfd1114b2a5"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_111.wav",
+      "size_bytes": 42646,
+      "sha256": "45416379b66775e5e199aaf70d0a94e2141d4129a09c865e9a56167f271bf4ea"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_112.wav",
+      "size_bytes": 41036,
+      "sha256": "80d97a206c79a0243102afb96d6695588278723d28caa5a3c3663dbdbb54e874"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_113.wav",
+      "size_bytes": 42034,
+      "sha256": "0ad5212343bde1b6015a461724167d83fe56179aa75d30e0a92994955e07b583"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_114.wav",
+      "size_bytes": 41590,
+      "sha256": "3fad4162e5c97fc47d3f13f8b65d0042eac9c2b4077328fc972914ea782fd5bf"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_115.wav",
+      "size_bytes": 41296,
+      "sha256": "c201b09ad39493a8157e746bb63e24b0ccb5530ef899e52ce1dddf1ab7368eba"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_116.wav",
+      "size_bytes": 41592,
+      "sha256": "70b97dfd6aedaff990ed85786f9d68114773a396a09955dcda3b168cf3c60cf0"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_117.wav",
+      "size_bytes": 42572,
+      "sha256": "a25b32f65ba0b0c62a55214a5b9c0252841bf5951bcfbeb09d2d9ee7a4687d2d"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_118.wav",
+      "size_bytes": 40792,
+      "sha256": "205c07a0491678ec442f8bebf81863a34aceccc40eb553334f8727f39dde203c"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_119.wav",
+      "size_bytes": 41770,
+      "sha256": "63e5d27dcb4dfa93e9ed8717c94d68956ae4fba5166b9dea4f4714c83274d22e"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_120.wav",
+      "size_bytes": 42364,
+      "sha256": "0f3a182442aa656f84f9af8c60e31a438571f6ab42ee9097710c9bb578cf80bb"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_121.wav",
+      "size_bytes": 41454,
+      "sha256": "573f3c201d9d039c28e58d838ecbcb30af8ee3dc19544390ba703b50e5b4e61b"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_122.wav",
+      "size_bytes": 40732,
+      "sha256": "45ab9a5b53a053d2f31ceb4f83ce86b7180764410adedc305ad679e354c60874"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_123.wav",
+      "size_bytes": 42962,
+      "sha256": "9301a2cd976ce2bca53ee4b46256bbed356c94699bf5693a880ccfd98809e66f"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_124.wav",
+      "size_bytes": 41174,
+      "sha256": "3cfb8c5b5a5b7170197692b2963023edb4a6fc4828f15853edfcb52b39dbe7f5"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_125.wav",
+      "size_bytes": 40066,
+      "sha256": "bcf71b30318ec2cda62c4632f6f48e3da50229172bfafb39fa4c122a5fd2f234"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_126.wav",
+      "size_bytes": 38680,
+      "sha256": "43c45313affa1b9bb29c3826c1ab0d8fdeaba42cc9ed1e018e18298f9326cb6f"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_127.wav",
+      "size_bytes": 37728,
+      "sha256": "a00380ee5b6f394be05468d186cbf03538a004e60f4509ab4173f3fa1659ddae"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_128.wav",
+      "size_bytes": 38880,
+      "sha256": "ce6f17528d975b720efa06e5e2f6caaf730e8dd5e31e1cb7883cc539c7a8228d"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_129.wav",
+      "size_bytes": 37668,
+      "sha256": "f281fdea3d8192e3fa3023ad78d34afba57857e910b99a1404cda1bbccfa4479"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_130.wav",
+      "size_bytes": 38470,
+      "sha256": "9d9e7e329a443ccb4e2e31385531357760c2259e2793b1cf9e78b99046c55994"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_131.wav",
+      "size_bytes": 37920,
+      "sha256": "707fa0c9713577fb9979949b792739117271ed5f76aca29f92706d22e10e88ef"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_132.wav",
+      "size_bytes": 38546,
+      "sha256": "571cdf94f6c0c2cb2b87cf191842fd42a682faaf19d4955b7e21d770313c9d35"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_133.wav",
+      "size_bytes": 38002,
+      "sha256": "54704aad780bcfad1774187cddc71c4596203d15b96bad9e97221d34244ae226"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_134.wav",
+      "size_bytes": 38746,
+      "sha256": "a6be342f9ea91e739a482478a8ed41abd5657657e01d3df5010cf7ae9dde0602"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_135.wav",
+      "size_bytes": 37670,
+      "sha256": "0373fab0f0a1fa8122bfde95b2fb82e5908c30ea46b29e11481887bdbe55e9a5"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_136.wav",
+      "size_bytes": 38744,
+      "sha256": "cafe1d9a6b2c1fee20abd02aa56463103f71860e4dfa63778514474efaa4eaf1"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_137.wav",
+      "size_bytes": 38606,
+      "sha256": "01364216c74f9e1a33aa924f1b53e8de64fa5f8cbd461ead0c2b48ae1b4d6fd8"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_138.wav",
+      "size_bytes": 38536,
+      "sha256": "986deff83109c124801bba7efd2b5fb077c17b70044aa012bbc51d3d0b89ec6f"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_139.wav",
+      "size_bytes": 37198,
+      "sha256": "e94db74ba59b074b6491014f7ae33005042209b58c6a56303ec09c30b66beabd"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_140.wav",
+      "size_bytes": 38604,
+      "sha256": "31ed84b4159b0498beab76945feaf41fd0a7e5c5546c7377317fa68eefccb501"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_141.wav",
+      "size_bytes": 38334,
+      "sha256": "b6ebdcdd8bff5e8257e9ddd3c553bcb8818042f75606d978753615de47ce9b79"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_142.wav",
+      "size_bytes": 38410,
+      "sha256": "cc651c7cb24cb4acc5d11c937b9dfd9e23aaaee69ee14623d9af8f3c8b40763c"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_143.wav",
+      "size_bytes": 38274,
+      "sha256": "17d0b82b7e20d830c2a3ab9154c824844c217f0c84b52d9562f21e39d6ce2ef7"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_144.wav",
+      "size_bytes": 38496,
+      "sha256": "51a3ba07b84d02be2655ae01a0986cc9e1a4ac88302285662e860be146a2e1e0"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_145.wav",
+      "size_bytes": 37164,
+      "sha256": "e2134fc589b199d638df8f6cfdc865d0db9be0bbc99962b4c88731a7944e12bc"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_146.wav",
+      "size_bytes": 38386,
+      "sha256": "4fa811d99e1adb2d3cfbb51935fc1eea1c0df795b199ca8e9d75951d8a305657"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_147.wav",
+      "size_bytes": 38252,
+      "sha256": "062db8ff47d8ec0f4f6d236522d6462c8eaffc030fc12e5426bb5055a5ab21fa"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_148.wav",
+      "size_bytes": 38536,
+      "sha256": "5e563c46fd84ec07edd4ed04fbfb5a2fdf142b3f77c69e21fa96a81040fc339c"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_149.wav",
+      "size_bytes": 37864,
+      "sha256": "9c0f891d8893b8984fbf27d4d04984b879fbbeb88231f3700f2e6e66d33e1a4b"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_150.wav",
+      "size_bytes": 38368,
+      "sha256": "5fc0514c42568ba679e738787c53a2ae61894bb14221f437cbaa8e91b5315dfe"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_151.wav",
+      "size_bytes": 38096,
+      "sha256": "1db6be18d3ab56ff3c20b2bfb6f95cfdd2181fc54a3b8bd04fa65120dbe9e2be"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_152.wav",
+      "size_bytes": 38368,
+      "sha256": "51460d3bf305ad15a1410958147d32854b52242b7d1da379ddbf6a3ad5f1b205"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_153.wav",
+      "size_bytes": 37822,
+      "sha256": "9297b940b6ff5187f87e20cf5847a2d27d81ba96e9e600ebd2dcb9d91be8cab3"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_154.wav",
+      "size_bytes": 38776,
+      "sha256": "30e52380f53a81a6a8fe67da5fc5cf2bae735c1e452bdbeec634193fcc82e4a1"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_155.wav",
+      "size_bytes": 38096,
+      "sha256": "e54b272d52dfae92361d2cf91447c0bb019c564de82ea6a77ec1129e6b101593"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_156.wav",
+      "size_bytes": 38650,
+      "sha256": "36b13c3920e0cebe863550908dfc334f2901aa4a0ca50753cbbdaeb2391a230c"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_157.wav",
+      "size_bytes": 34192,
+      "sha256": "e1abb36d37746b4ff4c5926a94d8d885d564838284d51abed14f11cae5f149ae"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_158.wav",
+      "size_bytes": 33668,
+      "sha256": "1318da40e4e5b7a340b3a192fef3c4bb3ac292ee93b95102e242975a3e616823"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_159.wav",
+      "size_bytes": 33432,
+      "sha256": "41e505b8cd56369beff196c08b0344aa67e5d13db9263cfdd1908e218bcafb48"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_160.wav",
+      "size_bytes": 33906,
+      "sha256": "bf6acebaa13298df370cb1b29b7bbfe34a84362aba1888d0c98b1368f7176b84"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_161.wav",
+      "size_bytes": 33432,
+      "sha256": "cefaf5b67336befca7e1adfd84a5eb480cc3e8e6a2266b759b50882c1faa76fa"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_162.wav",
+      "size_bytes": 33810,
+      "sha256": "533b1d774c67ecb5041b57e50438e8d234718c341150cdaa3d716a34096ee7dd"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_163.wav",
+      "size_bytes": 34290,
+      "sha256": "e1d4d90574a839abe52e1fdd47ce3f9bb68e8dd04f9b3de6748b436b108959e3"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_164.wav",
+      "size_bytes": 33906,
+      "sha256": "ea4073cdf5df659c086e9925c54d1b6e4c66b209aaa5a97cb2403f648caf91db"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_165.wav",
+      "size_bytes": 33432,
+      "sha256": "fe5364c4613c16af162c4807f93b40a497d6ca61222d70de4599802960989841"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_166.wav",
+      "size_bytes": 33870,
+      "sha256": "442db2b8dcbf42e9dfb47f60ed24693819d9cf6db33a06b92ebfdeac71b45330"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_167.wav",
+      "size_bytes": 32936,
+      "sha256": "01cd3657f330fa190dc2baaa048be2be7b3fbdb1592bb99879cdd0c0c01c7d22"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_168.wav",
+      "size_bytes": 33930,
+      "sha256": "4deb8ad0c15964fc18b3d4172c78881260c44c8796a4a12de13c0e88eaebe125"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_169.wav",
+      "size_bytes": 33692,
+      "sha256": "b6f10f707c732f3062ce2760f3f182db7b2a00db31db295dcbeea9d05a2cde38"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_170.wav",
+      "size_bytes": 33788,
+      "sha256": "f013b2f6387cd5fbb3a6ae91c485741eb5cb24a39c3cfbc13180776191c739eb"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_171.wav",
+      "size_bytes": 33314,
+      "sha256": "dc1d3b9368e00d310be559cee6a54a321c28eae049c9162f33ff3510bc835be0"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_172.wav",
+      "size_bytes": 34050,
+      "sha256": "e4256140f536159eeb1e1be200636f046761805e15b075f7dc513284569cee50"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_173.wav",
+      "size_bytes": 34050,
+      "sha256": "5e6e1877e0b2bd847c4b456b4fa54a99a63e218d77c60fe451f67e59d3474d08"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_174.wav",
+      "size_bytes": 33262,
+      "sha256": "297372169653f5dc6c366b491f8d00857e01bfc2ef9299b047709dff5156bc24"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_175.wav",
+      "size_bytes": 34094,
+      "sha256": "967b6790f941c361592fc4943b04853cd91a5d7136387986c27f90563cbd05b0"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_176.wav",
+      "size_bytes": 33740,
+      "sha256": "1e8c3140d1df71ef94665cdbcd63930134f4192619880039ca271ce5ec14c63d"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_177.wav",
+      "size_bytes": 33742,
+      "sha256": "bba2aab472414fc820c30ebdf5f78b81431b32af2915c9b9d101b781ca0f7ba9"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_178.wav",
+      "size_bytes": 34096,
+      "sha256": "716fea04a51182679bcacb0a15469689b9e61840f9a80e8ebedba4a60a0633f9"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_179.wav",
+      "size_bytes": 33382,
+      "sha256": "3cac0c548ee237aff81e89d9da21ba6de27113a5ea1e812375fe88e61bcc16ef"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_180.wav",
+      "size_bytes": 33904,
+      "sha256": "c0e4deb007a51bbb0a9ecebc77f49ca162c5a2432bdb962480635d39ca34da72"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_181.wav",
+      "size_bytes": 33786,
+      "sha256": "1d896be6bcab20493d17533fad2d50cf95da2027005a0c1cba14ca8e8be3bf7b"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_182.wav",
+      "size_bytes": 33860,
+      "sha256": "ed0835eba535c28a372606ba123dee44c9cbeb28437b112f7160d4044480a49c"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_183.wav",
+      "size_bytes": 33978,
+      "sha256": "1226c444a834d73c1b79823708aa020c36394e1e71932ed0f733163c2c7c9913"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_184.wav",
+      "size_bytes": 33860,
+      "sha256": "f5016bae7375a018237c22e1e466434711c13b27fcf868c92facb74e60fa82a6"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_185.wav",
+      "size_bytes": 32910,
+      "sha256": "4c8695a6a71bce4831fa6c4d28e0e7213ee26f79030d3498f034e5b8dade0fda"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_186.wav",
+      "size_bytes": 33432,
+      "sha256": "4569b6c0f58ebf6fba0a7a0ad7bbf48c3f615cb61eb8e029c1f8549a4400303b"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_187.wav",
+      "size_bytes": 33548,
+      "sha256": "40fa91d3f3375d1683cc397aa28e75ec9860a3e45e3f4c2d9c395d7b96f16887"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_188.wav",
+      "size_bytes": 33978,
+      "sha256": "f7558c592ced7b8a754f9a373dcc3020af7ce9698dd4d92f11f45ccccbf404f9"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_189.wav",
+      "size_bytes": 33142,
+      "sha256": "f635c988e213636269a2419788c53687b3f0786aae155e491785e0c8b53b994c"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_190.wav",
+      "size_bytes": 33736,
+      "sha256": "a99a6ee34f06489a1d2f321ca899c23b50e2e0a389a641f83254f0a06a82dff5"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_191.wav",
+      "size_bytes": 33740,
+      "sha256": "15ed541eb7d175475c4d319b49dedfce6ade3382f75302181a12fa39429009d8"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_192.wav",
+      "size_bytes": 33872,
+      "sha256": "fd0ddacdc779633b7a362344726929c6bde19b6a3bb32552505c6c664c0f75a9"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_193.wav",
+      "size_bytes": 32584,
+      "sha256": "e9e47509d358b6903f55379670191bd8ce5c837fb394a8e93d92a91f645b33d1"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_194.wav",
+      "size_bytes": 38300,
+      "sha256": "b7fd8e42de44ad03b6c955781c737f5291f5625c60533e1cc531944ef2887508"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_195.wav",
+      "size_bytes": 39404,
+      "sha256": "4babf4ffa09620028b31b018ed5e8db0b55465b44363c0c87fc40280cc0a4566"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_196.wav",
+      "size_bytes": 38920,
+      "sha256": "35ae66d8053cd261f5bb3383f274d90aee459c50a05a7ebdf51d570fd2c498bb"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_197.wav",
+      "size_bytes": 37946,
+      "sha256": "5868e286576aa72cba5511d69fa9278713563c294de7b35134d701a837a3e524"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_198.wav",
+      "size_bytes": 38782,
+      "sha256": "9b803aa20f3aaedfdb3ac02b84b383e4f8b59f212ad01f3deb6aebb2ce459f93"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_199.wav",
+      "size_bytes": 38920,
+      "sha256": "74b44eff9196df4f756fc04ca707f980ac8d8d2379803bff21de603e11494f67"
+    },
+    {
+      "path": "data/extracted/N_New_3주기/New_N_200.wav",
+      "size_bytes": 38528,
+      "sha256": "afa0faa1c94ddadefd36bd32666164b5c9d367ff259a1a3c9299390f9c6025e9"
+    }
+  ]
 }

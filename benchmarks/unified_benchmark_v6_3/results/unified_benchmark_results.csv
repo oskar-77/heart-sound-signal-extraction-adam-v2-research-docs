@@ -1,0 +1,6 @@
+method,source,task,dataset,accuracy,balanced_accuracy,macro_f1,training_time,inference_latency,peak_ram
+v6.3/hist_gradient_boosting,fresh_benchmark,5-class,Yaseen,0.94,0.9399999999999998,0.9401321073780287,see v6_3_summary.json,measured by runner only if added,see v6_3_summary.json
+v6.3/extra_trees,fresh_benchmark,5-class,Yaseen,0.97,0.97,0.969939555209379,see v6_3_summary.json,measured by runner only if added,see v6_3_summary.json
+v6.3/rbf_svm,fresh_benchmark,5-class,Yaseen,0.9466666666666667,0.9466666666666667,0.9467595114641381,see v6_3_summary.json,measured by runner only if added,see v6_3_summary.json
+mfcc_dwt_rbf_svm,stored_project_reproduction,5-class,Yaseen,0.9466666666666667,0.9466666666666667,0.9465239650764422,Not measured in this unified run,Not measured in this unified run,Not measured in this unified run
+rqa_knn,stored_project_reproduction,5-class,Yaseen,0.84,0.8400000000000001,0.8330825263692972,Not measured in this unified run,Not measured in this unified run,Not measured in this unified run

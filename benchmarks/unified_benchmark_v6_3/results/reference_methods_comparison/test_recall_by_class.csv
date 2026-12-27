@@ -1,0 +1,11 @@
+method,class,recall
+mfcc_dwt_rbf_svm,AS,1.0
+mfcc_dwt_rbf_svm,MR,0.95
+mfcc_dwt_rbf_svm,MS,0.9333333333333333
+mfcc_dwt_rbf_svm,MVP,0.8833333333333333
+mfcc_dwt_rbf_svm,N,0.9666666666666667
+rqa_knn,AS,0.9166666666666666
+rqa_knn,MR,0.9166666666666666
+rqa_knn,MS,0.8833333333333333
+rqa_knn,MVP,0.55
+rqa_knn,N,0.9333333333333333

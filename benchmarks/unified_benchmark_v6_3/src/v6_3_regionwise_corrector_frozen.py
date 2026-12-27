@@ -20,8 +20,8 @@ ROOT=Path(__file__).resolve().parents[1]; DATA=Path(os.environ.get('HEART_SOUND_
 OUT=ROOT/'results'/'v6_3_regionwise_corrector'; OUT.mkdir(parents=True,exist_ok=True)
 CLASSES=['AS','MR','MS','MVP','N']; C2I={c:i for i,c in enumerate(CLASSES)}; K=5; SEED=42
 METRICS=['robust_probability','quantile_inside','shape','continuity','spectral']; REGIONS=['S1','systole','S2','diastole']; R=4
-sys.path.insert(0,str(ROOT/'scripts'))
-from run_v6_1_aligned_prototypes import label, extract, build_models, feature, record_scores
+sys.path.insert(0,str(ROOT/'src'))
+from run_v6_1_aligned_prototypes_frozen import label, extract, build_models, feature, record_scores
 
 def records_from(paths,cache): return [dict(path=str(p),label=label(Path(p)),**cache[str(p)]) for p in paths]
 def tighten_models(models,factor):

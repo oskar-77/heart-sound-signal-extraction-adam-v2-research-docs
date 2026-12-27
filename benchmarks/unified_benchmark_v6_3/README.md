@@ -4,7 +4,7 @@
 
 ## الحالة الحالية
 
-تم إنشاء نسخة تطويرية تنفيذية، configuration مركزي، نسخة مجمدة من كود v6.3، مشغل موحد، أداة manifest بالـ SHA-256، سكربتات المقارنة، snapshot واضح للنتائج الأصلية، وتدقيق للتسرب. ملفات WAV غير مستخرجة في هذه البيئة؛ لذلك لم تُشغّل تجربة Benchmark جديدة ولم تُنشأ أرقام جديدة.
+تم إنشاء نسخة تطويرية تنفيذية، configuration مركزي، نسخة مجمدة من كود v6.3، مشغل موحد، أداة manifest بالـ SHA-256، سكربتات المقارنة، snapshot واضح للنتائج الأصلية، وتدقيق للتسرب. تم استخراج 1,000 ملف WAV وتشغيل Track A والـ baselines فعليًا؛ النتائج الجديدة منفصلة عن النتائج الأصلية.
 
 ## المسارات
 
@@ -20,14 +20,17 @@
 - `src/leakage_audit.py`: تقرير فحوصات التسرب وحالة البيانات.
 - `results/reference_v6_3_original/`: نتائج v6.3 المحفوظة قبل Benchmark.
 - `results/audits/`: حالات التشغيل وتقارير التسرب.
+- `results/audits/execution_validation.json`: سجل التحقق النهائي للتنفيذ.
+- `data_manifest/yaseen_manifest.csv`: manifest للملفات المستخرجة مع SHA-256.
 
 ## تشغيل Track A
 
 استخرج الأرشيفات الخمسة إلى: `benchmarks/unified_benchmark_v6_3/data/extracted/` ثم نفّذ:
 
 ```bash
+python benchmarks/unified_benchmark_v6_3/src/make_benchmark_manifest.py --data-root benchmarks/unified_benchmark_v6_3/data/extracted --output benchmarks/unified_benchmark_v6_3/data_manifest/yaseen_manifest.csv
 python benchmarks/unified_benchmark_v6_3/src/leakage_audit.py
-python benchmarks/unified_benchmark_v6_3/run_track_a.py
+python benchmarks/unified_benchmark_v6_3/run_unified_benchmark.py --data-root benchmarks/unified_benchmark_v6_3/data/extracted --run-baselines
 ```
 
 Track A يستخدم 1,000 تسجيل، خمس فئات، تقسيمًا طبقيًا 70/30، seed=42، و5-fold CV داخل التدريب فقط. لا تُستخدم نتيجة الاختبار لاختيار الإعداد أو المصنف.
@@ -35,6 +38,6 @@ Track A يستخدم 1,000 تسجيل، خمس فئات، تقسيمًا طبق�
 ## ما لم يُنفذ
 
 - Track B patient-aware: `Not available in the repository` لأن معرفات المرضى غير موجودة.
-- إعادة تشغيل Benchmark على WAV: معلقة إلى حين استخراج البيانات.
+- إعادة تشغيل Benchmark على WAV: مكتملة؛ v6.3 وMFCC+DWT-style/RBF-SVM وRQA/KNN لها نتائج fresh منفصلة.
 - قياس latency وwarm-up وthroughput لكل baseline: `Not measured`.
 - مقارنات الأدبيات المنشورة: تحفظ في جدول منفصل ولا تعد Benchmark مباشرًا.

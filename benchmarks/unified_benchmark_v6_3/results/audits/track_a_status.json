@@ -1,6 +1,7 @@
 {
   "track": "A",
-  "wav_count": 0,
-  "status": "blocked",
-  "reason": "Not available in the repository: extract the five archives into benchmarks/unified_benchmark_v6_3/data/extracted/"
+  "status": "completed",
+  "wav_count": 1000,
+  "data_root": "/home/ubuntu/benchmark_source/benchmarks/unified_benchmark_v6_3/data/extracted",
+  "validation": "execution_validation.json"
 }

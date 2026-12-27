@@ -2,7 +2,7 @@
 
 ## Status
 
-This report is the reproducibility-oriented report scaffold for the independent Benchmark. The original v6.3 result files are preserved under `results/reference_v6_3_original/`. A fresh Track A execution is **Not run** because the RAR archives are present but the WAV files are not extracted into `data/extracted/`.
+This report documents the completed reproducibility-oriented execution of the independent Benchmark. The original v6.3 result files are preserved under `results/reference_v6_3_original/`; fresh results are under `results/v6_3_regionwise_corrector/` and `results/reference_methods_comparison/`.
 
 ## Dataset and availability
 
@@ -10,7 +10,7 @@ The target dataset is the Yaseen heart-sound collection with five classes: AS, M
 
 ## Benchmark tracks
 
-- Track A: internal record-level benchmark — configured, fresh run pending extracted WAV files.
+- Track A: internal record-level benchmark — completed on 1,000 extracted WAV files.
 - Track B: repeated patient-aware benchmark — **Not available in the repository** because patient IDs are absent.
 - Track C: external benchmark — existing PhysioNet experiment is binary zero-shot and is reported separately; it is not a five-class unified result.
 
@@ -20,7 +20,7 @@ v6.3 uses training-only class prototypes, four normalized operational regions, f
 
 ## Stored original result
 
-The stored original result reports 97.00% Accuracy, 97.00% Balanced Accuracy, and 96.99% Macro-F1 on the fixed 300-record test set. These are preserved project results, not fresh measurements from this Benchmark run.
+The stored original result reports 97.00% Accuracy, 97.00% Balanced Accuracy, and 96.99% Macro-F1 on the fixed 300-record test set. The fresh v6.3 run selected `tight070_cont150` + Extra Trees by training-only CV and obtained 97.00% Accuracy, 97.00% Balanced Accuracy, and 96.99% Macro-F1 on the 300-record test set. The values are numerically equal here but remain distinct evidence sources.
 
 ## Baselines and fair comparison
 
@@ -28,11 +28,11 @@ MFCC+DWT-style + RBF-SVM and RQA+KNN are project reimplementations inspired by l
 
 ## Leakage and validation
 
-The audit records that no fresh train/test manifest exists in the current checkout, patient IDs are absent, and fresh prototype/calibration/model-selection checks are pending Track A execution.
+The fresh manifest contains 1,000 SHA-256 entries with 200 files per class. The run records 700 training and 300 test records, five-fold training-only CV, and training-only selection. Patient IDs are absent, so patient-overlap auditing is not available.
 
 ## Runtime and robustness
 
-Fresh per-record latency, warm-up repetitions, throughput, and cross-method runtime fairness are **Not measured**. Existing stored v6.3 resource values are historical project measurements and must not be presented as a fresh unified comparison.
+Fresh per-record latency, warm-up repetitions, throughput, and cross-method runtime fairness are **Not measured**. Aggregate phase time and peak RSS are recorded in the fresh summaries; existing stored v6.3 resource values remain historical.
 
 ## Limitations
 
@@ -41,6 +41,7 @@ The current evidence supports an internal record-level result on Yaseen. It does
 ## Reproducibility command
 
 ```bash
+python benchmarks/unified_benchmark_v6_3/src/make_benchmark_manifest.py --data-root benchmarks/unified_benchmark_v6_3/data/extracted --output benchmarks/unified_benchmark_v6_3/data_manifest/yaseen_manifest.csv
 python benchmarks/unified_benchmark_v6_3/src/leakage_audit.py
-python benchmarks/unified_benchmark_v6_3/run_track_a.py
+python benchmarks/unified_benchmark_v6_3/run_unified_benchmark.py --data-root benchmarks/unified_benchmark_v6_3/data/extracted --run-baselines
 ```
